@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#d5dbe7"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="360" fill="#f8f9fc"/>
+  <rect width="640" height="360" fill="url(#grid)"/>
+  <!-- Server / Rack -->
+  <rect x="70" y="95" width="130" height="170" rx="8" fill="#ffffff" stroke="#14171f" stroke-width="3"/>
+  <rect x="86" y="116" width="98" height="26" rx="4" fill="#eef1f6" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="102" cy="129" r="4" fill="#2563eb"/>
+  <rect x="86" y="156" width="98" height="26" rx="4" fill="#eef1f6" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="102" cy="169" r="4" fill="#10b981"/>
+  <rect x="86" y="196" width="98" height="26" rx="4" fill="#eef1f6" stroke="#14171f" stroke-width="2"/>
+  <text x="135" y="248" text-anchor="middle" font-family="monospace" font-size="13" font-weight="bold" fill="#14171f">SYSTEMS</text>
+  <!-- Links -->
+  <path d="M200 180 L275 180" stroke="#2563eb" stroke-width="3" stroke-dasharray="6 4"/>
+  <path d="M365 180 L440 180" stroke="#2563eb" stroke-width="3" stroke-dasharray="6 4"/>
+  <!-- Network Hub -->
+  <rect x="275" y="125" width="90" height="110" rx="8" fill="#2563eb" stroke="#14171f" stroke-width="3"/>
+  <circle cx="320" cy="165" r="18" fill="#ffffff"/>
+  <circle cx="320" cy="165" r="7" fill="#2563eb"/>
+  <text x="320" y="212" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">NETWORK</text>
+  <!-- Database Cylinder -->
+  <ellipse cx="505" cy="125" rx="60" ry="18" fill="#eef1f6" stroke="#14171f" stroke-width="3"/>
+  <path d="M445 125 L445 235 A60 18 0 0 0 565 235 L565 125" fill="#ffffff" stroke="#14171f" stroke-width="3"/>
+  <ellipse cx="505" cy="125" rx="60" ry="18" fill="#dbeafe" stroke="#14171f" stroke-width="3"/>
+  <path d="M445 162 A60 18 0 0 0 565 162" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <path d="M445 198 A60 18 0 0 0 565 198" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="505" y="280" text-anchor="middle" font-family="monospace" font-size="13" font-weight="bold" fill="#14171f">DATABASE</text>
+</svg>

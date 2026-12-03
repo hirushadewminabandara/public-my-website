@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hirusha Dewmina Bandara | ICT Undergraduate &amp; Builder</title>
+  <meta name="description" content="Personal portfolio, projects, ideas, blogs, and day-to-day life of Hirusha Dewmina Bandara." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#ideas">Ideas</a></li>
+        <li><a href="#blogs">Blogs</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode">Theme</button>
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Toggle menu">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero -->
+    <section class="hero" style="border-top: none;">
+      <div>
+        <h1>Hi, I'm Hirusha Dewmina Bandara.</h1>
+        <p>
+          Welcome to my corner of the internet at <strong>hirushadewminabandara.live</strong>.
+          I build web &amp; ICT projects, explore new ideas, write technical blogs, and share snapshots of my day-to-day life.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="pixel-btn">View Projects</a>
+          <a href="#portfolio" class="pixel-btn secondary">My Portfolio</a>
+          <a href="assets/Hirusha_Dewmina_Bandara_CV.pdf" download class="pixel-btn secondary">Download CV</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio & Skills -->
+    <section id="portfolio">
+      <div class="section-header">
+        <h2><span class="pixel-badge">01</span> Portfolio &amp; Skills</h2>
+        <span class="section-subtitle">What I study, build, and work with</span>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <img src="assets/portfolio-web.jpg" alt="Web Development" class="card-img" />
+          <h3>Web Development</h3>
+          <p>Building responsive, accessible websites and web apps using modern HTML, CSS, JavaScript, and backend fundamentals.</p>
+          <div class="tag-row">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Responsive UI</span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/portfolio-ict.svg" alt="ICT and Systems" class="card-img" />
+          <h3>ICT &amp; Systems</h3>
+          <p>Undergraduate coursework and hands-on practice in networking, databases, software engineering, and problem solving.</p>
+          <div class="tag-row">
+            <span class="tag">Networking</span>
+            <span class="tag">Databases</span>
+            <span class="tag">Python</span>
+            <span class="tag">Git</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <div class="section-header">
+        <h2><span class="pixel-badge">02</span> Projects</h2>
+        <span class="section-subtitle">Things I've built or am currently working on</span>
+      </div>
+      <div class="filter-bar" role="group" aria-label="Filter projects">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="ict">ICT</button>
+        <button class="filter-btn" data-filter="experiment">Experiments</button>
+      </div>
+      <div class="grid-3" id="projectsGrid"></div>
+    </section>
+
+    <!-- Ideas -->
+    <section id="ideas">
+      <div class="section-header">
+        <h2><span class="pixel-badge">03</span> Ideas Lab</h2>
+        <span class="section-subtitle">Concepts, experiments, and future builds</span>
+      </div>
+      <div class="grid-2" id="ideasGrid"></div>
+    </section>
+
+    <!-- Blogs -->
+    <section id="blogs">
+      <div class="section-header">
+        <h2><span class="pixel-badge">04</span> Blogs</h2>
+        <span class="section-subtitle">Notes on ICT, web dev, and learning</span>
+      </div>
+      <div class="grid-2" id="blogsGrid"></div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="social-row">
+        <a href="https://github.com/hirushadewminabandara" target="_blank" rel="noopener" class="social-link">GitHub</a>
+        <a href="https://linkedin.com/" target="_blank" rel="noopener" class="social-link">LinkedIn</a>
+        <a href="https://x.com/" target="_blank" rel="noopener" class="social-link">X / Twitter</a>
+        <a href="mailto:hello@hirushadewminabandara.live" class="social-link">Email</a>
+      </div>
+      <p>&copy; <span id="year"></span> Hirusha Dewmina Bandara.</p>
+    </div>
+  </footer>
+
+  <!-- Blog Reader Modal -->
+  <div class="modal-backdrop" id="blogModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose">X</button>
+      <span class="pixel-badge" id="modalDate"></span>
+      <h2 id="modalTitle" style="margin: 0.75rem 0 1rem;"></h2>
+      <div id="modalBody" style="color: var(--text-muted);"></div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
