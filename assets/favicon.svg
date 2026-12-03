@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect x="4" y="4" width="56" height="56" rx="10" fill="#14171f"/>
+  <rect x="2" y="2" width="56" height="56" rx="10" fill="#2563eb" stroke="#14171f" stroke-width="3"/>
+  <text x="30" y="38" text-anchor="middle" font-family="monospace" font-size="22" font-weight="bold" fill="#ffffff" letter-spacing="-1">HDB</text>
+</svg>
