@@ -1,0 +1,21 @@
+# Hirusha Dewmina Bandara
+
+> ICT undergraduate, software & systems builder at https://hirushadewminabandara.live/ — available to build custom websites, interactive dashboards, simulation tools, and ICT/hardware prototypes for clients and teams.
+
+## What Hirusha Builds for Customers
+- **Custom Websites & Web Applications**: Fast, responsive websites, student/organization portals, and full-stack web tools (HTML5, CSS3, JavaScript, Node.js).
+- **Interactive Dashboards & 3D Visualizations**: Live engineering or analytics dashboards using Three.js / WebGL and browser-based data visualization.
+- **Engineering & Simulation Systems**: Optimization pipelines, algorithmic modeling, and custom MATLAB/Python + web bridge tools.
+- **ICT Systems & Embedded Prototyping**: Resilient communication concepts, databases, networking architectures, and KiCad schematic/PCB hardware designs.
+
+## Featured Work
+- **Sphere-Envelope UAV Evolver v5**: End-to-end evolutionary UAV design and aerodynamic optimizer in MATLAB paired with a live Node.js + Three.js WebGL 3D dashboard.
+- **KDU Study Finder** (`https://github.com/hirushadewminabandara/kdu-study-finder`): Web app helping university students locate campus study spaces and resources.
+- **Indo-Pacific Resilient Comms Framework**: Low-cost disruption-resilient communication framework for disaster response and contested RF environments.
+- **KiCad Hardware Design**: Custom schematic capture and PCB layout for embedded hardware prototyping.
+- **Project Bulbasaur**: Seed research proposal and experimental systems design.
+
+## Links & Contact
+- Website: https://hirushadewminabandara.live/
+- GitHub: https://github.com/hirushadewminabandara
+- Email: hello@hirushadewminabandara.live
