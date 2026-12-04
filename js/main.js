@@ -121,7 +121,32 @@ const BLOGS = [
   }
 ];
 
-const DAILY_LIFE = [];
+const SERVICES = [
+  {
+    title: "Custom Websites & Web Applications",
+    topic: "Custom Website / Web Application",
+    description: "Fast, responsive websites, student/organization portals, and full-stack web tools built with clean architecture.",
+    tags: ["HTML5", "CSS3", "JavaScript", "Node.js"]
+  },
+  {
+    title: "Interactive 3D Dashboards & Visualizations",
+    topic: "Interactive 3D Dashboard / Visualization",
+    description: "Live engineering or analytics dashboards in the browser using Three.js / WebGL and custom data visualizers.",
+    tags: ["Three.js", "WebGL", "Telemetry", "UI"]
+  },
+  {
+    title: "Engineering & Simulation Systems",
+    topic: "Engineering & Simulation System",
+    description: "Evolutionary optimization pipelines, algorithmic modeling, and MATLAB/Python + web bridge tools.",
+    tags: ["MATLAB", "Python", "Optimization", "Modeling"]
+  },
+  {
+    title: "ICT Systems & KiCad Hardware Prototyping",
+    topic: "ICT Systems & KiCad Hardware",
+    description: "Resilient communication concepts, database/networking tooling, and custom KiCad schematic & PCB layouts.",
+    tags: ["KiCad", "PCB", "Networking", "Databases"]
+  }
+];
 
 /* ==========================================================================
    DOM & Interactive Logic
@@ -201,6 +226,63 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
+  // Render Services
+  const servicesGrid = document.getElementById("servicesGrid");
+  const contactTopic = document.getElementById("contactTopic");
+  if (servicesGrid) {
+    servicesGrid.innerHTML = SERVICES.map(
+      (s) => `
+      <article class="card">
+        <h3>${s.title}</h3>
+        <p>${s.description}</p>
+        <div class="tag-row" style="margin-bottom: 1rem;">
+          ${s.tags.map((t) => `<span class="tag">${t}</span>`).join("")}
+        </div>
+        <button type="button" class="pixel-btn secondary inquire-service-btn" data-topic="${s.topic}" style="font-size:0.75rem; padding:0.45rem 0.85rem;">Inquire &rarr;</button>
+      </article>
+    `
+    ).join("");
+
+    servicesGrid.addEventListener("click", (e) => {
+      const btn = e.target.closest(".inquire-service-btn");
+      if (!btn) return;
+      if (contactTopic) {
+        contactTopic.value = btn.dataset.topic;
+      }
+      document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" });
+      document.getElementById("contactName")?.focus();
+    });
+  }
+
+  // Contact Inquiry Composer & Copy Email
+  const contactForm = document.getElementById("contactForm");
+  if (contactForm) {
+    contactForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("contactName").value.trim();
+      const topic = contactTopic ? contactTopic.value : "Project Inquiry";
+      const msg = document.getElementById("contactMessage").value.trim();
+      const subject = encodeURIComponent(`[${topic}] Inquiry from ${name}`);
+      const body = encodeURIComponent(`Hi Hirusha,\n\nName: ${name}\nTopic: ${topic}\n\n${msg}\n`);
+      window.location.href = `mailto:hirushadewminabandara@gmail.com?subject=${subject}&body=${body}`;
+    });
+  }
+
+  const copyEmailBtn = document.getElementById("copyEmailBtn");
+  if (copyEmailBtn) {
+    copyEmailBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText("hirushadewminabandara@gmail.com");
+        copyEmailBtn.textContent = "Copied!";
+        setTimeout(() => {
+          copyEmailBtn.textContent = "Copy";
+        }, 1800);
+      } catch {
+        window.location.href = "mailto:hirushadewminabandara@gmail.com";
+      }
+    });
+  }
+
   // Render Ideas
   document.getElementById("ideasGrid").innerHTML = IDEAS.map(
     (idea) => `
@@ -248,5 +330,10 @@ document.addEventListener("DOMContentLoaded", () => {
   document.getElementById("modalClose").addEventListener("click", () => modal.classList.remove("open"));
   modal.addEventListener("click", (e) => {
     if (e.target === modal) modal.classList.remove("open");
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && modal.classList.contains("open")) {
+      modal.classList.remove("open");
+    }
   });
 });

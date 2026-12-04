@@ -10,8 +10,13 @@
   <link rel="canonical" href="https://hirushadewminabandara.live/" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Hirusha Dewmina Bandara | ICT Undergraduate &amp; Builder" />
-  <meta property="og:description" content="Portfolio, ICT &amp; web projects, ideas lab, and blogs by Hirusha Dewmina Bandara." />
+  <meta property="og:description" content="Custom web apps, interactive 3D dashboards, engineering simulations, and ICT/hardware prototypes by Hirusha Dewmina Bandara." />
   <meta property="og:url" content="https://hirushadewminabandara.live/" />
+  <meta property="og:image" content="https://hirushadewminabandara.live/assets/og-preview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Hirusha Dewmina Bandara | ICT Undergraduate &amp; Builder" />
+  <meta name="twitter:description" content="Custom web apps, interactive 3D dashboards, engineering simulations, and ICT/hardware prototypes." />
+  <meta name="twitter:image" content="https://hirushadewminabandara.live/assets/og-preview.png" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <script type="application/ld+json">
   {
@@ -74,11 +79,17 @@
 <body>
   <header class="site-header">
     <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Hirusha Dewmina Bandara Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        HDB
+      </a>
       <ul class="nav-links" id="navLinks">
         <li><a href="#portfolio">Portfolio</a></li>
         <li><a href="#projects">Projects</a></li>
+        <li><a href="#services">Services</a></li>
         <li><a href="#ideas">Ideas</a></li>
         <li><a href="#blogs">Blogs</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
       <div class="nav-actions">
         <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode">Theme</button>
@@ -91,17 +102,24 @@
     <!-- Hero -->
     <section class="hero" style="border-top: none;">
       <div>
+        <span class="pixel-badge">ICT Undergraduate &bull; Systems Builder</span>
         <h1>Hi, I'm Hirusha Dewmina Bandara.</h1>
         <p>
-          Welcome to my corner of the internet at <strong>hirushadewminabandara.live</strong>.
-          I build web &amp; ICT projects, explore new ideas, write technical blogs, and share snapshots of my day-to-day life.
+          I design and build custom web applications, interactive 3D engineering dashboards, simulation pipelines, and embedded ICT/hardware prototypes at <strong>hirushadewminabandara.live</strong>.
         </p>
         <div class="hero-actions">
           <a href="#projects" class="pixel-btn">View Projects</a>
-          <a href="#portfolio" class="pixel-btn secondary">My Portfolio</a>
-          <a href="assets/Hirusha_Dewmina_Bandara_CV.pdf" download class="pixel-btn secondary">Download CV</a>
+          <a href="#contact" class="pixel-btn secondary">Work With Me</a>
+          <a href="#services" class="pixel-btn secondary">Services</a>
         </div>
       </div>
+      <aside class="hero-card" aria-label="Builder profile summary">
+        <div class="pixel-avatar" aria-hidden="true">HDB</div>
+        <h3>Software, 3D &amp; ICT</h3>
+        <p class="status-line">Web Apps &bull; Three.js &bull; MATLAB &bull; KiCad</p>
+        <p class="status-line">KDU ICT &bull; Sri Lanka</p>
+        <span class="pixel-badge" style="margin-top: 0.85rem;">Open for Projects &amp; Internships</span>
+      </aside>
     </section>
 
     <!-- Portfolio & Skills -->
@@ -151,10 +169,19 @@
       <div class="grid-3" id="projectsGrid"></div>
     </section>
 
+    <!-- Services -->
+    <section id="services">
+      <div class="section-header">
+        <h2><span class="pixel-badge">03</span> Services</h2>
+        <span class="section-subtitle">How I help clients, research teams, and organizations</span>
+      </div>
+      <div class="grid-2" id="servicesGrid"></div>
+    </section>
+
     <!-- Ideas -->
     <section id="ideas">
       <div class="section-header">
-        <h2><span class="pixel-badge">03</span> Ideas Lab</h2>
+        <h2><span class="pixel-badge">04</span> Ideas Lab</h2>
         <span class="section-subtitle">Concepts, experiments, and future builds</span>
       </div>
       <div class="grid-2" id="ideasGrid"></div>
@@ -163,10 +190,56 @@
     <!-- Blogs -->
     <section id="blogs">
       <div class="section-header">
-        <h2><span class="pixel-badge">04</span> Blogs</h2>
+        <h2><span class="pixel-badge">05</span> Blogs</h2>
         <span class="section-subtitle">Notes on ICT, web dev, and learning</span>
       </div>
       <div class="grid-2" id="blogsGrid"></div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="section-header">
+        <h2><span class="pixel-badge">06</span> Work With Me</h2>
+        <span class="section-subtitle">Internships, custom software, 3D dashboards &amp; ICT prototypes</span>
+      </div>
+      <div class="contact-layout">
+        <form class="card contact-form" id="contactForm">
+          <h3>Start a Conversation</h3>
+          <p>Share what you're building and I'll reply by email.</p>
+          <div class="form-group">
+            <label for="contactName">Your Name</label>
+            <input type="text" id="contactName" class="form-input" placeholder="e.g. Alex Perera" required />
+          </div>
+          <div class="form-group">
+            <label for="contactTopic">Topic</label>
+            <select id="contactTopic" class="form-select">
+              <option value="Custom Website / Web Application">Custom Website / Web Application</option>
+              <option value="Interactive 3D Dashboard / Visualization">Interactive 3D Dashboard / Visualization</option>
+              <option value="Engineering & Simulation System">Engineering &amp; Simulation System</option>
+              <option value="ICT Systems & KiCad Hardware">ICT Systems &amp; KiCad Hardware</option>
+              <option value="Internship / Collaboration">Internship / Collaboration</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="contactMessage">Project or Role Details</label>
+            <textarea id="contactMessage" class="form-textarea" rows="4" placeholder="Briefly describe your timeline, goals, or role..." required></textarea>
+          </div>
+          <button type="submit" class="pixel-btn">Compose Email &rarr;</button>
+        </form>
+        <div class="card">
+          <h3>Direct Channels</h3>
+          <p>Prefer reaching out directly? Copy my email or connect on GitHub and LinkedIn.</p>
+          <div class="direct-email-box">
+            <code>hirushadewminabandara@gmail.com</code>
+            <button type="button" class="pixel-btn secondary" id="copyEmailBtn" style="font-size:0.72rem; padding:0.4rem 0.75rem;">Copy</button>
+          </div>
+          <div class="tag-row" style="margin-top: 1.25rem;">
+            <span class="tag">Response: 24-48h</span>
+            <span class="tag">Remote &amp; Sri Lanka</span>
+            <span class="tag">GitHub Open Source</span>
+          </div>
+        </div>
+      </div>
     </section>
 
   </main>
