@@ -17,7 +17,7 @@
   <meta name="twitter:title" content="Hirusha Dewmina Bandara | ICT Undergraduate &amp; Builder" />
   <meta name="twitter:description" content="Custom web apps, interactive 3D dashboards, engineering simulations, and ICT/hardware prototypes." />
   <meta name="twitter:image" content="https://hirushadewminabandara.live/assets/og-preview.png" />
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon-animated.svg" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -73,196 +73,367 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav-inner">
-      <a href="#top" class="brand" aria-label="Hirusha Dewmina Bandara Home">
-        <span class="brand-dot" aria-hidden="true"></span>
-        HDB
+  <!-- Top Navigation Header -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <button type="button" class="topbar-icon-btn menu-toggle" id="menuToggle" aria-label="Toggle navigation sidebar" aria-expanded="false">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+      <a href="#top" class="brand" id="brandHomeLink" aria-label="Hirusha Dewmina Bandara Home">
+        <img src="assets/favicon-animated.svg" alt="" class="brand-logo" width="28" height="28" aria-hidden="true" />
+        <span class="brand-title">Hirusha Dewmina</span>
       </a>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#portfolio">Portfolio</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#ideas">Ideas</a></li>
-        <li><a href="#blogs">Blogs</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-      <div class="nav-actions">
-        <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode">Theme</button>
-        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Toggle menu">Menu</button>
+    </div>
+
+    <div class="topbar-right">
+      <div class="topbar-search">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8" />
+          <line x1="21" y1="21" x2="16.65" y2="16.65" />
+        </svg>
+        <input type="search" id="topbarSearch" placeholder="Search" aria-label="Quick search portfolio" autocomplete="off" />
       </div>
+      <button type="button" class="topbar-icon-btn" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">
+        <svg id="themeIconSun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4" />
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+        </svg>
+        <svg id="themeIconMoon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none;">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+        </svg>
+      </button>
+      <a href="#contact" class="topbar-icon-btn" id="contactQuickBtn" aria-label="Jump to contact section" title="Work With Me">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" />
+          <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+        </svg>
+      </a>
+      <a href="#contact" class="topbar-avatar" title="Hirusha Dewmina Bandara — Open for Projects &amp; Internships">
+        <img src="assets/favicon.svg" alt="HDB." width="28" height="28" />
+      </a>
     </div>
   </header>
 
-  <main id="top" class="container">
-    <!-- Hero -->
-    <section class="hero" style="border-top: none;">
-      <div>
-        <span class="pixel-badge">ICT Undergraduate &bull; Systems Builder</span>
-        <h1>Hi, I'm Hirusha Dewmina Bandara.</h1>
-        <p>
-          I design and build custom web applications, interactive 3D engineering dashboards, simulation pipelines, and embedded ICT/hardware prototypes at <strong>hirushadewminabandara.live</strong>.
-        </p>
-        <div class="hero-actions">
-          <a href="#projects" class="pixel-btn">View Projects</a>
-          <a href="#contact" class="pixel-btn secondary">Work With Me</a>
-          <a href="#services" class="pixel-btn secondary">Services</a>
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+  <div class="app-shell">
+    <!-- Left Navigation Sidebar -->
+    <aside class="left-sidebar" id="leftSidebar" aria-label="Sidebar navigation">
+      <nav class="sidebar-nav">
+        <div class="sidebar-group">
+          <button type="button" class="sidebar-item active" data-collection="all">
+            <span class="sidebar-icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 3l9 8h-3v9h-5v-6h-2v6H6v-9H3l9-8z" />
+              </svg>
+            </span>
+            <span>Home</span>
+          </button>
+          <button type="button" class="sidebar-item" data-collection="project">
+            <span class="sidebar-icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2" />
+                <line x1="16" y1="2" x2="16" y2="6" />
+                <line x1="8" y1="2" x2="8" y2="6" />
+                <line x1="3" y1="10" x2="21" y2="10" />
+              </svg>
+            </span>
+            <span>Projects</span>
+          </button>
+          <button type="button" class="sidebar-item" data-collection="skill">
+            <span class="sidebar-icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+              </svg>
+            </span>
+            <span>Skills</span>
+          </button>
+          <button type="button" class="sidebar-item" data-collection="service">
+            <span class="sidebar-icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+            </span>
+            <span>Services</span>
+          </button>
+          <button type="button" class="sidebar-item" data-collection="idea">
+            <span class="sidebar-icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1.1 2.3h5.8c.1-1 .5-1.8 1.1-2.3A7 7 0 0 0 12 2z" />
+              </svg>
+            </span>
+            <span>Ideas Lab</span>
+          </button>
+          <button type="button" class="sidebar-item" data-collection="blog">
+            <span class="sidebar-icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+              </svg>
+            </span>
+            <span>Blogs</span>
+          </button>
         </div>
+
+        <div class="sidebar-group sidebar-group-secondary">
+          <button type="button" class="sidebar-item has-chevron" data-category="web">
+            <span class="sidebar-icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" />
+                <line x1="8" y1="21" x2="16" y2="21" />
+                <line x1="12" y1="17" x2="12" y2="21" />
+              </svg>
+            </span>
+            <span>Web &amp; Apps</span>
+            <span class="chevron" aria-hidden="true">&rsaquo;</span>
+          </button>
+          <button type="button" class="sidebar-item has-chevron" data-category="ict">
+            <span class="sidebar-icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="4" width="16" height="16" rx="2" />
+                <rect x="9" y="9" width="6" height="6" />
+                <line x1="9" y1="1" x2="9" y2="4" />
+                <line x1="15" y1="1" x2="15" y2="4" />
+                <line x1="9" y1="20" x2="9" y2="23" />
+                <line x1="15" y1="20" x2="15" y2="23" />
+              </svg>
+            </span>
+            <span>ICT &amp; Systems</span>
+            <span class="chevron" aria-hidden="true">&rsaquo;</span>
+          </button>
+          <button type="button" class="sidebar-item has-chevron" data-topic="Three.js">
+            <span class="sidebar-icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                <path d="M2 17l10 5 10-5" />
+                <path d="M2 12l10 5 10-5" />
+              </svg>
+            </span>
+            <span>3D &amp; Simulation</span>
+            <span class="chevron" aria-hidden="true">&rsaquo;</span>
+          </button>
+          <button type="button" class="sidebar-item" data-topic="KiCad">
+            <span class="sidebar-icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+              </svg>
+            </span>
+            <span>Hardware &amp; KiCad</span>
+          </button>
+          <button type="button" class="sidebar-item" data-category="experiment">
+            <span class="sidebar-icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 3h6M10 3v6l-5 8a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-8V3" />
+              </svg>
+            </span>
+            <span>Experiments</span>
+          </button>
+          <button type="button" class="sidebar-item" data-scroll="contact">
+            <span class="sidebar-icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+            </span>
+            <span>Work With Me</span>
+          </button>
+          <a href="https://github.com/hirushadewminabandara" target="_blank" rel="noopener" class="sidebar-item">
+            <span class="sidebar-icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" />
+                <line x1="12" y1="17" x2="12.01" y2="17" />
+              </svg>
+            </span>
+            <span>GitHub Profile</span>
+          </a>
+        </div>
+      </nav>
+
+      <div class="sidebar-footer">
+        <span class="sidebar-powered-label">Built by</span>
+        <span class="sidebar-powered-brand">HDB. &bull; KDU ICT</span>
       </div>
-      <aside class="hero-card" aria-label="Builder profile summary">
-        <div class="pixel-avatar" aria-hidden="true">HDB</div>
-        <h3>Software, 3D &amp; ICT</h3>
-        <p class="status-line">Web Apps &bull; Three.js &bull; MATLAB &bull; KiCad</p>
-        <p class="status-line">KDU ICT &bull; Sri Lanka</p>
-        <span class="pixel-badge" style="margin-top: 0.85rem;">Open for Projects &amp; Internships</span>
+    </aside>
+
+    <!-- Main Workspace Area -->
+    <div class="workspace-area">
+      <!-- Center Feed Column -->
+      <main class="feed-column" id="top">
+        <!-- Breadcrumb -->
+        <nav class="breadcrumb" id="breadcrumb" aria-label="Breadcrumb">
+          <button type="button" class="breadcrumb-link" data-reset="true">Home</button>
+          <span class="breadcrumb-sep">/</span>
+          <span class="breadcrumb-link-muted">Collections</span>
+          <span class="breadcrumb-sep">/</span>
+          <span class="breadcrumb-current" id="breadcrumbCurrent">All Work</span>
+        </nav>
+
+        <!-- Hero Banner Card -->
+        <section class="hero-banner" aria-label="Portfolio overview">
+          <h1 id="collectionTitle">Hirusha Dewmina Bandara</h1>
+          <p class="hero-subtitle" id="collectionSubtitle">
+            ICT Undergraduate &amp; Systems Builder &mdash; Custom web apps, interactive 3D dashboards, engineering simulations, and KiCad hardware.
+          </p>
+
+          <div class="search-pill">
+            <label for="mainSearch" class="sr-only">Search projects, skills, services, ideas, and blogs</label>
+            <span class="search-pill-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8" />
+                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+              </svg>
+            </span>
+            <input type="search" id="mainSearch" class="search-pill-input" placeholder="Search" autocomplete="off" />
+            <span class="search-pill-divider" aria-hidden="true"></span>
+            <button type="button" class="filter-toggle-btn" id="filterToggleBtn" aria-expanded="false" aria-controls="filterDrawer">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3" />
+              </svg>
+              <span>Filter</span>
+            </button>
+          </div>
+
+          <!-- Expandable Filter Chips -->
+          <div class="filter-drawer" id="filterDrawer" hidden>
+            <div class="filter-drawer-row">
+              <span class="filter-drawer-label">Collection:</span>
+              <button type="button" class="drawer-chip active" data-collection-chip="all">All</button>
+              <button type="button" class="drawer-chip" data-collection-chip="project">Projects</button>
+              <button type="button" class="drawer-chip" data-collection-chip="skill">Skills</button>
+              <button type="button" class="drawer-chip" data-collection-chip="service">Services</button>
+              <button type="button" class="drawer-chip" data-collection-chip="idea">Ideas Lab</button>
+              <button type="button" class="drawer-chip" data-collection-chip="blog">Blogs</button>
+            </div>
+            <div class="filter-drawer-row">
+              <span class="filter-drawer-label">Domain:</span>
+              <button type="button" class="drawer-chip active" data-category-chip="all">Any</button>
+              <button type="button" class="drawer-chip" data-category-chip="web">Web</button>
+              <button type="button" class="drawer-chip" data-category-chip="ict">ICT &amp; Systems</button>
+              <button type="button" class="drawer-chip" data-category-chip="experiment">Experiments</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Sort Tabs & Active Filter Status -->
+        <div class="tabs-bar">
+          <div class="sort-tabs" role="tablist" aria-label="Sort portfolio feed">
+            <button type="button" class="sort-tab active" data-sort="default" role="tab" aria-selected="true">Default</button>
+            <button type="button" class="sort-tab" data-sort="latest" role="tab" aria-selected="false">Latest</button>
+            <button type="button" class="sort-tab" data-sort="popular" role="tab" aria-selected="false">Popular</button>
+          </div>
+          <div class="active-filter-meta" id="activeFilterMeta" hidden>
+            <span id="activeFilterText"></span>
+            <button type="button" class="reset-filter-btn" id="resetFilterBtn">Clear</button>
+          </div>
+        </div>
+
+        <!-- Editorial Feed List -->
+        <section aria-label="Portfolio feed">
+          <div class="feed-list" id="feedList"></div>
+        </section>
+
+        <!-- Work With Me / Contact Section -->
+        <section class="contact-section" id="contact" aria-labelledby="contactHeading">
+          <div class="contact-section-header">
+            <span class="feed-eyebrow">Contact &amp; Inquiries</span>
+            <h2 id="contactHeading">Work With Me</h2>
+            <p>Internships, custom web applications, interactive 3D dashboards, and ICT/hardware prototypes.</p>
+          </div>
+          <div class="contact-grid">
+            <form class="editorial-card contact-form" id="contactForm">
+              <h3>Start a Conversation</h3>
+              <p class="card-muted">Share what you're building and I'll reply by email.</p>
+              <div class="form-group">
+                <label for="contactName">Your Name</label>
+                <input type="text" id="contactName" class="form-input" placeholder="e.g. Alex Perera" required />
+              </div>
+              <div class="form-group">
+                <label for="contactTopic">Topic</label>
+                <select id="contactTopic" class="form-select">
+                  <option value="Custom Website / Web Application">Custom Website / Web Application</option>
+                  <option value="Interactive 3D Dashboard / Visualization">Interactive 3D Dashboard / Visualization</option>
+                  <option value="Engineering & Simulation System">Engineering &amp; Simulation System</option>
+                  <option value="ICT Systems & KiCad Hardware">ICT Systems &amp; KiCad Hardware</option>
+                  <option value="Internship / Collaboration">Internship / Collaboration</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="contactMessage">Project or Role Details</label>
+                <textarea id="contactMessage" class="form-textarea" rows="4" placeholder="Briefly describe your timeline, goals, or role..." required></textarea>
+              </div>
+              <button type="submit" class="primary-btn">Compose Email &rarr;</button>
+            </form>
+
+            <div class="editorial-card contact-channels">
+              <h3>Direct Channels</h3>
+              <p class="card-muted">Prefer reaching out directly? Copy my email or connect on GitHub and LinkedIn.</p>
+              <div class="direct-email-box">
+                <code>hirushadewminabandara@gmail.com</code>
+                <button type="button" class="secondary-btn" id="copyEmailBtn">Copy</button>
+              </div>
+              <div class="channel-tags">
+                <span class="topic-pill topic-sky"># Response: 24-48h</span>
+                <span class="topic-pill topic-mint"># Remote &amp; Sri Lanka</span>
+                <span class="topic-pill topic-lavender"># Open for Internships</span>
+              </div>
+              <div class="social-links-list">
+                <a href="https://github.com/hirushadewminabandara" target="_blank" rel="noopener" class="social-chip">GitHub</a>
+                <a href="https://www.linkedin.com/in/hirusha-dewmina-bandara" target="_blank" rel="noopener" class="social-chip">LinkedIn</a>
+                <a href="https://www.instagram.com/hirushadewminabandara/" target="_blank" rel="noopener" class="social-chip">Instagram</a>
+                <a href="mailto:hirushadewminabandara@gmail.com" class="social-chip">Email</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="site-footer" id="footer">
+          <p>&copy; <span id="year"></span> Hirusha Dewmina Bandara &bull; <a href="https://hirushadewminabandara.live/">hirushadewminabandara.live</a></p>
+        </footer>
+      </main>
+
+      <!-- Right Sidebar: Popular Topics & Promo Card -->
+      <aside class="right-sidebar" aria-label="Popular topics and highlights">
+        <div class="right-sidebar-sticky">
+          <h2 class="right-sidebar-title">Popular topics</h2>
+          <div class="topics-cloud" id="popularTopics"></div>
+
+          <div class="promo-card" id="promoCard" role="button" tabindex="0" aria-label="Open for Projects and Internships — Jump to Work With Me">
+            <div class="promo-card-top">
+              <div class="promo-card-title">HDB for<br />Builders</div>
+              <p class="promo-card-desc">Custom web apps, Three.js 3D dashboards, MATLAB simulations &amp; KiCad PCBs.</p>
+            </div>
+            <div class="promo-card-footer">
+              <strong>HDB.</strong> <span>Open for Work &amp; Internships</span>
+            </div>
+          </div>
+        </div>
       </aside>
-    </section>
-
-    <!-- Portfolio & Skills -->
-    <section id="portfolio">
-      <div class="section-header">
-        <h2><span class="pixel-badge">01</span> Portfolio &amp; Skills</h2>
-        <span class="section-subtitle">What I study, build, and work with</span>
-      </div>
-      <div class="grid-2">
-        <article class="card">
-          <img src="assets/portfolio-web.jpg" alt="Web Development" class="card-img" />
-          <h3>Web Development</h3>
-          <p>Building responsive, accessible websites and web apps using modern HTML, CSS, JavaScript, and backend fundamentals.</p>
-          <div class="tag-row">
-            <span class="tag">HTML5</span>
-            <span class="tag">CSS3</span>
-            <span class="tag">JavaScript</span>
-            <span class="tag">Responsive UI</span>
-          </div>
-        </article>
-        <article class="card">
-          <img src="assets/portfolio-ict.svg" alt="ICT and Systems" class="card-img" />
-          <h3>ICT &amp; Systems</h3>
-          <p>Undergraduate coursework and hands-on practice in networking, databases, software engineering, and problem solving.</p>
-          <div class="tag-row">
-            <span class="tag">Networking</span>
-            <span class="tag">Databases</span>
-            <span class="tag">Python</span>
-            <span class="tag">Git</span>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- Projects -->
-    <section id="projects">
-      <div class="section-header">
-        <h2><span class="pixel-badge">02</span> Projects</h2>
-        <span class="section-subtitle">Things I've built or am currently working on</span>
-      </div>
-      <div class="filter-bar" role="group" aria-label="Filter projects">
-        <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="web">Web</button>
-        <button class="filter-btn" data-filter="ict">ICT</button>
-        <button class="filter-btn" data-filter="experiment">Experiments</button>
-      </div>
-      <div class="grid-3" id="projectsGrid"></div>
-    </section>
-
-    <!-- Services -->
-    <section id="services">
-      <div class="section-header">
-        <h2><span class="pixel-badge">03</span> Services</h2>
-        <span class="section-subtitle">How I help clients, research teams, and organizations</span>
-      </div>
-      <div class="grid-2" id="servicesGrid"></div>
-    </section>
-
-    <!-- Ideas -->
-    <section id="ideas">
-      <div class="section-header">
-        <h2><span class="pixel-badge">04</span> Ideas Lab</h2>
-        <span class="section-subtitle">Concepts, experiments, and future builds</span>
-      </div>
-      <div class="grid-2" id="ideasGrid"></div>
-    </section>
-
-    <!-- Blogs -->
-    <section id="blogs">
-      <div class="section-header">
-        <h2><span class="pixel-badge">05</span> Blogs</h2>
-        <span class="section-subtitle">Notes on ICT, web dev, and learning</span>
-      </div>
-      <div class="grid-2" id="blogsGrid"></div>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact">
-      <div class="section-header">
-        <h2><span class="pixel-badge">06</span> Work With Me</h2>
-        <span class="section-subtitle">Internships, custom software, 3D dashboards &amp; ICT prototypes</span>
-      </div>
-      <div class="contact-layout">
-        <form class="card contact-form" id="contactForm">
-          <h3>Start a Conversation</h3>
-          <p>Share what you're building and I'll reply by email.</p>
-          <div class="form-group">
-            <label for="contactName">Your Name</label>
-            <input type="text" id="contactName" class="form-input" placeholder="e.g. Alex Perera" required />
-          </div>
-          <div class="form-group">
-            <label for="contactTopic">Topic</label>
-            <select id="contactTopic" class="form-select">
-              <option value="Custom Website / Web Application">Custom Website / Web Application</option>
-              <option value="Interactive 3D Dashboard / Visualization">Interactive 3D Dashboard / Visualization</option>
-              <option value="Engineering & Simulation System">Engineering &amp; Simulation System</option>
-              <option value="ICT Systems & KiCad Hardware">ICT Systems &amp; KiCad Hardware</option>
-              <option value="Internship / Collaboration">Internship / Collaboration</option>
-            </select>
-          </div>
-          <div class="form-group">
-            <label for="contactMessage">Project or Role Details</label>
-            <textarea id="contactMessage" class="form-textarea" rows="4" placeholder="Briefly describe your timeline, goals, or role..." required></textarea>
-          </div>
-          <button type="submit" class="pixel-btn">Compose Email &rarr;</button>
-        </form>
-        <div class="card">
-          <h3>Direct Channels</h3>
-          <p>Prefer reaching out directly? Copy my email or connect on GitHub and LinkedIn.</p>
-          <div class="direct-email-box">
-            <code>hirushadewminabandara@gmail.com</code>
-            <button type="button" class="pixel-btn secondary" id="copyEmailBtn" style="font-size:0.72rem; padding:0.4rem 0.75rem;">Copy</button>
-          </div>
-          <div class="tag-row" style="margin-top: 1.25rem;">
-            <span class="tag">Response: 24-48h</span>
-            <span class="tag">Remote &amp; Sri Lanka</span>
-            <span class="tag">GitHub Open Source</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <div class="social-row">
-        <a href="https://github.com/hirushadewminabandara" target="_blank" rel="noopener" class="social-link">GitHub</a>
-        <a href="https://www.linkedin.com/in/hirusha-dewmina-bandara" target="_blank" rel="noopener" class="social-link">LinkedIn</a>
-        <a href="https://www.instagram.com/hirushadewminabandara/" target="_blank" rel="noopener" class="social-link">Instagram</a>
-        <a href="mailto:hirushadewminabandara@gmail.com" class="social-link">Email</a>
-      </div>
-      <p>&copy; <span id="year"></span> Hirusha Dewmina Bandara.</p>
     </div>
-  </footer>
+  </div>
 
-  <!-- Blog Reader Modal -->
+  <!-- Detail Reader Modal -->
   <div class="modal-backdrop" id="blogModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <div class="modal-content">
-      <button class="modal-close" id="modalClose">X</button>
-      <span class="pixel-badge" id="modalDate"></span>
-      <h2 id="modalTitle" style="margin: 0.75rem 0 1rem;"></h2>
-      <div id="modalBody" style="color: var(--text-muted);"></div>
+      <div class="modal-top-row">
+        <span class="modal-eyebrow" id="modalDate"></span>
+        <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      </div>
+      <h2 id="modalTitle" class="modal-title"></h2>
+      <div id="modalBody" class="modal-body"></div>
     </div>
   </div>
 

@@ -1,25 +1,26 @@
 /* ==========================================================================
-   Easy-to-edit Content Data for hirushadewminabandara.live
-   Edit the arrays below to add your own projects, ideas, blogs, and daily notes!
+   Portfolio Data & Interactive Logic for hirushadewminabandara.live
    ========================================================================== */
 
 const PROJECTS = [
   {
     title: "Sphere-Envelope UAV Evolver v5",
     category: "ict",
+    dateScore: 202612,
+    popularity: 100,
     image: "assets/uav-evolver.png",
     description: "End-to-end evolutionary design system that synthesizes and optimizes Fixed-Wing and Helium-Buoyant Airship UAV geometries in MATLAB, paired with a live Node.js + Three.js WebGL dashboard.",
-    diagram: `<svg viewBox="0 0 360 110" width="100%" height="110" style="background:var(--surface-alt);border:1px solid var(--border);border-radius:6px;margin-bottom:0.85rem;">
-      <rect x="12" y="34" width="90" height="42" rx="4" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+    diagram: `<svg viewBox="0 0 360 110" width="100%" height="110" style="background:var(--surface-subtle);border:1px solid var(--border);border-radius:8px;margin-bottom:0.85rem;">
+      <rect x="12" y="34" width="90" height="42" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
       <text x="57" y="59" text-anchor="middle" font-size="11" fill="var(--text)" font-family="monospace">MATLAB EA</text>
       <line x1="102" y1="55" x2="135" y2="55" stroke="var(--accent)" stroke-width="2"/>
-      <rect x="135" y="34" width="90" height="42" rx="4" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+      <rect x="135" y="34" width="90" height="42" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
       <text x="180" y="59" text-anchor="middle" font-size="11" fill="var(--text)" font-family="monospace">Node Bridge</text>
       <line x1="225" y1="55" x2="258" y2="55" stroke="var(--accent)" stroke-width="2"/>
-      <rect x="258" y="34" width="90" height="42" rx="4" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+      <rect x="258" y="34" width="90" height="42" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
       <text x="303" y="59" text-anchor="middle" font-size="11" fill="var(--text)" font-family="monospace">Three.js 3D</text>
     </svg>`,
-    tags: ["MATLAB", "Node.js", "Three.js", "Aerodynamics"],
+    tags: ["MATLAB", "Node.js", "Three.js", "Aerodynamics", "Simulation"],
     link: "#projects",
     detailsHtml: `
       <p><strong>Flagship Benchmark: High-Altitude Maritime Patrol UAV</strong> (<code>demo/maritime_patrol/</code>). Converged in 1,000 generations (population: 100, seed: 42, runtime: ~68.6 s) with a final fitness penalty of <strong>0.0263</strong>.</p>
@@ -48,44 +49,182 @@ const PROJECTS = [
   {
     title: "KDU Study Finder",
     category: "web",
+    dateScore: 202610,
+    popularity: 92,
     image: "assets/kdu-study-finder.jpg",
     description: "First-year final project built to help KDU students quickly locate study spaces, lecture resources, and campus facilities through a clean web interface.",
-    diagram: `<svg viewBox="0 0 360 110" width="100%" height="110" style="background:var(--surface-alt);border:1px solid var(--border);border-radius:6px;margin-bottom:0.85rem;">
-      <rect x="18" y="34" width="96" height="42" rx="4" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+    diagram: `<svg viewBox="0 0 360 110" width="100%" height="110" style="background:var(--surface-subtle);border:1px solid var(--border);border-radius:8px;margin-bottom:0.85rem;">
+      <rect x="18" y="34" width="96" height="42" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
       <text x="66" y="59" text-anchor="middle" font-size="11" fill="var(--text)" font-family="monospace">Student UI</text>
       <line x1="114" y1="55" x2="152" y2="55" stroke="var(--accent)" stroke-width="2"/>
-      <rect x="152" y="34" width="96" height="42" rx="4" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+      <rect x="152" y="34" width="96" height="42" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
       <text x="200" y="59" text-anchor="middle" font-size="11" fill="var(--text)" font-family="monospace">Search/Filter</text>
       <line x1="248" y1="55" x2="280" y2="55" stroke="var(--accent)" stroke-width="2"/>
-      <rect x="280" y="34" width="64" height="42" rx="4" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+      <rect x="280" y="34" width="64" height="42" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
       <text x="312" y="59" text-anchor="middle" font-size="11" fill="var(--text)" font-family="monospace">Spaces</text>
     </svg>`,
-    tags: ["Year 1 Final", "Web App", "GitHub"],
+    tags: ["Year 1 Final", "Web App", "GitHub", "KDU"],
     link: "https://github.com/hirushadewminabandara/kdu-study-finder"
-  },
-  {
-    title: "Project Bulbasaur",
-    category: "experiment",
-    image: "assets/project-bulbasaur.jpg",
-    description: "Seed research proposal and experimental concept exploring structured problem-solving and early-stage system design.",
-    tags: ["Research", "Proposal", "Concept"],
-    link: "#projects"
   },
   {
     title: "Indo-Pacific Resilient Comms Framework",
     category: "ict",
+    dateScore: 202609,
+    popularity: 85,
     image: "assets/indo-pacific-comms.png",
     description: "Conceptual framework for low-cost, reliable communication in natural disasters or under jamming and spoofing in the Indo-Pacific region.",
-    tags: ["Comms", "Resilience", "ICT"],
+    tags: ["Comms", "Resilience", "ICT", "Networking"],
     link: "#projects"
   },
   {
     title: "KiCad Hardware Design",
     category: "ict",
+    dateScore: 202608,
+    popularity: 82,
     image: "assets/kicad-hardware.jpg",
     description: "Custom schematic capture and PCB layout project designed in KiCad for embedded hardware prototyping.",
-    tags: ["KiCad", "PCB", "Hardware"],
+    tags: ["KiCad", "PCB", "Hardware", "Embedded"],
     link: "#projects"
+  },
+  {
+    title: "Project Bulbasaur",
+    category: "experiment",
+    dateScore: 202607,
+    popularity: 76,
+    image: "assets/project-bulbasaur.jpg",
+    description: "Seed research proposal and experimental concept exploring structured problem-solving and early-stage system design.",
+    tags: ["Research", "Proposal", "Concept", "Experiments"],
+    link: "#projects"
+  }
+];
+
+const SKILLS = [
+  {
+    title: "Web Development & Interactive UI",
+    category: "web",
+    dateScore: 202611,
+    popularity: 88,
+    image: "assets/portfolio-web.jpg",
+    description: "Building responsive, accessible websites, portals, and interactive browser apps using modern HTML5, CSS3, JavaScript, and Node.js fundamentals.",
+    tags: ["HTML5", "CSS3", "JavaScript", "Node.js", "Responsive UI"],
+    detailsHtml: "<p>Focused on clean semantic HTML, maintainable CSS architecture, accessible UI controls, and fast client-side interactivity paired with Node.js tooling.</p>"
+  },
+  {
+    title: "ICT Systems, Networking & Engineering",
+    category: "ict",
+    dateScore: 202611,
+    popularity: 86,
+    image: "assets/portfolio-ict.svg",
+    description: "Undergraduate ICT coursework and hands-on practice across computer networking, relational databases, Python scripting, MATLAB modeling, and Git workflows.",
+    tags: ["Networking", "Databases", "Python", "MATLAB", "Git"],
+    detailsHtml: "<p>Combining university ICT fundamentals at KDU with practical engineering prototypes—spanning resilient communications, database schema design, and simulation pipelines.</p>"
+  }
+];
+
+const SERVICES = [
+  {
+    title: "Custom Websites & Web Applications",
+    category: "web",
+    dateScore: 202610,
+    popularity: 90,
+    topic: "Custom Website / Web Application",
+    description: "Fast, responsive websites, student/organization portals, and full-stack web tools built with clean architecture.",
+    tags: ["HTML5", "CSS3", "JavaScript", "Node.js", "Web App"],
+    thumbSvg: `<svg viewBox="0 0 220 132" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="srvWeb" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#e0f2fe"/>
+          <stop offset="100%" stop-color="#ede9fe"/>
+        </linearGradient>
+      </defs>
+      <rect width="220" height="132" fill="url(#srvWeb)"/>
+      <rect x="24" y="22" width="172" height="88" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+      <rect x="24" y="22" width="172" height="18" rx="8" fill="#f8fafc"/>
+      <circle cx="36" cy="31" r="3" fill="#fca5a5"/>
+      <circle cx="46" cy="31" r="3" fill="#fcd34d"/>
+      <circle cx="56" cy="31" r="3" fill="#86efac"/>
+      <rect x="38" y="50" width="72" height="10" rx="3" fill="#0095d9" opacity="0.85"/>
+      <rect x="38" y="66" width="140" height="6" rx="3" fill="#e2e8f0"/>
+      <rect x="38" y="77" width="112" height="6" rx="3" fill="#e2e8f0"/>
+      <rect x="38" y="90" width="52" height="11" rx="4" fill="#e0f2fe"/>
+    </svg>`
+  },
+  {
+    title: "Interactive 3D Dashboards & Visualizations",
+    category: "web",
+    dateScore: 202611,
+    popularity: 94,
+    topic: "Interactive 3D Dashboard / Visualization",
+    description: "Live engineering or analytics dashboards in the browser using Three.js / WebGL and custom data visualizers.",
+    tags: ["Three.js", "WebGL", "Telemetry", "UI", "Simulation"],
+    thumbSvg: `<svg viewBox="0 0 220 132" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="srv3d" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#0f172a"/>
+          <stop offset="100%" stop-color="#1e293b"/>
+        </linearGradient>
+      </defs>
+      <rect width="220" height="132" fill="url(#srv3d)"/>
+      <g stroke="#38bdf8" stroke-width="1.2" opacity="0.35">
+        <line x1="20" y1="98" x2="200" y2="98"/>
+        <line x1="40" y1="84" x2="180" y2="84"/>
+        <line x1="60" y1="110" x2="90" y2="70"/>
+        <line x1="160" y1="110" x2="130" y2="70"/>
+      </g>
+      <polygon points="110,24 156,48 110,72 64,48" fill="#38bdf8" opacity="0.25" stroke="#38bdf8" stroke-width="1.8"/>
+      <polygon points="64,48 110,72 110,104 64,80" fill="#0ea5e9" opacity="0.2" stroke="#38bdf8" stroke-width="1.8"/>
+      <polygon points="156,48 110,72 110,104 156,80" fill="#818cf8" opacity="0.22" stroke="#a5b4fc" stroke-width="1.8"/>
+    </svg>`
+  },
+  {
+    title: "Engineering & Simulation Systems",
+    category: "ict",
+    dateScore: 202609,
+    popularity: 84,
+    topic: "Engineering & Simulation System",
+    description: "Evolutionary optimization pipelines, algorithmic modeling, and MATLAB/Python + web bridge tools.",
+    tags: ["MATLAB", "Python", "Optimization", "Modeling", "Simulation"],
+    thumbSvg: `<svg viewBox="0 0 220 132" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="srvSim" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#ecfdf5"/>
+          <stop offset="100%" stop-color="#e0f2fe"/>
+        </linearGradient>
+      </defs>
+      <rect width="220" height="132" fill="url(#srvSim)"/>
+      <path d="M 24 98 Q 62 32 104 72 T 196 30" fill="none" stroke="#0095d9" stroke-width="3" stroke-linecap="round"/>
+      <path d="M 24 106 Q 75 88 122 54 T 196 48" fill="none" stroke="#10b981" stroke-width="2" stroke-dasharray="4 4"/>
+      <circle cx="104" cy="72" r="4.5" fill="#ffffff" stroke="#0095d9" stroke-width="2.5"/>
+      <circle cx="196" cy="30" r="4.5" fill="#ffffff" stroke="#0095d9" stroke-width="2.5"/>
+    </svg>`
+  },
+  {
+    title: "ICT Systems & KiCad Hardware Prototyping",
+    category: "ict",
+    dateScore: 202608,
+    popularity: 80,
+    topic: "ICT Systems & KiCad Hardware",
+    description: "Resilient communication concepts, database/networking tooling, and custom KiCad schematic & PCB layouts.",
+    tags: ["KiCad", "PCB", "Networking", "Databases", "Hardware"],
+    thumbSvg: `<svg viewBox="0 0 220 132" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="srvPcb" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#064e3b"/>
+          <stop offset="100%" stop-color="#065f46"/>
+        </linearGradient>
+      </defs>
+      <rect width="220" height="132" fill="url(#srvPcb)"/>
+      <g stroke="#34d399" stroke-width="1.8" fill="none" opacity="0.8">
+        <path d="M 25 40 H 78 L 92 54 H 128"/>
+        <path d="M 25 66 H 82"/>
+        <path d="M 25 92 H 76 L 92 78 H 128"/>
+        <path d="M 140 54 H 195"/>
+        <path d="M 140 78 H 170 L 184 92 H 198"/>
+      </g>
+      <rect x="82" y="44" width="58" height="44" rx="5" fill="#111827" stroke="#fbbf24" stroke-width="1.5"/>
+      <circle cx="96" cy="58" r="2.5" fill="#fbbf24"/>
+      <circle cx="126" cy="74" r="2.5" fill="#34d399"/>
+    </svg>`
   }
 ];
 
@@ -93,14 +232,22 @@ const IDEAS = [
   {
     title: "Molecular Bonding Simulation",
     status: "Planned",
+    category: "experiment",
+    dateScore: 202611,
+    popularity: 79,
     image: "assets/idea-molecular.svg",
-    description: "An interactive simulation visualizing molecular bonding, atomic interactions, and energy states."
+    description: "An interactive simulation visualizing molecular bonding, atomic interactions, and energy states.",
+    tags: ["Simulation", "Physics", "Interactive", "Experiments"]
   },
   {
     title: "Offline-First Student Notes App",
     status: "Exploring",
+    category: "web",
+    dateScore: 202610,
+    popularity: 81,
     image: "assets/idea-notes.svg",
-    description: "A fast, keyboard-driven markdown notebook that syncs when online and works seamlessly during campus lectures."
+    description: "A fast, keyboard-driven markdown notebook that syncs when online and works seamlessly during campus lectures.",
+    tags: ["Web App", "Offline-First", "Markdown", "KDU"]
   }
 ];
 
@@ -108,151 +255,628 @@ const BLOGS = [
   {
     title: "Why I Built My Own Corner on the Web",
     date: "Dec 2026",
+    category: "web",
+    dateScore: 202612,
+    popularity: 87,
     image: "assets/blog-corner-web.svg",
-    summary: "Thoughts on owning a .live domain, balancing clean design with subtle pixel personality, and learning in public.",
-    content: "<p>Owning your own domain—like <strong>hirushadewminabandara.live</strong>—gives you a permanent home on the internet.</p><br><p>As an ICT undergraduate, I wanted a space that feels clean and readable, while still nodding to classic pixel-art aesthetics. Here I'll share my projects, experiments, and what I learn along the way.</p>"
+    summary: "Thoughts on owning a .live domain, balancing clean design with personality, and learning in public.",
+    tags: ["Personal", "Web App", "Learning in Public"],
+    content: "<p>Owning your own domain—like <strong>hirushadewminabandara.live</strong>—gives you a permanent home on the internet.</p><br><p>As an ICT undergraduate, I wanted a space that feels clean, editorial, and effortless to browse—where I can share my projects, engineering experiments, and what I learn along the way.</p>"
   },
   {
     title: "Getting Started with Web & ICT Fundamentals",
     date: "Nov 2026",
+    category: "ict",
+    dateScore: 202611,
+    popularity: 83,
     image: "assets/blog-ict-fundamentals.svg",
     summary: "Key lessons from combining university ICT theory with hands-on web development projects.",
+    tags: ["ICT", "Education", "Networking", "Web App"],
     content: "<p>Theory and practice reinforce each other. Understanding how HTTP, DNS, and browsers work makes building websites much more intuitive.</p><br><p>In this post, I break down the core habits that helped me go from classroom concepts to shipping real pages.</p>"
   }
 ];
 
-const SERVICES = [
-  {
-    title: "Custom Websites & Web Applications",
-    topic: "Custom Website / Web Application",
-    description: "Fast, responsive websites, student/organization portals, and full-stack web tools built with clean architecture.",
-    tags: ["HTML5", "CSS3", "JavaScript", "Node.js"]
-  },
-  {
-    title: "Interactive 3D Dashboards & Visualizations",
-    topic: "Interactive 3D Dashboard / Visualization",
-    description: "Live engineering or analytics dashboards in the browser using Three.js / WebGL and custom data visualizers.",
-    tags: ["Three.js", "WebGL", "Telemetry", "UI"]
-  },
-  {
-    title: "Engineering & Simulation Systems",
-    topic: "Engineering & Simulation System",
-    description: "Evolutionary optimization pipelines, algorithmic modeling, and MATLAB/Python + web bridge tools.",
-    tags: ["MATLAB", "Python", "Optimization", "Modeling"]
-  },
-  {
-    title: "ICT Systems & KiCad Hardware Prototyping",
-    topic: "ICT Systems & KiCad Hardware",
-    description: "Resilient communication concepts, database/networking tooling, and custom KiCad schematic & PCB layouts.",
-    tags: ["KiCad", "PCB", "Networking", "Databases"]
-  }
+const TOPIC_CLASSES = [
+  "topic-lavender",
+  "topic-mint",
+  "topic-sand",
+  "topic-sky",
+  "topic-rose",
+  "topic-pink",
+  "topic-sage",
+  "topic-orange"
 ];
 
-/* ==========================================================================
-   DOM & Interactive Logic
-   ========================================================================== */
+function getTopicClass(tag) {
+  let hash = 0;
+  for (let i = 0; i < tag.length; i += 1) {
+    hash = (hash * 31 + tag.charCodeAt(i)) >>> 0;
+  }
+  return TOPIC_CLASSES[hash % TOPIC_CLASSES.length];
+}
+
+function buildFeedItems() {
+  const items = [];
+
+  PROJECTS.forEach((p, idx) => {
+    items.push({
+      id: `project-${idx}`,
+      type: "project",
+      eyebrow: "Project",
+      title: p.title,
+      description: p.description,
+      category: p.category,
+      tags: p.tags || [],
+      image: p.image,
+      diagram: p.diagram,
+      link: p.link,
+      detailsHtml: p.detailsHtml,
+      dateScore: p.dateScore || 202601,
+      popularity: p.popularity || 80,
+      defaultOrder: idx
+    });
+  });
+
+  SKILLS.forEach((s, idx) => {
+    items.push({
+      id: `skill-${idx}`,
+      type: "skill",
+      eyebrow: "Portfolio & Skills",
+      title: s.title,
+      description: s.description,
+      category: s.category,
+      tags: s.tags || [],
+      image: s.image,
+      detailsHtml: s.detailsHtml,
+      dateScore: s.dateScore || 202601,
+      popularity: s.popularity || 75,
+      defaultOrder: 20 + idx
+    });
+  });
+
+  SERVICES.forEach((s, idx) => {
+    items.push({
+      id: `service-${idx}`,
+      type: "service",
+      eyebrow: "Service",
+      title: s.title,
+      description: s.description,
+      category: s.category,
+      tags: s.tags || [],
+      thumbSvg: s.thumbSvg,
+      topic: s.topic,
+      dateScore: s.dateScore || 202601,
+      popularity: s.popularity || 78,
+      defaultOrder: 40 + idx
+    });
+  });
+
+  IDEAS.forEach((idea, idx) => {
+    items.push({
+      id: `idea-${idx}`,
+      type: "idea",
+      eyebrow: `Idea Lab \u2022 ${idea.status}`,
+      title: idea.title,
+      description: idea.description,
+      category: idea.category,
+      tags: idea.tags || [],
+      image: idea.image,
+      status: idea.status,
+      dateScore: idea.dateScore || 202601,
+      popularity: idea.popularity || 70,
+      defaultOrder: 60 + idx
+    });
+  });
+
+  BLOGS.forEach((b, idx) => {
+    items.push({
+      id: `blog-${idx}`,
+      type: "blog",
+      eyebrow: `Blog \u2022 ${b.date}`,
+      title: b.title,
+      description: b.summary,
+      category: b.category,
+      tags: b.tags || [],
+      image: b.image,
+      date: b.date,
+      content: b.content,
+      dateScore: b.dateScore || 202601,
+      popularity: b.popularity || 74,
+      defaultOrder: 80 + idx
+    });
+  });
+
+  return items;
+}
+
+const COLLECTION_META = {
+  all: {
+    label: "All Work",
+    title: "Hirusha Dewmina Bandara",
+    subtitle: "ICT Undergraduate & Systems Builder — Custom web apps, interactive 3D dashboards, engineering simulations, and KiCad hardware."
+  },
+  project: {
+    label: "Projects",
+    title: "Projects",
+    subtitle: "Evolutionary UAV tools, campus web apps, resilient ICT frameworks, and embedded hardware builds."
+  },
+  skill: {
+    label: "Skills",
+    title: "Portfolio & Skills",
+    subtitle: "Core technical capabilities across web development, 3D visualization, systems engineering, and ICT."
+  },
+  service: {
+    label: "Services",
+    title: "Services",
+    subtitle: "How I help clients, research teams, and organizations ship software, simulations, and hardware prototypes."
+  },
+  idea: {
+    label: "Ideas Lab",
+    title: "Ideas Lab",
+    subtitle: "Concepts, interactive simulations, and future developer/student builds currently in exploration."
+  },
+  blog: {
+    label: "Blogs",
+    title: "Blogs & Notes",
+    subtitle: "Writing on web development, ICT fundamentals, and building technical projects in public."
+  }
+};
+
+const CATEGORY_LABELS = {
+  web: "Web & Apps",
+  ict: "ICT & Systems",
+  experiment: "Experiments"
+};
 
 document.addEventListener("DOMContentLoaded", () => {
+  const allItems = buildFeedItems();
+
+  const state = {
+    collection: "all",
+    category: "all",
+    topic: null,
+    search: "",
+    sort: "default"
+  };
+
   // Footer year
-  document.getElementById("year").textContent = new Date().getFullYear();
+  const yearEl = document.getElementById("year");
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
 
   // Theme toggle
   const htmlEl = document.documentElement;
   const themeBtn = document.getElementById("themeToggle");
-  const savedTheme = localStorage.getItem("hdb_theme") || "light";
-  htmlEl.setAttribute("data-theme", savedTheme);
-  themeBtn.textContent = savedTheme === "dark" ? "Light" : "Dark";
+  const iconSun = document.getElementById("themeIconSun");
+  const iconMoon = document.getElementById("themeIconMoon");
 
-  themeBtn.addEventListener("click", () => {
-    const next = htmlEl.getAttribute("data-theme") === "dark" ? "light" : "dark";
-    htmlEl.setAttribute("data-theme", next);
-    localStorage.setItem("hdb_theme", next);
-    themeBtn.textContent = next === "dark" ? "Light" : "Dark";
-  });
+  function applyTheme(theme) {
+    htmlEl.setAttribute("data-theme", theme);
+    localStorage.setItem("hdb_theme", theme);
+    if (iconSun && iconMoon) {
+      iconSun.style.display = theme === "dark" ? "none" : "block";
+      iconMoon.style.display = theme === "dark" ? "block" : "none";
+    }
+  }
 
-  // Mobile menu
+  applyTheme(localStorage.getItem("hdb_theme") || "light");
+  if (themeBtn) {
+    themeBtn.addEventListener("click", () => {
+      const next = htmlEl.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      applyTheme(next);
+    });
+  }
+
+  // Mobile sidebar drawer
   const menuBtn = document.getElementById("menuToggle");
-  const navLinks = document.getElementById("navLinks");
-  menuBtn.addEventListener("click", () => {
-    navLinks.classList.toggle("open");
+  const leftSidebar = document.getElementById("leftSidebar");
+  const sidebarBackdrop = document.getElementById("sidebarBackdrop");
+
+  function closeMobileSidebar() {
+    leftSidebar?.classList.remove("open");
+    sidebarBackdrop?.classList.remove("open");
+    menuBtn?.setAttribute("aria-expanded", "false");
+  }
+
+  if (menuBtn) {
+    menuBtn.addEventListener("click", () => {
+      const isOpen = leftSidebar.classList.toggle("open");
+      sidebarBackdrop?.classList.toggle("open", isOpen);
+      menuBtn.setAttribute("aria-expanded", String(isOpen));
+    });
+  }
+  sidebarBackdrop?.addEventListener("click", closeMobileSidebar);
+
+  // DOM References
+  const feedList = document.getElementById("feedList");
+  const popularTopicsEl = document.getElementById("popularTopics");
+  const mainSearch = document.getElementById("mainSearch");
+  const topbarSearch = document.getElementById("topbarSearch");
+  const filterToggleBtn = document.getElementById("filterToggleBtn");
+  const filterDrawer = document.getElementById("filterDrawer");
+  const breadcrumbCurrent = document.getElementById("breadcrumbCurrent");
+  const collectionTitle = document.getElementById("collectionTitle");
+  const collectionSubtitle = document.getElementById("collectionSubtitle");
+  const activeFilterMeta = document.getElementById("activeFilterMeta");
+  const activeFilterText = document.getElementById("activeFilterText");
+  const resetFilterBtn = document.getElementById("resetFilterBtn");
+
+  // Modal Elements
+  const modal = document.getElementById("blogModal");
+  const modalDate = document.getElementById("modalDate");
+  const modalTitle = document.getElementById("modalTitle");
+  const modalBody = document.getElementById("modalBody");
+  const modalClose = document.getElementById("modalClose");
+  const contactTopic = document.getElementById("contactTopic");
+
+  function openItemModal(item) {
+    if (!item || !modal) return;
+    modalDate.textContent = item.eyebrow;
+    modalTitle.textContent = item.title;
+
+    let visualHtml = "";
+    if (item.image) {
+      visualHtml = `<img src="${item.image}" alt="${item.title}" style="width:100%;max-height:280px;object-fit:cover;border:1px solid var(--border);border-radius:10px;margin-bottom:1rem;" />`;
+    } else if (item.thumbSvg) {
+      visualHtml = `<div style="max-width:340px;border-radius:10px;overflow:hidden;border:1px solid var(--border);margin-bottom:1rem;">${item.thumbSvg}</div>`;
+    }
+
+    const diagramHtml = item.diagram ? `<div style="margin-bottom:1rem;">${item.diagram}</div>` : "";
+
+    let bodyHtml = "";
+    if (item.type === "blog") {
+      bodyHtml = item.content;
+    } else if (item.detailsHtml) {
+      bodyHtml = item.detailsHtml;
+    } else {
+      bodyHtml = `<p>${item.description}</p>`;
+    }
+
+    const tagsHtml = item.tags.length
+      ? `<div class="feed-tags" style="margin-top:1.15rem;">${item.tags
+          .map((t) => `<span class="topic-pill ${getTopicClass(t)}" style="cursor:default;"># ${t}</span>`)
+          .join("")}</div>`
+      : "";
+
+    let actionHtml = "";
+    if (item.link && item.link.startsWith("http")) {
+      actionHtml = `<p style="margin-top:1.25rem;"><a href="${item.link}" target="_blank" rel="noopener" class="primary-btn">Open on GitHub &rarr;</a></p>`;
+    } else if (item.type === "service" && item.topic) {
+      actionHtml = `<p style="margin-top:1.25rem;"><button type="button" class="primary-btn modal-inquire-btn" data-topic="${item.topic}">Inquire About This Service &rarr;</button></p>`;
+    }
+
+    modalBody.innerHTML = visualHtml + diagramHtml + bodyHtml + tagsHtml + actionHtml;
+    modal.classList.add("open");
+  }
+
+  function closeModal() {
+    modal?.classList.remove("open");
+  }
+
+  modalClose?.addEventListener("click", closeModal);
+  modal?.addEventListener("click", (e) => {
+    if (e.target === modal) closeModal();
   });
-  navLinks.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", () => navLinks.classList.remove("open"));
+  modalBody?.addEventListener("click", (e) => {
+    const inquireBtn = e.target.closest(".modal-inquire-btn");
+    if (!inquireBtn) return;
+    closeModal();
+    if (contactTopic) {
+      contactTopic.value = inquireBtn.dataset.topic;
+    }
+    document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" });
+    document.getElementById("contactName")?.focus();
   });
 
-  // Render Projects
-  const projectsGrid = document.getElementById("projectsGrid");
-  function renderProjects(filter = "all") {
-    const items = filter === "all" ? PROJECTS : PROJECTS.filter((p) => p.category === filter);
-    projectsGrid.innerHTML = items
-      .map(
-        (p) => `
-      <article class="card">
-        ${p.image ? `<img src="${p.image}" alt="${p.title}" class="card-img" />` : (p.diagram || "")}
-        <h3>${p.title}</h3>
-        <p>${p.description}</p>
-        <div class="tag-row" style="margin-bottom: 0.9rem;">
-          ${p.tags.map((t) => `<span class="tag">${t}</span>`).join("")}
-        </div>
-        <button class="pixel-btn secondary view-project-btn" data-title="${p.title}" style="font-size:0.75rem; padding:0.45rem 0.85rem;">View Details &rarr;</button>
-      </article>
-    `
-      )
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      if (modal?.classList.contains("open")) closeModal();
+      closeMobileSidebar();
+    }
+  });
+
+  // Collect Popular Topics sorted by frequency
+  function renderPopularTopics() {
+    if (!popularTopicsEl) return;
+    const counts = new Map();
+    allItems.forEach((item) => {
+      item.tags.forEach((tag) => {
+        counts.set(tag, (counts.get(tag) || 0) + 1);
+      });
+    });
+
+    const sortedTags = Array.from(counts.entries())
+      .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+      .slice(0, 18)
+      .map(([tag]) => tag);
+
+    popularTopicsEl.innerHTML = sortedTags
+      .map((tag) => {
+        const activeClass = state.topic === tag ? "active-topic" : "";
+        return `<button type="button" class="topic-pill ${getTopicClass(tag)} ${activeClass}" data-topic-pill="${tag}"># ${tag}</button>`;
+      })
       .join("");
   }
-  renderProjects();
 
-  projectsGrid.addEventListener("click", (e) => {
-    const btn = e.target.closest(".view-project-btn");
-    if (!btn) return;
-    const proj = PROJECTS.find((p) => p.title === btn.dataset.title);
-    if (!proj) return;
-    modalDate.textContent = proj.category.toUpperCase();
-    modalTitle.textContent = proj.title;
-    const extLink = proj.link && proj.link.startsWith("http")
-      ? `<p style="margin-top:1rem;"><a href="${proj.link}" target="_blank" rel="noopener" class="pixel-btn" style="font-size:0.75rem;">Open on GitHub &rarr;</a></p>`
-      : "";
-    const modalImg = proj.image ? `<img src="${proj.image}" alt="${proj.title}" style="width:100%;max-height:280px;object-fit:cover;border:1px solid var(--border);border-radius:6px;margin-bottom:1rem;" />` : "";
-    const modalDiagram = proj.diagram ? `<div style="margin-bottom:1rem;">${proj.diagram}</div>` : "";
-    modalBody.innerHTML = modalImg + modalDiagram + (proj.detailsHtml || `<p>${proj.description}</p>`) + extLink;
-    modal.classList.add("open");
-  });
+  // Filter + Sort + Render
+  function getFilteredItems() {
+    const q = state.search.trim().toLowerCase();
 
-  document.querySelectorAll(".filter-btn").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      document.querySelectorAll(".filter-btn").forEach((b) => b.classList.remove("active"));
-      btn.classList.add("active");
-      renderProjects(btn.dataset.filter);
-    });
-  });
-
-  // Render Services
-  const servicesGrid = document.getElementById("servicesGrid");
-  const contactTopic = document.getElementById("contactTopic");
-  if (servicesGrid) {
-    servicesGrid.innerHTML = SERVICES.map(
-      (s) => `
-      <article class="card">
-        <h3>${s.title}</h3>
-        <p>${s.description}</p>
-        <div class="tag-row" style="margin-bottom: 1rem;">
-          ${s.tags.map((t) => `<span class="tag">${t}</span>`).join("")}
-        </div>
-        <button type="button" class="pixel-btn secondary inquire-service-btn" data-topic="${s.topic}" style="font-size:0.75rem; padding:0.45rem 0.85rem;">Inquire &rarr;</button>
-      </article>
-    `
-    ).join("");
-
-    servicesGrid.addEventListener("click", (e) => {
-      const btn = e.target.closest(".inquire-service-btn");
-      if (!btn) return;
-      if (contactTopic) {
-        contactTopic.value = btn.dataset.topic;
+    const filtered = allItems.filter((item) => {
+      if (state.collection !== "all" && item.type !== state.collection) return false;
+      if (state.category !== "all" && item.category !== state.category) return false;
+      if (state.topic && !item.tags.some((t) => t.toLowerCase() === state.topic.toLowerCase())) return false;
+      if (q) {
+        const haystack = `${item.eyebrow} ${item.title} ${item.description} ${item.tags.join(" ")}`.toLowerCase();
+        if (!haystack.includes(q)) return false;
       }
-      document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" });
-      document.getElementById("contactName")?.focus();
+      return true;
     });
+
+    if (state.sort === "latest") {
+      filtered.sort((a, b) => b.dateScore - a.dateScore || a.defaultOrder - b.defaultOrder);
+    } else if (state.sort === "popular") {
+      filtered.sort((a, b) => b.popularity - a.popularity || a.defaultOrder - b.defaultOrder);
+    } else {
+      filtered.sort((a, b) => a.defaultOrder - b.defaultOrder);
+    }
+
+    return filtered;
   }
+
+  function updateHeaderAndControls() {
+    // Update banner title & breadcrumb
+    const meta = COLLECTION_META[state.collection] || COLLECTION_META.all;
+    let currentCrumb = meta.label;
+    let titleText = meta.title;
+    let subtitleText = meta.subtitle;
+
+    if (state.category !== "all" && state.collection === "all") {
+      const catLabel = CATEGORY_LABELS[state.category] || state.category;
+      currentCrumb = catLabel;
+      titleText = catLabel;
+      subtitleText = `Curated projects, skills, services, and notes focused on ${catLabel}.`;
+    }
+    if (state.topic) {
+      currentCrumb = `# ${state.topic}`;
+      if (state.collection === "all" && state.category === "all") {
+        titleText = `# ${state.topic}`;
+        subtitleText = `Showing portfolio work, skills, services, and notes tagged with ${state.topic}.`;
+      }
+    }
+
+    if (breadcrumbCurrent) breadcrumbCurrent.textContent = currentCrumb;
+    if (collectionTitle) collectionTitle.textContent = titleText;
+    if (collectionSubtitle) collectionSubtitle.textContent = subtitleText;
+
+    // Sidebar active state
+    document.querySelectorAll(".left-sidebar .sidebar-item").forEach((el) => {
+      el.classList.remove("active");
+      if (el.dataset.collection && el.dataset.collection === state.collection && state.category === "all" && !state.topic) {
+        el.classList.add("active");
+      } else if (el.dataset.category && el.dataset.category === state.category && state.collection === "all") {
+        el.classList.add("active");
+      } else if (el.dataset.topic && state.topic && el.dataset.topic.toLowerCase() === state.topic.toLowerCase()) {
+        el.classList.add("active");
+      }
+    });
+
+    // Drawer chips active state
+    document.querySelectorAll("[data-collection-chip]").forEach((btn) => {
+      btn.classList.toggle("active", btn.dataset.collectionChip === state.collection);
+    });
+    document.querySelectorAll("[data-category-chip]").forEach((btn) => {
+      btn.classList.toggle("active", btn.dataset.categoryChip === state.category);
+    });
+
+    // Sort tabs
+    document.querySelectorAll(".sort-tab").forEach((btn) => {
+      const active = btn.dataset.sort === state.sort;
+      btn.classList.toggle("active", active);
+      btn.setAttribute("aria-selected", String(active));
+    });
+
+    // Active filter summary
+    const activeParts = [];
+    if (state.collection !== "all") activeParts.push(COLLECTION_META[state.collection].label);
+    if (state.category !== "all") activeParts.push(CATEGORY_LABELS[state.category] || state.category);
+    if (state.topic) activeParts.push(`#${state.topic}`);
+    if (state.search.trim()) activeParts.push(`"${state.search.trim()}"`);
+
+    if (activeFilterMeta && activeFilterText) {
+      if (activeParts.length > 0) {
+        activeFilterMeta.hidden = false;
+        activeFilterText.textContent = `Filtered by: ${activeParts.join(" · ")}`;
+      } else {
+        activeFilterMeta.hidden = true;
+      }
+    }
+  }
+
+  function renderFeed() {
+    const items = getFilteredItems();
+    updateHeaderAndControls();
+    renderPopularTopics();
+
+    if (!feedList) return;
+    if (items.length === 0) {
+      feedList.innerHTML = `
+        <div class="feed-empty">
+          <h3>No matching portfolio items</h3>
+          <p>Try clearing a topic tag or broadening your search query.</p>
+          <button type="button" class="primary-btn" id="emptyResetBtn">Show All Work</button>
+        </div>
+      `;
+      document.getElementById("emptyResetBtn")?.addEventListener("click", resetFilters);
+      return;
+    }
+
+    feedList.innerHTML = items
+      .map((item) => {
+        const thumbMarkup = item.image
+          ? `<img src="${item.image}" alt="${item.title}" loading="lazy" />`
+          : item.thumbSvg || "";
+
+        const tagsMarkup = item.tags
+          .map((t) => {
+            const activeClass = state.topic === t ? "active-topic" : "";
+            return `<button type="button" class="topic-pill ${getTopicClass(t)} ${activeClass}" data-topic-pill="${t}"># ${t}</button>`;
+          })
+          .join("");
+
+        return `
+          <article class="feed-item" data-id="${item.id}">
+            <div class="feed-item-body">
+              <span class="feed-eyebrow">${item.eyebrow}</span>
+              <button type="button" class="feed-title-btn" data-open-id="${item.id}">${item.title}</button>
+              <p class="feed-desc">${item.description}</p>
+              <div class="feed-tags">${tagsMarkup}</div>
+            </div>
+            <button type="button" class="feed-thumb-btn" data-open-id="${item.id}" aria-label="Open details for ${item.title}">
+              ${thumbMarkup}
+            </button>
+          </article>
+        `;
+      })
+      .join("");
+  }
+
+  function resetFilters() {
+    state.collection = "all";
+    state.category = "all";
+    state.topic = null;
+    state.search = "";
+    if (mainSearch) mainSearch.value = "";
+    if (topbarSearch) topbarSearch.value = "";
+    renderFeed();
+  }
+
+  // Event Delegation: Feed & Right Sidebar Topics
+  feedList?.addEventListener("click", (e) => {
+    const topicBtn = e.target.closest("[data-topic-pill]");
+    if (topicBtn) {
+      const tag = topicBtn.dataset.topicPill;
+      state.topic = state.topic === tag ? null : tag;
+      renderFeed();
+      return;
+    }
+
+    const openBtn = e.target.closest("[data-open-id]");
+    if (openBtn) {
+      const item = allItems.find((x) => x.id === openBtn.dataset.openId);
+      openItemModal(item);
+    }
+  });
+
+  popularTopicsEl?.addEventListener("click", (e) => {
+    const topicBtn = e.target.closest("[data-topic-pill]");
+    if (!topicBtn) return;
+    const tag = topicBtn.dataset.topicPill;
+    state.topic = state.topic === tag ? null : tag;
+    renderFeed();
+  });
+
+  // Sync Search Inputs
+  function handleSearchInput(value) {
+    state.search = value;
+    if (mainSearch && mainSearch.value !== value) mainSearch.value = value;
+    if (topbarSearch && topbarSearch.value !== value) topbarSearch.value = value;
+    renderFeed();
+  }
+
+  mainSearch?.addEventListener("input", (e) => handleSearchInput(e.target.value));
+  topbarSearch?.addEventListener("input", (e) => handleSearchInput(e.target.value));
+
+  // Filter Drawer Toggle & Chips
+  filterToggleBtn?.addEventListener("click", () => {
+    const isHidden = filterDrawer.hidden;
+    filterDrawer.hidden = !isHidden;
+    filterToggleBtn.setAttribute("aria-expanded", String(isHidden));
+  });
+
+  filterDrawer?.addEventListener("click", (e) => {
+    const colBtn = e.target.closest("[data-collection-chip]");
+    if (colBtn) {
+      state.collection = colBtn.dataset.collectionChip;
+      renderFeed();
+      return;
+    }
+    const catBtn = e.target.closest("[data-category-chip]");
+    if (catBtn) {
+      state.category = catBtn.dataset.categoryChip;
+      renderFeed();
+    }
+  });
+
+  // Sort Tabs
+  document.querySelectorAll(".sort-tab").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.sort = btn.dataset.sort;
+      renderFeed();
+    });
+  });
+
+  // Left Sidebar Actions
+  leftSidebar?.addEventListener("click", (e) => {
+    const itemBtn = e.target.closest(".sidebar-item");
+    if (!itemBtn) return;
+
+    if (itemBtn.dataset.collection) {
+      state.collection = itemBtn.dataset.collection;
+      state.category = "all";
+      state.topic = null;
+      renderFeed();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      closeMobileSidebar();
+      return;
+    }
+
+    if (itemBtn.dataset.category) {
+      state.collection = "all";
+      state.category = itemBtn.dataset.category;
+      state.topic = null;
+      renderFeed();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      closeMobileSidebar();
+      return;
+    }
+
+    if (itemBtn.dataset.topic) {
+      state.collection = "all";
+      state.category = "all";
+      state.topic = itemBtn.dataset.topic;
+      renderFeed();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      closeMobileSidebar();
+      return;
+    }
+
+    if (itemBtn.dataset.scroll) {
+      const target = document.getElementById(itemBtn.dataset.scroll);
+      target?.scrollIntoView({ behavior: "smooth" });
+      closeMobileSidebar();
+    }
+  });
+
+  // Breadcrumb & Brand Reset
+  document.querySelector("[data-reset='true']")?.addEventListener("click", resetFilters);
+  document.getElementById("brandHomeLink")?.addEventListener("click", () => {
+    resetFilters();
+  });
+  resetFilterBtn?.addEventListener("click", resetFilters);
+
+  // Promo Card -> Scroll to Work With Me
+  const promoCard = document.getElementById("promoCard");
+  function jumpToContact() {
+    document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" });
+    document.getElementById("contactName")?.focus();
+  }
+  promoCard?.addEventListener("click", jumpToContact);
+  promoCard?.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" || e.key === " ") {
+      e.preventDefault();
+      jumpToContact();
+    }
+  });
 
   // Contact Inquiry Composer & Copy Email
   const contactForm = document.getElementById("contactForm");
@@ -283,57 +907,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // Render Ideas
-  document.getElementById("ideasGrid").innerHTML = IDEAS.map(
-    (idea) => `
-    <article class="card">
-      ${idea.image ? `<img src="${idea.image}" alt="${idea.title}" class="card-img" />` : ""}
-      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.5rem;">
-        <h3 style="margin:0;">${idea.title}</h3>
-        <span class="pixel-badge">${idea.status}</span>
-      </div>
-      <p style="margin:0;">${idea.description}</p>
-    </article>
-  `
-  ).join("");
-
-  // Render Blogs + Modal Reader
-  const blogsGrid = document.getElementById("blogsGrid");
-  const modal = document.getElementById("blogModal");
-  const modalTitle = document.getElementById("modalTitle");
-  const modalDate = document.getElementById("modalDate");
-  const modalBody = document.getElementById("modalBody");
-
-  blogsGrid.innerHTML = BLOGS.map(
-    (b, idx) => `
-    <article class="card">
-      ${b.image ? `<img src="${b.image}" alt="${b.title}" class="card-img" />` : ""}
-      <span class="pixel-badge" style="margin-bottom:0.6rem;">${b.date}</span>
-      <h3>${b.title}</h3>
-      <p>${b.summary}</p>
-      <button class="pixel-btn secondary read-blog-btn" data-index="${idx}" style="font-size:0.75rem; padding:0.45rem 0.85rem;">Read Post</button>
-    </article>
-  `
-  ).join("");
-
-  blogsGrid.addEventListener("click", (e) => {
-    const btn = e.target.closest(".read-blog-btn");
-    if (!btn) return;
-    const post = BLOGS[Number(btn.dataset.index)];
-    modalDate.textContent = post.date;
-    modalTitle.textContent = post.title;
-    const postImg = post.image ? `<img src="${post.image}" alt="${post.title}" style="width:100%;max-height:260px;object-fit:cover;border:1px solid var(--border);border-radius:6px;margin-bottom:1rem;" />` : "";
-    modalBody.innerHTML = postImg + post.content;
-    modal.classList.add("open");
-  });
-
-  document.getElementById("modalClose").addEventListener("click", () => modal.classList.remove("open"));
-  modal.addEventListener("click", (e) => {
-    if (e.target === modal) modal.classList.remove("open");
-  });
-  document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && modal.classList.contains("open")) {
-      modal.classList.remove("open");
-    }
-  });
+  // Initial render
+  renderFeed();
 });
