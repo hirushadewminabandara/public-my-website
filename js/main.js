@@ -64,7 +64,15 @@ const PROJECTS = [
       <text x="312" y="59" text-anchor="middle" font-size="11" fill="var(--text)" font-family="monospace">Spaces</text>
     </svg>`,
     tags: ["Year 1 Final", "Web App", "GitHub", "KDU"],
-    link: "https://github.com/hirushadewminabandara/kdu-study-finder"
+    link: "https://github.com/hirushadewminabandara/kdu-study-finder",
+    detailsHtml: `
+      <h3>Problem</h3>
+      <p>New and returning undergraduates at KDU often spend unnecessary time figuring out which campus study rooms, labs, and facility areas fit quiet individual study versus group collaboration.</p>
+      <h3>Architecture</h3>
+      <p>Built as a first-year final project, <strong>KDU Study Finder</strong> pairs a clean browser UI with structured search and filter controls so students can browse campus spaces and lecture resources in seconds without navigating heavy institutional portals.</p>
+      <h3>Outcome</h3>
+      <p>Shipped and published open-source on <a href="https://github.com/hirushadewminabandara/kdu-study-finder" target="_blank" rel="noopener">GitHub</a>, establishing the foundation for my subsequent campus tooling and web UI architecture.</p>
+    `
   },
   {
     title: "Indo-Pacific Resilient Comms Framework",
@@ -74,7 +82,13 @@ const PROJECTS = [
     image: "assets/indo-pacific-comms.png",
     description: "Conceptual framework for low-cost, reliable communication in natural disasters or under jamming and spoofing in the Indo-Pacific region.",
     tags: ["Comms", "Resilience", "ICT", "Networking"],
-    link: "#projects"
+    link: "#projects",
+    detailsHtml: `
+      <h3>Problem</h3>
+      <p>Conventional centralized telecom infrastructure is fragile during natural disasters and vulnerable in contested RF environments subject to jamming or spoofing across the Indo-Pacific.</p>
+      <h3>System Concept</h3>
+      <p>This conceptual framework examines low-cost, fallback communication paths, resilient routing assumptions, and lightweight node architectures designed to preserve critical messaging when primary links degrade.</p>
+    `
   },
   {
     title: "KiCad Hardware Design",
@@ -84,7 +98,12 @@ const PROJECTS = [
     image: "assets/kicad-hardware.jpg",
     description: "Custom schematic capture and PCB layout project designed in KiCad for embedded hardware prototyping.",
     tags: ["KiCad", "PCB", "Hardware", "Embedded"],
-    link: "#projects"
+    link: "#projects",
+    detailsHtml: `
+      <h3>Overview</h3>
+      <p>End-to-end embedded hardware prototyping workflow inside <strong>KiCad</strong>, moving from clean electrical schematic capture and footprint assignment to two-layer PCB routing and design-rule verification.</p>
+      <p>Connecting hardware layout skills with software and telemetry tooling enables full-stack systems prototyping—from physical board design up to browser-based dashboards.</p>
+    `
   },
   {
     title: "Project Bulbasaur",
@@ -94,7 +113,11 @@ const PROJECTS = [
     image: "assets/project-bulbasaur.jpg",
     description: "Seed research proposal and experimental concept exploring structured problem-solving and early-stage system design.",
     tags: ["Research", "Proposal", "Concept", "Experiments"],
-    link: "#projects"
+    link: "#projects",
+    detailsHtml: `
+      <h3>Overview</h3>
+      <p><strong>Project Bulbasaur</strong> is an early-stage seed research proposal focused on structured problem decomposition, system boundaries, and turning rough technical hypotheses into testable prototypes.</p>
+    `
   }
 ];
 
@@ -259,9 +282,16 @@ const BLOGS = [
     dateScore: 202612,
     popularity: 87,
     image: "assets/blog-corner-web.svg",
-    summary: "Thoughts on owning a .live domain, balancing clean design with personality, and learning in public.",
+    summary: "Thoughts on owning a .live domain, balancing clean editorial design with technical proof, and learning in public.",
     tags: ["Personal", "Web App", "Learning in Public"],
-    content: "<p>Owning your own domain—like <strong>hirushadewminabandara.live</strong>—gives you a permanent home on the internet.</p><br><p>As an ICT undergraduate, I wanted a space that feels clean, editorial, and effortless to browse—where I can share my projects, engineering experiments, and what I learn along the way.</p>"
+    content: `
+      <p>Owning your own domain—like <strong>hirushadewminabandara.live</strong>—gives you a permanent, independent home on the internet. Instead of scattering projects across temporary social feeds or isolated repositories, everything lives under one structured roof.</p>
+      <h3>Cross-Stack Proof of Work</h3>
+      <p>As an ICT undergraduate at KDU, I wanted a space that goes beyond listing coursework. My focus is <strong>cross-stack systems building</strong>: connecting engineering simulation tools like MATLAB and Python or hardware layouts in KiCad with interactive Three.js and web interfaces.</p>
+      <p>Every major project deserves a durable write-up covering three questions: what problem needed solving, how the architecture fits together, and what measurable benchmarks or trade-offs came out of building it.</p>
+      <h3>Designing for Clarity</h3>
+      <p>The goal of this site is simple: make it effortless for engineers, recruiters, and collaborators to search, filter, and read through real builds—whether that is the <a href="#item=project-0">Sphere-Envelope UAV Evolver v5</a> benchmark or campus tools like <a href="#item=project-1">KDU Study Finder</a>.</p>
+    `
   },
   {
     title: "Getting Started with Web & ICT Fundamentals",
@@ -270,9 +300,16 @@ const BLOGS = [
     dateScore: 202611,
     popularity: 83,
     image: "assets/blog-ict-fundamentals.svg",
-    summary: "Key lessons from combining university ICT theory with hands-on web development projects.",
+    summary: "Key lessons from combining university ICT theory with hands-on web development and systems projects.",
     tags: ["ICT", "Education", "Networking", "Web App"],
-    content: "<p>Theory and practice reinforce each other. Understanding how HTTP, DNS, and browsers work makes building websites much more intuitive.</p><br><p>In this post, I break down the core habits that helped me go from classroom concepts to shipping real pages.</p>"
+    content: `
+      <p>University theory and hands-on software engineering reinforce each other far more than they seem to at first glance. Understanding how HTTP requests, DNS resolution, relational databases, and browser rendering actually work makes building reliable web applications much more intuitive.</p>
+      <h3>From Classroom Concepts to Shipped Pages</h3>
+      <p>When I built <a href="#item=project-1">KDU Study Finder</a> during my first year, abstract ideas about data modeling and user flows turned into concrete decisions about search latency, layout hierarchy, and mobile usability.</p>
+      <p>Later, bridging MATLAB evolutionary algorithms with a live Node.js and Three.js WebGL dashboard in <a href="#item=project-0">Sphere-Envelope UAV Evolver v5</a> showed how foundational networking and systems thinking apply directly to real-time engineering visualization.</p>
+      <h3>Habits That Compound</h3>
+      <p>Version-controlling every experiment on <a href="https://github.com/hirushadewminabandara" target="_blank" rel="noopener">GitHub</a>, documenting architecture diagrams alongside code, and shipping small, verifiable iterations consistently beat waiting for a perfect first version.</p>
+    `
   }
 ];
 
@@ -554,7 +591,7 @@ document.addEventListener("DOMContentLoaded", () => {
     articleWorkspace.hidden = false;
 
     const currentCollectionLabel = (COLLECTION_META[state.collection] || COLLECTION_META.all).label;
-    if (articleBackLabel) articleBackLabel.textContent = `Back to ${currentCollectionLabel}`;
+    if (articleBackLabel) articleBackLabel.textContent = currentCollectionLabel;
     if (articleBadge) articleBadge.textContent = BADGE_LABELS[item.type] || "ARTICLE";
     if (articleDate) {
       articleDate.textContent = item.date || (item.status ? `Status: ${item.status}` : (CATEGORY_LABELS[item.category] || "Portfolio"));
