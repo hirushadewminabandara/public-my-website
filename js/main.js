@@ -440,8 +440,12 @@ document.addEventListener("DOMContentLoaded", () => {
   };
 
   // Footer year
+  const currentYear = new Date().getFullYear();
   const yearEl = document.getElementById("year");
-  if (yearEl) yearEl.textContent = new Date().getFullYear();
+  if (yearEl) yearEl.textContent = currentYear;
+  document.querySelectorAll(".year-copy").forEach((el) => {
+    el.textContent = currentYear;
+  });
 
   // Theme toggle
   const htmlEl = document.documentElement;
@@ -487,6 +491,8 @@ document.addEventListener("DOMContentLoaded", () => {
   sidebarBackdrop?.addEventListener("click", closeMobileSidebar);
 
   // DOM References
+  const feedWorkspace = document.getElementById("feedWorkspace");
+  const articleWorkspace = document.getElementById("articleWorkspace");
   const feedList = document.getElementById("feedList");
   const popularTopicsEl = document.getElementById("popularTopics");
   const mainSearch = document.getElementById("mainSearch");
@@ -501,28 +507,74 @@ document.addEventListener("DOMContentLoaded", () => {
   const activeFilterText = document.getElementById("activeFilterText");
   const resetFilterBtn = document.getElementById("resetFilterBtn");
 
-  // Modal Elements
-  const modal = document.getElementById("blogModal");
-  const modalDate = document.getElementById("modalDate");
-  const modalTitle = document.getElementById("modalTitle");
-  const modalBody = document.getElementById("modalBody");
-  const modalClose = document.getElementById("modalClose");
+  // Full-Screen Article View Elements
+  const articleBackBtn = document.getElementById("articleBackBtn");
+  const articleBackLabel = document.getElementById("articleBackLabel");
+  const articleBottomBackBtn = document.getElementById("articleBottomBackBtn");
+  const articleBadge = document.getElementById("articleBadge");
+  const articleDate = document.getElementById("articleDate");
+  const articleTitle = document.getElementById("articleTitle");
+  const articleTags = document.getElementById("articleTags");
+  const articleSummary = document.getElementById("articleSummary");
+  const articleHeroMedia = document.getElementById("articleHeroMedia");
+  const articleProse = document.getElementById("articleProse");
+  const articlePrimaryAction = document.getElementById("articlePrimaryAction");
+  const articlePopularList = document.getElementById("articlePopularList");
+  const articlePromoCard = document.getElementById("articlePromoCard");
+  const shareXBtn = document.getElementById("shareXBtn");
+  const shareLinkedinBtn = document.getElementById("shareLinkedinBtn");
+  const shareEmailBtn = document.getElementById("shareEmailBtn");
+  const copyLinkBtn = document.getElementById("copyLinkBtn");
   const contactTopic = document.getElementById("contactTopic");
 
-  function openItemModal(item) {
-    if (!item || !modal) return;
-    modalDate.textContent = item.eyebrow;
-    modalTitle.textContent = item.title;
+  const BADGE_LABELS = {
+    blog: "ARTICLE",
+    project: "PROJECT",
+    skill: "PORTFOLIO",
+    service: "SERVICE",
+    idea: "IDEA LAB"
+  };
 
-    let visualHtml = "";
-    if (item.image) {
-      visualHtml = `<img src="${item.image}" alt="${item.title}" style="width:100%;max-height:280px;object-fit:cover;border:1px solid var(--border);border-radius:10px;margin-bottom:1rem;" />`;
-    } else if (item.thumbSvg) {
-      visualHtml = `<div style="max-width:340px;border-radius:10px;overflow:hidden;border:1px solid var(--border);margin-bottom:1rem;">${item.thumbSvg}</div>`;
+  let activeArticleId = null;
+
+  function showFeedView(updateHash = true) {
+    activeArticleId = null;
+    if (articleWorkspace) articleWorkspace.hidden = true;
+    if (feedWorkspace) feedWorkspace.hidden = false;
+    if (updateHash && window.location.hash.startsWith("#item=")) {
+      window.history?.replaceState?.(null, "", window.location.pathname + window.location.search);
+    }
+  }
+
+  function openArticleView(item, updateHash = true) {
+    if (!item || !articleWorkspace) return;
+    activeArticleId = item.id;
+
+    if (feedWorkspace) feedWorkspace.hidden = true;
+    articleWorkspace.hidden = false;
+
+    const currentCollectionLabel = (COLLECTION_META[state.collection] || COLLECTION_META.all).label;
+    if (articleBackLabel) articleBackLabel.textContent = `Back to ${currentCollectionLabel}`;
+    if (articleBadge) articleBadge.textContent = BADGE_LABELS[item.type] || "ARTICLE";
+    if (articleDate) {
+      articleDate.textContent = item.date || (item.status ? `Status: ${item.status}` : (CATEGORY_LABELS[item.category] || "Portfolio"));
+    }
+    if (articleTitle) articleTitle.textContent = item.title;
+    if (articleSummary) articleSummary.textContent = item.description;
+
+    if (articleTags) {
+      articleTags.innerHTML = item.tags
+        .map((t) => `<button type="button" class="topic-pill ${getTopicClass(t)}" data-article-topic="${t}"># ${t}</button>`)
+        .join("");
     }
 
-    const diagramHtml = item.diagram ? `<div style="margin-bottom:1rem;">${item.diagram}</div>` : "";
+    if (articleHeroMedia) {
+      articleHeroMedia.innerHTML = item.image
+        ? `<img src="${item.image}" alt="${item.title}" />`
+        : item.thumbSvg || "";
+    }
 
+    const diagramHtml = item.diagram ? `<div style="margin-bottom:1.35rem;">${item.diagram}</div>` : "";
     let bodyHtml = "";
     if (item.type === "blog") {
       bodyHtml = item.content;
@@ -531,46 +583,104 @@ document.addEventListener("DOMContentLoaded", () => {
     } else {
       bodyHtml = `<p>${item.description}</p>`;
     }
-
-    const tagsHtml = item.tags.length
-      ? `<div class="feed-tags" style="margin-top:1.15rem;">${item.tags
-          .map((t) => `<span class="topic-pill ${getTopicClass(t)}" style="cursor:default;"># ${t}</span>`)
-          .join("")}</div>`
-      : "";
-
-    let actionHtml = "";
-    if (item.link && item.link.startsWith("http")) {
-      actionHtml = `<p style="margin-top:1.25rem;"><a href="${item.link}" target="_blank" rel="noopener" class="primary-btn">Open on GitHub &rarr;</a></p>`;
-    } else if (item.type === "service" && item.topic) {
-      actionHtml = `<p style="margin-top:1.25rem;"><button type="button" class="primary-btn modal-inquire-btn" data-topic="${item.topic}">Inquire About This Service &rarr;</button></p>`;
+    if (articleProse) {
+      articleProse.innerHTML = diagramHtml + bodyHtml;
     }
 
-    modalBody.innerHTML = visualHtml + diagramHtml + bodyHtml + tagsHtml + actionHtml;
-    modal.classList.add("open");
+    if (articlePrimaryAction) {
+      if (item.link && item.link.startsWith("http")) {
+        articlePrimaryAction.innerHTML = `<a href="${item.link}" target="_blank" rel="noopener" class="primary-btn">Open on GitHub &rarr;</a>`;
+      } else if (item.type === "service" && item.topic) {
+        articlePrimaryAction.innerHTML = `<button type="button" class="primary-btn article-inquire-btn" data-topic="${item.topic}">Inquire About This Service &rarr;</button>`;
+      } else {
+        articlePrimaryAction.innerHTML = "";
+      }
+    }
+
+    const shareUrl = `${window.location.origin || "https://hirushadewminabandara.live"}${window.location.pathname || "/"}#item=${item.id}`;
+    const encodedUrl = encodeURIComponent(shareUrl);
+    const encodedTitle = encodeURIComponent(item.title);
+    if (shareXBtn) shareXBtn.href = `https://twitter.com/intent/tweet?text=${encodedTitle}&url=${encodedUrl}`;
+    if (shareLinkedinBtn) shareLinkedinBtn.href = `https://www.linkedin.com/sharing/share-offsite/?url=${encodedUrl}`;
+    if (shareEmailBtn) shareEmailBtn.href = `mailto:?subject=${encodedTitle}&body=${encodedUrl}`;
+
+    if (articlePopularList) {
+      const popularItems = allItems
+        .filter((x) => x.id !== item.id)
+        .sort((a, b) => b.popularity - a.popularity)
+        .slice(0, 3);
+
+      articlePopularList.innerHTML = popularItems
+        .map((pop) => {
+          const thumb = pop.image
+            ? `<img src="${pop.image}" alt="${pop.title}" loading="lazy" />`
+            : pop.thumbSvg || "";
+          return `
+            <button type="button" class="popular-mini-card" data-open-id="${pop.id}">
+              <span class="popular-mini-thumb">${thumb}</span>
+              <span class="popular-mini-body">
+                <span class="popular-mini-eyebrow">${pop.eyebrow}</span>
+                <span class="popular-mini-title">${pop.title}</span>
+              </span>
+            </button>
+          `;
+        })
+        .join("");
+    }
+
+    if (updateHash) {
+      const nextHash = `#item=${item.id}`;
+      if (window.location.hash !== nextHash) {
+        window.history?.pushState?.(null, "", nextHash);
+      }
+    }
+    window.scrollTo?.({ top: 0, behavior: "smooth" });
   }
 
-  function closeModal() {
-    modal?.classList.remove("open");
-  }
-
-  modalClose?.addEventListener("click", closeModal);
-  modal?.addEventListener("click", (e) => {
-    if (e.target === modal) closeModal();
+  articleBackBtn?.addEventListener("click", () => showFeedView(true));
+  articleBottomBackBtn?.addEventListener("click", () => {
+    showFeedView(true);
+    window.scrollTo?.({ top: 0, behavior: "smooth" });
   });
-  modalBody?.addEventListener("click", (e) => {
-    const inquireBtn = e.target.closest(".modal-inquire-btn");
+
+  articleTags?.addEventListener("click", (e) => {
+    const tagBtn = e.target.closest("[data-article-topic]");
+    if (!tagBtn) return;
+    state.topic = tagBtn.dataset.articleTopic;
+    showFeedView(true);
+    renderFeed();
+    window.scrollTo?.({ top: 0, behavior: "smooth" });
+  });
+
+  articlePrimaryAction?.addEventListener("click", (e) => {
+    const inquireBtn = e.target.closest(".article-inquire-btn");
     if (!inquireBtn) return;
-    closeModal();
-    if (contactTopic) {
-      contactTopic.value = inquireBtn.dataset.topic;
-    }
+    showFeedView(true);
+    if (contactTopic) contactTopic.value = inquireBtn.dataset.topic;
     document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" });
     document.getElementById("contactName")?.focus();
   });
 
+  articlePopularList?.addEventListener("click", (e) => {
+    const card = e.target.closest("[data-open-id]");
+    if (!card) return;
+    const nextItem = allItems.find((x) => x.id === card.dataset.openId);
+    openArticleView(nextItem, true);
+  });
+
+  copyLinkBtn?.addEventListener("click", async () => {
+    const url = `${window.location.origin || "https://hirushadewminabandara.live"}${window.location.pathname || "/"}#item=${activeArticleId || ""}`;
+    try {
+      await navigator.clipboard.writeText(url);
+      copyLinkBtn.setAttribute("title", "Link copied!");
+      setTimeout(() => copyLinkBtn.setAttribute("title", "Copy link"), 1800);
+    } catch {
+      // Clipboard blocked in restricted context
+    }
+  });
+
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
-      if (modal?.classList.contains("open")) closeModal();
       if (authModal?.classList.contains("open")) closeAuthModal();
       closeMobileSidebar();
     }
@@ -782,7 +892,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const openBtn = e.target.closest("[data-open-id]");
     if (openBtn) {
       const item = allItems.find((x) => x.id === openBtn.dataset.openId);
-      openItemModal(item);
+      openArticleView(item, true);
     }
   });
 
@@ -799,6 +909,7 @@ document.addEventListener("DOMContentLoaded", () => {
     state.search = value;
     if (mainSearch && mainSearch.value !== value) mainSearch.value = value;
     if (topbarSearch && topbarSearch.value !== value) topbarSearch.value = value;
+    if (activeArticleId) showFeedView(true);
     renderFeed();
   }
 
@@ -840,6 +951,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (!itemBtn) return;
 
     if (itemBtn.dataset.collection) {
+      showFeedView(true);
       state.collection = itemBtn.dataset.collection;
       state.category = "all";
       state.topic = null;
@@ -850,6 +962,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     if (itemBtn.dataset.category) {
+      showFeedView(true);
       state.collection = "all";
       state.category = itemBtn.dataset.category;
       state.topic = null;
@@ -860,6 +973,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     if (itemBtn.dataset.topic) {
+      showFeedView(true);
       state.collection = "all";
       state.category = "all";
       state.topic = itemBtn.dataset.topic;
@@ -870,6 +984,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     if (itemBtn.dataset.scroll) {
+      showFeedView(true);
       const target = document.getElementById(itemBtn.dataset.scroll);
       target?.scrollIntoView({ behavior: "smooth" });
       closeMobileSidebar();
@@ -904,7 +1019,14 @@ document.addEventListener("DOMContentLoaded", () => {
     filterToggleBtn?.setAttribute("aria-expanded", String(isHidden));
   });
   document.getElementById("brandHomeLink")?.addEventListener("click", () => {
+    showFeedView(true);
     resetFilters();
+  });
+  document.getElementById("contactQuickBtn")?.addEventListener("click", () => {
+    if (activeArticleId) showFeedView(true);
+  });
+  document.querySelector(".topbar-avatar")?.addEventListener("click", () => {
+    if (activeArticleId) showFeedView(true);
   });
   resetFilterBtn?.addEventListener("click", resetFilters);
 
@@ -977,14 +1099,22 @@ document.addEventListener("DOMContentLoaded", () => {
     authStatusMsg.textContent = `Auth UI ready for ${email || "your account"} (${authMode === "signup" ? "Sign up" : "Log in"}) — connect your backend/auth provider in js/main.js.`;
   });
 
-  // Promo Card -> Scroll to Work With Me
+  // Promo Cards -> Scroll to Work With Me
   const promoCard = document.getElementById("promoCard");
   function jumpToContact() {
+    if (activeArticleId) showFeedView(true);
     document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" });
     document.getElementById("contactName")?.focus();
   }
   promoCard?.addEventListener("click", jumpToContact);
   promoCard?.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" || e.key === " ") {
+      e.preventDefault();
+      jumpToContact();
+    }
+  });
+  articlePromoCard?.addEventListener("click", jumpToContact);
+  articlePromoCard?.addEventListener("keydown", (e) => {
     if (e.key === "Enter" || e.key === " ") {
       e.preventDefault();
       jumpToContact();
@@ -1020,6 +1150,22 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // Initial render
+  // Initial render + deep-link support
   renderFeed();
+
+  function syncFromHash() {
+    const hash = window.location.hash || "";
+    if (hash.startsWith("#item=")) {
+      const id = hash.slice(6);
+      const item = allItems.find((x) => x.id === id);
+      if (item) {
+        openArticleView(item, false);
+        return;
+      }
+    }
+    if (activeArticleId) showFeedView(false);
+  }
+
+  window.addEventListener?.("hashchange", syncFromHash);
+  syncFromHash();
 });
