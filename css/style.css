@@ -107,10 +107,17 @@ textarea {
   height: var(--topbar-h);
   background: var(--surface);
   border-bottom: 1px solid var(--border);
+}
+
+.topbar-inner {
+  max-width: 1400px;
+  width: 100%;
+  height: 100%;
+  margin: 0 auto;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0 1.25rem;
+  padding: 0 1.5rem;
   gap: 1rem;
 }
 
@@ -218,6 +225,48 @@ textarea {
   display: block;
 }
 
+.topbar-auth {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-left: 0.15rem;
+}
+
+.auth-btn-ghost {
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.82rem;
+  font-weight: 500;
+  padding: 0.38rem 0.78rem;
+  border-radius: 7px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.auth-btn-ghost:hover {
+  background: var(--surface-hover);
+}
+
+.auth-btn-primary {
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: #ffffff;
+  font-size: 0.82rem;
+  font-weight: 500;
+  padding: 0.38rem 0.82rem;
+  border-radius: 7px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.auth-btn-primary:hover {
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
+}
+
 .menu-toggle {
   display: none;
 }
@@ -228,6 +277,9 @@ textarea {
 
 .app-shell {
   display: flex;
+  max-width: 1400px;
+  width: 100%;
+  margin: 0 auto;
   min-height: calc(100vh - var(--topbar-h));
 }
 
@@ -340,8 +392,7 @@ textarea {
   display: grid;
   grid-template-columns: minmax(0, 1fr) var(--right-w);
   gap: 2.25rem;
-  padding: 1.15rem 2rem 3.5rem 1.75rem;
-  max-width: 1260px;
+  padding: 1.15rem 1.5rem 3.5rem 1.75rem;
 }
 
 .feed-column {
@@ -377,9 +428,20 @@ textarea {
   color: var(--border-strong);
 }
 
-.breadcrumb-current {
+.breadcrumb-current,
+.breadcrumb-current-btn {
+  border: none;
+  background: transparent;
+  padding: 0;
+  font-size: 0.8rem;
   color: var(--text);
   font-weight: 500;
+  cursor: pointer;
+}
+
+.breadcrumb-current-btn:hover {
+  color: var(--accent);
+  text-decoration: underline;
 }
 
 /* Hero Banner */
@@ -1082,6 +1144,84 @@ textarea {
   color: var(--text);
 }
 
+/* Auth Modal */
+.auth-modal-content {
+  max-width: 440px;
+}
+
+.auth-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.35rem;
+  background: var(--surface-muted);
+  padding: 0.25rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.auth-tab {
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  font-weight: 500;
+  padding: 0.45rem 0.75rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.auth-tab.active {
+  background: var(--surface);
+  color: var(--text);
+  font-weight: 600;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+}
+
+.auth-oauth-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.auth-provider-btn {
+  width: 100%;
+  padding: 0.55rem 0.85rem;
+  font-size: 0.86rem;
+}
+
+.auth-divider {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 1rem 0;
+  color: var(--text-muted);
+  font-size: 0.78rem;
+}
+
+.auth-divider::before,
+.auth-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+.auth-submit-btn {
+  width: 100%;
+  padding: 0.62rem 1rem;
+}
+
+.auth-status-msg {
+  margin-top: 0.85rem;
+  padding: 0.65rem 0.8rem;
+  border-radius: 8px;
+  background: var(--accent-soft);
+  color: var(--text);
+  font-size: 0.82rem;
+  line-height: 1.45;
+}
+
 /* ==========================================================================
    Responsive Breakpoints
    ========================================================================== */
@@ -1140,11 +1280,15 @@ textarea {
 }
 
 @media (max-width: 640px) {
-  .topbar {
+  .topbar-inner {
     padding: 0 0.85rem;
   }
 
   .topbar-search {
+    display: none;
+  }
+
+  .auth-btn-ghost {
     display: none;
   }
 

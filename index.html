@@ -79,46 +79,52 @@
 <body>
   <!-- Top Navigation Header -->
   <header class="topbar">
-    <div class="topbar-left">
-      <button type="button" class="topbar-icon-btn menu-toggle" id="menuToggle" aria-label="Toggle navigation sidebar" aria-expanded="false">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <line x1="3" y1="6" x2="21" y2="6" />
-          <line x1="3" y1="12" x2="21" y2="12" />
-          <line x1="3" y1="18" x2="21" y2="18" />
-        </svg>
-      </button>
-      <a href="#top" class="brand" id="brandHomeLink" aria-label="Hirusha Dewmina Bandara Home">
-        <img src="assets/favicon-animated.svg" alt="" class="brand-logo" width="28" height="28" aria-hidden="true" />
-        <span class="brand-title">Hirusha Dewmina</span>
-      </a>
-    </div>
-
-    <div class="topbar-right">
-      <div class="topbar-search">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <circle cx="11" cy="11" r="8" />
-          <line x1="21" y1="21" x2="16.65" y2="16.65" />
-        </svg>
-        <input type="search" id="topbarSearch" placeholder="Search" aria-label="Quick search portfolio" autocomplete="off" />
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <button type="button" class="topbar-icon-btn menu-toggle" id="menuToggle" aria-label="Toggle navigation sidebar" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+        <a href="#top" class="brand" id="brandHomeLink" aria-label="Hirusha Dewmina Bandara Home">
+          <img src="assets/favicon-animated.svg" alt="" class="brand-logo" width="28" height="28" aria-hidden="true" />
+          <span class="brand-title">Hirusha Dewmina</span>
+        </a>
       </div>
-      <button type="button" class="topbar-icon-btn" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">
-        <svg id="themeIconSun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <circle cx="12" cy="12" r="4" />
-          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
-        </svg>
-        <svg id="themeIconMoon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none;">
-          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
-        </svg>
-      </button>
-      <a href="#contact" class="topbar-icon-btn" id="contactQuickBtn" aria-label="Jump to contact section" title="Work With Me">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" />
-          <path d="M13.73 21a2 2 0 0 1-3.46 0" />
-        </svg>
-      </a>
-      <a href="#contact" class="topbar-avatar" title="Hirusha Dewmina Bandara — Open for Projects &amp; Internships">
-        <img src="assets/favicon.svg" alt="HDB." width="28" height="28" />
-      </a>
+
+      <div class="topbar-right">
+        <div class="topbar-search">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+          <input type="search" id="topbarSearch" placeholder="Search" aria-label="Quick search portfolio" autocomplete="off" />
+        </div>
+        <button type="button" class="topbar-icon-btn" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">
+          <svg id="themeIconSun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <svg id="themeIconMoon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none;">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+        <a href="#contact" class="topbar-icon-btn" id="contactQuickBtn" aria-label="Jump to contact section" title="Work With Me">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" />
+            <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+          </svg>
+        </a>
+        <div class="topbar-auth">
+          <button type="button" class="auth-btn-ghost" id="loginBtn">Log in</button>
+          <button type="button" class="auth-btn-primary" id="signupBtn">Sign up</button>
+        </div>
+        <a href="#contact" class="topbar-avatar" title="Hirusha Dewmina Bandara — Open for Projects &amp; Internships">
+          <img src="assets/favicon.svg" alt="HDB." width="28" height="28" />
+        </a>
+      </div>
     </div>
   </header>
 
@@ -274,11 +280,11 @@
       <main class="feed-column" id="top">
         <!-- Breadcrumb -->
         <nav class="breadcrumb" id="breadcrumb" aria-label="Breadcrumb">
-          <button type="button" class="breadcrumb-link" data-reset="true">Home</button>
+          <button type="button" class="breadcrumb-link" id="breadcrumbHome" data-reset="true">Home</button>
           <span class="breadcrumb-sep">/</span>
-          <span class="breadcrumb-link-muted">Collections</span>
+          <button type="button" class="breadcrumb-link" id="breadcrumbMiddle">Collections</button>
           <span class="breadcrumb-sep">/</span>
-          <span class="breadcrumb-current" id="breadcrumbCurrent">All Work</span>
+          <button type="button" class="breadcrumb-current-btn" id="breadcrumbCurrent" title="Toggle collection filter">All Work</button>
         </nav>
 
         <!-- Hero Banner Card -->
@@ -434,6 +440,51 @@
       </div>
       <h2 id="modalTitle" class="modal-title"></h2>
       <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Login / Sign Up Modal -->
+  <div class="modal-backdrop" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
+    <div class="modal-content auth-modal-content">
+      <div class="modal-top-row">
+        <span class="modal-eyebrow">HDB Account</span>
+        <button type="button" class="modal-close" id="authModalClose" aria-label="Close authentication modal">&times;</button>
+      </div>
+      <h2 id="authModalTitle" class="modal-title">Sign in to HDB</h2>
+      <p class="card-muted" id="authModalSubtitle">Access saved items, notes, and collaborator resources.</p>
+
+      <div class="auth-tabs" role="tablist" aria-label="Authentication mode">
+        <button type="button" class="auth-tab active" data-auth-mode="login" role="tab" aria-selected="true">Log in</button>
+        <button type="button" class="auth-tab" data-auth-mode="signup" role="tab" aria-selected="false">Sign up</button>
+      </div>
+
+      <div class="auth-oauth-stack">
+        <button type="button" class="secondary-btn auth-provider-btn" data-provider="GitHub">
+          <span>Continue with GitHub</span>
+        </button>
+        <button type="button" class="secondary-btn auth-provider-btn" data-provider="Google">
+          <span>Continue with Google</span>
+        </button>
+      </div>
+
+      <div class="auth-divider"><span>or</span></div>
+
+      <form id="authForm">
+        <div class="form-group" id="authNameGroup" hidden>
+          <label for="authName">Full Name</label>
+          <input type="text" id="authName" class="form-input" placeholder="Hirusha Dewmina" />
+        </div>
+        <div class="form-group">
+          <label for="authEmail">Email address</label>
+          <input type="email" id="authEmail" class="form-input" placeholder="you@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="authPassword">Password</label>
+          <input type="password" id="authPassword" class="form-input" placeholder="••••••••" required minlength="6" />
+        </div>
+        <button type="submit" class="primary-btn auth-submit-btn" id="authSubmitBtn">Log in</button>
+        <p class="auth-status-msg" id="authStatusMsg" role="status" aria-live="polite" hidden></p>
+      </form>
     </div>
   </div>
 

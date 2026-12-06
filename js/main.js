@@ -493,6 +493,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const topbarSearch = document.getElementById("topbarSearch");
   const filterToggleBtn = document.getElementById("filterToggleBtn");
   const filterDrawer = document.getElementById("filterDrawer");
+  const breadcrumbMiddle = document.getElementById("breadcrumbMiddle");
   const breadcrumbCurrent = document.getElementById("breadcrumbCurrent");
   const collectionTitle = document.getElementById("collectionTitle");
   const collectionSubtitle = document.getElementById("collectionSubtitle");
@@ -570,6 +571,7 @@ document.addEventListener("DOMContentLoaded", () => {
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
       if (modal?.classList.contains("open")) closeModal();
+      if (authModal?.classList.contains("open")) closeAuthModal();
       closeMobileSidebar();
     }
   });
@@ -626,17 +628,28 @@ document.addEventListener("DOMContentLoaded", () => {
   function updateHeaderAndControls() {
     // Update banner title & breadcrumb
     const meta = COLLECTION_META[state.collection] || COLLECTION_META.all;
+    let middleCrumb = "Collections";
     let currentCrumb = meta.label;
     let titleText = meta.title;
     let subtitleText = meta.subtitle;
 
-    if (state.category !== "all" && state.collection === "all") {
+    if (state.category !== "all") {
       const catLabel = CATEGORY_LABELS[state.category] || state.category;
+      if (state.collection !== "all") {
+        middleCrumb = meta.label;
+      }
       currentCrumb = catLabel;
-      titleText = catLabel;
-      subtitleText = `Curated projects, skills, services, and notes focused on ${catLabel}.`;
+      if (state.collection === "all") {
+        titleText = catLabel;
+        subtitleText = `Curated projects, skills, services, and notes focused on ${catLabel}.`;
+      }
     }
     if (state.topic) {
+      if (state.collection !== "all") {
+        middleCrumb = meta.label;
+      } else if (state.category !== "all") {
+        middleCrumb = CATEGORY_LABELS[state.category] || state.category;
+      }
       currentCrumb = `# ${state.topic}`;
       if (state.collection === "all" && state.category === "all") {
         titleText = `# ${state.topic}`;
@@ -644,6 +657,7 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     }
 
+    if (breadcrumbMiddle) breadcrumbMiddle.textContent = middleCrumb;
     if (breadcrumbCurrent) breadcrumbCurrent.textContent = currentCrumb;
     if (collectionTitle) collectionTitle.textContent = titleText;
     if (collectionSubtitle) collectionSubtitle.textContent = subtitleText;
@@ -745,8 +759,13 @@ document.addEventListener("DOMContentLoaded", () => {
     state.category = "all";
     state.topic = null;
     state.search = "";
+    state.sort = "default";
     if (mainSearch) mainSearch.value = "";
     if (topbarSearch) topbarSearch.value = "";
+    if (filterDrawer) {
+      filterDrawer.hidden = true;
+      filterToggleBtn?.setAttribute("aria-expanded", "false");
+    }
     renderFeed();
   }
 
@@ -858,11 +877,105 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   // Breadcrumb & Brand Reset
-  document.querySelector("[data-reset='true']")?.addEventListener("click", resetFilters);
+  document.querySelector("[data-reset='true']")?.addEventListener("click", () => {
+    resetFilters();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+  breadcrumbMiddle?.addEventListener("click", () => {
+    if (state.collection !== "all" && (state.topic || state.category !== "all")) {
+      state.topic = null;
+      state.category = "all";
+      renderFeed();
+      return;
+    }
+    state.collection = "all";
+    state.category = "all";
+    state.topic = null;
+    renderFeed();
+    if (filterDrawer && filterDrawer.hidden) {
+      filterDrawer.hidden = false;
+      filterToggleBtn?.setAttribute("aria-expanded", "true");
+    }
+  });
+  breadcrumbCurrent?.addEventListener("click", () => {
+    if (!filterDrawer) return;
+    const isHidden = filterDrawer.hidden;
+    filterDrawer.hidden = !isHidden;
+    filterToggleBtn?.setAttribute("aria-expanded", String(isHidden));
+  });
   document.getElementById("brandHomeLink")?.addEventListener("click", () => {
     resetFilters();
   });
   resetFilterBtn?.addEventListener("click", resetFilters);
+
+  // Login / Sign Up Modal
+  const authModal = document.getElementById("authModal");
+  const authModalClose = document.getElementById("authModalClose");
+  const authModalTitle = document.getElementById("authModalTitle");
+  const authModalSubtitle = document.getElementById("authModalSubtitle");
+  const authNameGroup = document.getElementById("authNameGroup");
+  const authSubmitBtn = document.getElementById("authSubmitBtn");
+  const authStatusMsg = document.getElementById("authStatusMsg");
+  const authForm = document.getElementById("authForm");
+  const loginBtn = document.getElementById("loginBtn");
+  const signupBtn = document.getElementById("signupBtn");
+  let authMode = "login";
+
+  function setAuthMode(mode) {
+    authMode = mode;
+    const isSignup = mode === "signup";
+    if (authModalTitle) authModalTitle.textContent = isSignup ? "Create an HDB account" : "Sign in to HDB";
+    if (authModalSubtitle) {
+      authModalSubtitle.textContent = isSignup
+        ? "Create an account to save projects, reading notes, and inquiries."
+        : "Access saved items, notes, and collaborator resources.";
+    }
+    if (authNameGroup) authNameGroup.hidden = !isSignup;
+    if (authSubmitBtn) authSubmitBtn.textContent = isSignup ? "Sign up" : "Log in";
+    if (authStatusMsg) authStatusMsg.hidden = true;
+    document.querySelectorAll(".auth-tab").forEach((tab) => {
+      const active = tab.dataset.authMode === mode;
+      tab.classList.toggle("active", active);
+      tab.setAttribute("aria-selected", String(active));
+    });
+  }
+
+  function openAuthModal(mode = "login") {
+    setAuthMode(mode);
+    authModal?.classList.add("open");
+    document.getElementById("authEmail")?.focus();
+  }
+
+  function closeAuthModal() {
+    authModal?.classList.remove("open");
+  }
+
+  loginBtn?.addEventListener("click", () => openAuthModal("login"));
+  signupBtn?.addEventListener("click", () => openAuthModal("signup"));
+  authModalClose?.addEventListener("click", closeAuthModal);
+  authModal?.addEventListener("click", (e) => {
+    if (e.target === authModal) closeAuthModal();
+  });
+
+  document.querySelectorAll(".auth-tab").forEach((tab) => {
+    tab.addEventListener("click", () => setAuthMode(tab.dataset.authMode));
+  });
+
+  document.querySelectorAll(".auth-provider-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      if (!authStatusMsg) return;
+      authStatusMsg.hidden = false;
+      authStatusMsg.textContent = `${btn.dataset.provider} sign-in UI is ready — connect an auth provider (e.g. Supabase, Firebase, or Auth0) in js/main.js to activate live accounts.`;
+    });
+  });
+
+  authForm?.addEventListener("submit", (e) => {
+    e.preventDefault();
+    if (!authStatusMsg) return;
+    const email = document.getElementById("authEmail")?.value.trim();
+    authStatusMsg.hidden = false;
+    authStatusMsg.textContent = `Auth UI ready for ${email || "your account"} (${authMode === "signup" ? "Sign up" : "Log in"}) — connect your backend/auth provider in js/main.js.`;
+  });
 
   // Promo Card -> Scroll to Work With Me
   const promoCard = document.getElementById("promoCard");
