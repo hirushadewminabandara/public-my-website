@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>One Laptop, 72 Nodes, Five Layers: NS-3 Disaster Resilience | Hirusha Dewmina Bandara</title>
+  <meta name="description" content="Simulating a 72-node, 5-layer SAGIN network for Indo-Pacific disaster resilience in NS-3.41 on a single Windows laptop — no cluster, no cloud." />
+  <meta name="author" content="Hirusha Dewmina Bandara" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="canonical" href="https://hirushadewminabandara.live/blogs/ns3-disaster-resilience-sagin.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Hirusha Dewmina Bandara" />
+  <meta property="og:title" content="One Laptop, 72 Nodes, Five Layers: NS-3 Disaster Resilience | Hirusha Dewmina Bandara" />
+  <meta property="og:description" content="Simulating a 72-node, 5-layer SAGIN network for Indo-Pacific disaster resilience in NS-3.41 on a single Windows laptop — no cluster, no cloud." />
+  <meta property="og:url" content="https://hirushadewminabandara.live/blogs/ns3-disaster-resilience-sagin.html" />
+  <meta property="og:image" content="https://hirushadewminabandara.live/assets/blog-ns3.jpg" />
+  <meta property="article:published_time" content="2026-12-04" />
+  <meta property="article:author" content="Hirusha Dewmina Bandara" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="One Laptop, 72 Nodes, Five Layers: NS-3 Disaster Resilience | Hirusha Dewmina Bandara" />
+  <meta name="twitter:description" content="Simulating a 72-node, 5-layer SAGIN network for Indo-Pacific disaster resilience in NS-3.41 on a single Windows laptop." />
+  <meta name="twitter:image" content="https://hirushadewminabandara.live/assets/blog-ns3.jpg" />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon-animated.svg" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "One Laptop, 72 Nodes, Five Layers: NS-3 Disaster Resilience",
+        "description": "Simulating a 72-node, 5-layer SAGIN network for Indo-Pacific disaster resilience in NS-3.41 on a single Windows laptop — no cluster, no cloud.",
+        "image": "https://hirushadewminabandara.live/assets/blog-ns3.jpg",
+        "datePublished": "2026-12-04",
+        "dateModified": "2026-12-08",
+        "mainEntityOfPage": "https://hirushadewminabandara.live/blogs/ns3-disaster-resilience-sagin.html",
+        "keywords": ["NS-3", "Networking", "Disaster Response", "WSL2", "SAGIN"],
+        "author": {
+          "@type": "Person",
+          "@id": "https://hirushadewminabandara.live/#person",
+          "name": "Hirusha Dewmina Bandara",
+          "url": "https://hirushadewminabandara.live/"
+        },
+        "publisher": {
+          "@type": "Person",
+          "name": "Hirusha Dewmina Bandara",
+          "url": "https://hirushadewminabandara.live/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://hirushadewminabandara.live/" },
+          { "@type": "ListItem", "position": 2, "name": "One Laptop, 72 Nodes, Five Layers: NS-3 Disaster Resilience", "item": "https://hirushadewminabandara.live/blogs/ns3-disaster-resilience-sagin.html" }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <a href="../index.html" class="brand" aria-label="Hirusha Dewmina Bandara Home">
+          <img src="../assets/favicon-animated.svg" alt="" class="brand-logo" width="28" height="28" aria-hidden="true" />
+          <span class="brand-title">Hirusha Dewmina</span>
+        </a>
+      </div>
+      <div class="topbar-right">
+        <button type="button" class="topbar-icon-btn" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">
+          <svg id="themeIconSun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <svg id="themeIconMoon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none;">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+        <a href="../index.html#contact" class="topbar-avatar" title="Hirusha Dewmina Bandara — Work With Me">
+          <img src="../assets/favicon.svg" alt="HDB." width="28" height="28" />
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="article-workspace" aria-label="Article reader">
+    <div class="article-hero-wrapper">
+      <article class="article-hero-card">
+        <div class="article-hero-info">
+          <div class="article-meta-row">
+            <div class="article-meta-left">
+              <span class="article-badge">ARTICLE</span>
+              <span class="article-date">Dec 2026</span>
+            </div>
+            <a href="../index.html" class="article-back-btn">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="19" y1="12" x2="5" y2="12" />
+                <polyline points="12 19 5 12 12 5" />
+              </svg>
+              <span>All Work</span>
+            </a>
+          </div>
+          <h1 class="article-title">One Laptop, 72 Nodes, Five Layers: NS-3 Disaster Resilience</h1>
+          <div class="feed-tags article-tags">
+            <span class="topic-pill topic-sky"># NS-3</span>
+            <span class="topic-pill topic-lavender"># Networking</span>
+            <span class="topic-pill topic-mint"># Disaster Response</span>
+            <span class="topic-pill topic-sand"># WSL2</span>
+            <span class="topic-pill topic-sage"># SAGIN</span>
+          </div>
+          <p class="article-summary">Simulating a 72-node, 5-layer SAGIN network for Indo-Pacific disaster resilience in NS-3.41 on a single Windows laptop — no cluster, no cloud.</p>
+          <div class="article-actions-row">
+            <a href="../projects/indo-pacific-resilient-comms.html" class="primary-btn">Related Framework &rarr;</a>
+          </div>
+        </div>
+        <div class="article-hero-media">
+          <img src="../assets/blog-ns3.jpg" alt="NS-3 Disaster Resilience SAGIN Network Simulation" />
+        </div>
+      </article>
+    </div>
+
+    <div class="article-body-layout">
+      <div class="article-prose-column">
+        <div class="article-prose">
+          <p>72 nodes across 5 layers: VLEO satellites, HAPS, UAVs, and a ground mesh, all running inside one NS-3.41 simulation on a single Windows laptop. No cluster. No cloud.</p>
+          <p>It is a disaster-resilience network for the Indo-Pacific — built to keep a packet moving when the grid goes down and a sky layer drops out.</p>
+          <p>The hard part is not the node count.</p>
+          <p>It is keeping connectivity alive when infrastructure disappears.</p>
+
+          <h3>The Topology</h3>
+          <p>The stack is five layers deep:</p>
+          <ul>
+            <li><strong>VLEO satellites</strong> — wide but short-lived coverage over the disaster zone</li>
+            <li><strong>HAPS</strong> — persistent regional relay holding the backbone steady</li>
+            <li><strong>UAVs</strong> — re-tasked toward whichever island or region lost its link</li>
+            <li><strong>Ground mesh</strong> — 868 MHz sub-GHz, 802.15.4g, chosen for range over throughput because it keeps working when licensed infrastructure fails</li>
+            <li><strong>DTN overlay</strong> — store-and-forward underneath everything, holding packets when a link is simply absent instead of treating loss as a retry error</li>
+          </ul>
+
+          <h3>The Routing</h3>
+          <p>A packet hopping VLEO to HAPS to UAV to ground crosses four different delay and Doppler regimes. That is where ACLRP comes in — a cross-layer router that sits on top of the DTN overlay. When a sky layer drops out, ACLRP reroutes through whatever layer is still alive. When nothing is alive, DTN stores and forwards until a path reappears.</p>
+
+          <h3>The Environment</h3>
+          <p>NS-3.41, running inside WSL2, on one Windows laptop. Everything is reproducible on hardware anyone in the lab already owns. No cluster time, no cloud bill, no remote cluster dependency.</p>
+
+          <h3>The Trade-Offs</h3>
+          <p>The ground mesh runs 868 MHz because range matters more than throughput when the grid is down. You sacrifice bandwidth for reach, and you accept that some links will simply be absent. That is exactly why DTN sits underneath ACLRP — the network is designed to degrade gracefully, not to fail hard.</p>
+
+          <h3>Bottom Line</h3>
+          <p>Disaster resilience is not about building the most powerful network. It is about building a network that keeps working when the powerful one is gone. One laptop, 72 nodes, five layers — and a packet that keeps moving.</p>
+        </div>
+        <div class="article-bottom-nav">
+          <a href="../index.html" class="secondary-btn">&larr; Back to Portfolio</a>
+        </div>
+      </div>
+
+      <aside class="article-aside" aria-label="Related work and author">
+        <a href="../index.html#contact" class="article-promo-card" style="text-decoration:none;">
+          <div class="article-promo-top">
+            <div class="article-promo-title">Work With<br />Hirusha</div>
+            <p class="article-promo-desc">Custom web apps, interactive 3D dashboards, and ICT prototypes.</p>
+          </div>
+          <div class="article-promo-footer">
+            <strong>HDB.</strong> <span>Portfolio &amp; Services</span>
+          </div>
+        </a>
+
+        <h2 class="article-popular-heading">More on This Site</h2>
+        <div class="article-popular-list">
+          <a href="encryption-is-not-a-firewall-for-ai.html" class="popular-mini-card" style="text-decoration:none;">
+            <span class="popular-mini-thumb"><img src="../assets/blog-ai-security.jpg" alt="Encryption Is Not a Firewall for AI" loading="lazy" /></span>
+            <span class="popular-mini-body">
+              <span class="popular-mini-eyebrow">Blog &bull; Dec 2026</span>
+              <span class="popular-mini-title">Encryption Is Not a Firewall for AI</span>
+            </span>
+          </a>
+          <a href="../projects/indo-pacific-resilient-comms.html" class="popular-mini-card" style="text-decoration:none;">
+            <span class="popular-mini-thumb"><img src="../assets/indo-pacific-comms.png" alt="Indo-Pacific Resilient Comms Framework" loading="lazy" /></span>
+            <span class="popular-mini-body">
+              <span class="popular-mini-eyebrow">Project</span>
+              <span class="popular-mini-title">Indo-Pacific Resilient Comms Framework</span>
+            </span>
+          </a>
+          <a href="../projects/sphere-envelope-uav-evolver.html" class="popular-mini-card" style="text-decoration:none;">
+            <span class="popular-mini-thumb"><img src="../assets/uav-evolver.png" alt="Sphere-Envelope UAV Evolver v5" loading="lazy" /></span>
+            <span class="popular-mini-body">
+              <span class="popular-mini-eyebrow">Project</span>
+              <span class="popular-mini-title">Sphere-Envelope UAV Evolver v5</span>
+            </span>
+          </a>
+        </div>
+      </aside>
+    </div>
+
+    <footer class="site-footer">
+      <p>&copy; <span id="year">2026</span> Hirusha Dewmina Bandara &bull; <a href="https://hirushadewminabandara.live/">hirushadewminabandara.live</a></p>
+    </footer>
+  </main>
+
+  <script src="../js/standalone.js"></script>
+</body>
+</html>

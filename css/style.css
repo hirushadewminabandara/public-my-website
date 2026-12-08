@@ -763,6 +763,7 @@ textarea {
 
 .feed-title-btn:hover {
   color: var(--accent);
+  text-decoration: none;
 }
 
 .feed-desc {
@@ -1310,6 +1311,7 @@ textarea {
 .article-back-btn:hover {
   background: var(--accent);
   border-color: var(--accent);
+  text-decoration: none;
 }
 
 .article-hero-card {
@@ -1470,6 +1472,16 @@ textarea {
 
 .article-prose p {
   margin-bottom: 1.25rem;
+}
+
+.article-prose ul,
+.article-prose ol {
+  padding-left: 1.4rem;
+  margin-bottom: 1.25rem;
+}
+
+.article-prose li {
+  margin-bottom: 0.45rem;
 }
 
 .article-prose a {

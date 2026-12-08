@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KDU Study Finder — Campus Resource Web App | Hirusha Dewmina Bandara</title>
+  <meta name="description" content="KDU Study Finder is an open-source web application built by Hirusha Dewmina Bandara to help KDU students locate study spaces, lecture resources, and campus facilities." />
+  <meta name="author" content="Hirusha Dewmina Bandara" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="canonical" href="https://hirushadewminabandara.live/projects/kdu-study-finder.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Hirusha Dewmina Bandara" />
+  <meta property="og:title" content="KDU Study Finder | Hirusha Dewmina Bandara" />
+  <meta property="og:description" content="First-year final project helping KDU students quickly locate study spaces, lecture resources, and campus facilities." />
+  <meta property="og:url" content="https://hirushadewminabandara.live/projects/kdu-study-finder.html" />
+  <meta property="og:image" content="https://hirushadewminabandara.live/assets/kdu-study-finder.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="KDU Study Finder | Hirusha Dewmina Bandara" />
+  <meta name="twitter:description" content="Open-source campus web app helping KDU students locate study spaces and resources." />
+  <meta name="twitter:image" content="https://hirushadewminabandara.live/assets/kdu-study-finder.jpg" />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon-animated.svg" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "KDU Study Finder",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web",
+        "description": "First-year final project built to help KDU students quickly locate study spaces, lecture resources, and campus facilities through a clean web interface.",
+        "image": "https://hirushadewminabandara.live/assets/kdu-study-finder.jpg",
+        "url": "https://hirushadewminabandara.live/projects/kdu-study-finder.html",
+        "codeRepository": "https://github.com/hirushadewminabandara/kdu-study-finder",
+        "keywords": ["KDU Study Finder", "KDU", "Web App", "Student Portal"],
+        "author": {
+          "@type": "Person",
+          "@id": "https://hirushadewminabandara.live/#person",
+          "name": "Hirusha Dewmina Bandara",
+          "url": "https://hirushadewminabandara.live/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://hirushadewminabandara.live/" },
+          { "@type": "ListItem", "position": 2, "name": "KDU Study Finder", "item": "https://hirushadewminabandara.live/projects/kdu-study-finder.html" }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <a href="../index.html" class="brand" aria-label="Hirusha Dewmina Bandara Home">
+          <img src="../assets/favicon-animated.svg" alt="" class="brand-logo" width="28" height="28" aria-hidden="true" />
+          <span class="brand-title">Hirusha Dewmina</span>
+        </a>
+      </div>
+      <div class="topbar-right">
+        <button type="button" class="topbar-icon-btn" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">
+          <svg id="themeIconSun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <svg id="themeIconMoon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none;">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+        <a href="../index.html#contact" class="topbar-avatar" title="Hirusha Dewmina Bandara — Work With Me">
+          <img src="../assets/favicon.svg" alt="HDB." width="28" height="28" />
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="article-workspace" aria-label="Project details">
+    <div class="article-hero-wrapper">
+      <article class="article-hero-card">
+        <div class="article-hero-info">
+          <div class="article-meta-row">
+            <div class="article-meta-left">
+              <span class="article-badge">PROJECT</span>
+              <span class="article-date">Web &amp; Apps</span>
+            </div>
+            <a href="../index.html" class="article-back-btn">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="19" y1="12" x2="5" y2="12" />
+                <polyline points="12 19 5 12 12 5" />
+              </svg>
+              <span>All Work</span>
+            </a>
+          </div>
+          <h1 class="article-title">KDU Study Finder</h1>
+          <div class="feed-tags article-tags">
+            <span class="topic-pill topic-sky"># Year 1 Final</span>
+            <span class="topic-pill topic-lavender"># Web App</span>
+            <span class="topic-pill topic-mint"># GitHub</span>
+            <span class="topic-pill topic-sand"># KDU</span>
+          </div>
+          <p class="article-summary">First-year final project built to help KDU students quickly locate study spaces, lecture resources, and campus facilities through a clean web interface.</p>
+          <div class="article-actions-row">
+            <a href="https://github.com/hirushadewminabandara/kdu-study-finder" target="_blank" rel="noopener" class="primary-btn">Open on GitHub &rarr;</a>
+          </div>
+        </div>
+        <div class="article-hero-media">
+          <img src="../assets/kdu-study-finder.jpg" alt="KDU Study Finder Web Application" />
+        </div>
+      </article>
+    </div>
+
+    <div class="article-body-layout">
+      <div class="article-prose-column">
+        <div class="article-prose">
+          <div style="margin-bottom:1.35rem;">
+            <svg viewBox="0 0 360 110" width="100%" height="110" style="background:var(--surface-subtle);border:1px solid var(--border);border-radius:8px;margin-bottom:0.85rem;">
+              <rect x="18" y="34" width="96" height="42" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+              <text x="66" y="59" text-anchor="middle" font-size="11" fill="var(--text)" font-family="monospace">Student UI</text>
+              <line x1="114" y1="55" x2="152" y2="55" stroke="var(--accent)" stroke-width="2"/>
+              <rect x="152" y="34" width="96" height="42" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+              <text x="200" y="59" text-anchor="middle" font-size="11" fill="var(--text)" font-family="monospace">Search/Filter</text>
+              <line x1="248" y1="55" x2="280" y2="55" stroke="var(--accent)" stroke-width="2"/>
+              <rect x="280" y="34" width="64" height="42" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+              <text x="312" y="59" text-anchor="middle" font-size="11" fill="var(--text)" font-family="monospace">Spaces</text>
+            </svg>
+          </div>
+          <h3>Problem</h3>
+          <p>New and returning undergraduates at KDU often spend unnecessary time figuring out which campus study rooms, labs, and facility areas fit quiet individual study versus group collaboration.</p>
+          <h3>Architecture</h3>
+          <p>Built as a first-year final project, <strong>KDU Study Finder</strong> pairs a clean browser UI with structured search and filter controls so students can browse campus spaces and lecture resources in seconds without navigating heavy institutional portals.</p>
+          <h3>Outcome</h3>
+          <p>Shipped and published open-source on <a href="https://github.com/hirushadewminabandara/kdu-study-finder" target="_blank" rel="noopener">GitHub</a>, establishing the foundation for my subsequent campus tooling and web UI architecture.</p>
+        </div>
+        <div class="article-bottom-nav">
+          <a href="../index.html" class="secondary-btn">&larr; Back to Portfolio</a>
+        </div>
+      </div>
+
+      <aside class="article-aside" aria-label="Related work and author">
+        <a href="../index.html#contact" class="article-promo-card" style="text-decoration:none;">
+          <div class="article-promo-top">
+            <div class="article-promo-title">Work With<br />Hirusha</div>
+            <p class="article-promo-desc">Custom web apps, interactive 3D dashboards, and ICT prototypes.</p>
+          </div>
+          <div class="article-promo-footer">
+            <strong>HDB.</strong> <span>Portfolio &amp; Services</span>
+          </div>
+        </a>
+
+        <h2 class="article-popular-heading">More on This Site</h2>
+        <div class="article-popular-list">
+          <a href="sphere-envelope-uav-evolver.html" class="popular-mini-card" style="text-decoration:none;">
+            <span class="popular-mini-thumb"><img src="../assets/uav-evolver.png" alt="Sphere-Envelope UAV Evolver v5" loading="lazy" /></span>
+            <span class="popular-mini-body">
+              <span class="popular-mini-eyebrow">Project</span>
+              <span class="popular-mini-title">Sphere-Envelope UAV Evolver v5</span>
+            </span>
+          </a>
+          <a href="../blogs/getting-started-with-web-and-ict-fundamentals.html" class="popular-mini-card" style="text-decoration:none;">
+            <span class="popular-mini-thumb"><img src="../assets/blog-ict-fundamentals.svg" alt="Web & ICT Fundamentals" loading="lazy" /></span>
+            <span class="popular-mini-body">
+              <span class="popular-mini-eyebrow">Blog &bull; Nov 2026</span>
+              <span class="popular-mini-title">Getting Started with Web &amp; ICT Fundamentals</span>
+            </span>
+          </a>
+          <a href="../blogs/why-i-built-my-own-corner-on-the-web.html" class="popular-mini-card" style="text-decoration:none;">
+            <span class="popular-mini-thumb"><img src="../assets/blog-corner-web.svg" alt="Why I Built My Own Corner on the Web" loading="lazy" /></span>
+            <span class="popular-mini-body">
+              <span class="popular-mini-eyebrow">Blog &bull; Oct 2026</span>
+              <span class="popular-mini-title">Why I Built My Own Corner on the Web</span>
+            </span>
+          </a>
+        </div>
+      </aside>
+    </div>
+
+    <footer class="site-footer">
+      <p>&copy; <span id="year">2026</span> Hirusha Dewmina Bandara &bull; <a href="https://hirushadewminabandara.live/">hirushadewminabandara.live</a></p>
+    </footer>
+  </main>
+
+  <script src="../js/standalone.js"></script>
+</body>
+</html>

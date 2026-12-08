@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Encryption Is Not a Firewall for AI | Hirusha Dewmina Bandara</title>
+  <meta name="description" content="Why encrypting model weights and training data does not make an AI pipeline secure — and what actually closes the gap." />
+  <meta name="author" content="Hirusha Dewmina Bandara" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="canonical" href="https://hirushadewminabandara.live/blogs/encryption-is-not-a-firewall-for-ai.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Hirusha Dewmina Bandara" />
+  <meta property="og:title" content="Encryption Is Not a Firewall for AI | Hirusha Dewmina Bandara" />
+  <meta property="og:description" content="Why encrypting model weights and training data does not make an AI pipeline secure — and what actually closes the gap." />
+  <meta property="og:url" content="https://hirushadewminabandara.live/blogs/encryption-is-not-a-firewall-for-ai.html" />
+  <meta property="og:image" content="https://hirushadewminabandara.live/assets/blog-ai-security.jpg" />
+  <meta property="article:published_time" content="2026-12-01" />
+  <meta property="article:author" content="Hirusha Dewmina Bandara" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Encryption Is Not a Firewall for AI | Hirusha Dewmina Bandara" />
+  <meta name="twitter:description" content="Why encrypting model weights and training data does not make an AI pipeline secure — and what actually closes the gap." />
+  <meta name="twitter:image" content="https://hirushadewminabandara.live/assets/blog-ai-security.jpg" />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon-animated.svg" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "Encryption Is Not a Firewall for AI",
+        "description": "Why encrypting model weights and training data does not make an AI pipeline secure — and what actually closes the gap.",
+        "image": "https://hirushadewminabandara.live/assets/blog-ai-security.jpg",
+        "datePublished": "2026-12-01",
+        "dateModified": "2026-12-08",
+        "mainEntityOfPage": "https://hirushadewminabandara.live/blogs/encryption-is-not-a-firewall-for-ai.html",
+        "keywords": ["AI Security", "Encryption", "Web Security", "Prompt Injection"],
+        "author": {
+          "@type": "Person",
+          "@id": "https://hirushadewminabandara.live/#person",
+          "name": "Hirusha Dewmina Bandara",
+          "url": "https://hirushadewminabandara.live/"
+        },
+        "publisher": {
+          "@type": "Person",
+          "name": "Hirusha Dewmina Bandara",
+          "url": "https://hirushadewminabandara.live/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://hirushadewminabandara.live/" },
+          { "@type": "ListItem", "position": 2, "name": "Encryption Is Not a Firewall for AI", "item": "https://hirushadewminabandara.live/blogs/encryption-is-not-a-firewall-for-ai.html" }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <a href="../index.html" class="brand" aria-label="Hirusha Dewmina Bandara Home">
+          <img src="../assets/favicon-animated.svg" alt="" class="brand-logo" width="28" height="28" aria-hidden="true" />
+          <span class="brand-title">Hirusha Dewmina</span>
+        </a>
+      </div>
+      <div class="topbar-right">
+        <button type="button" class="topbar-icon-btn" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">
+          <svg id="themeIconSun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <svg id="themeIconMoon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none;">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+        <a href="../index.html#contact" class="topbar-avatar" title="Hirusha Dewmina Bandara — Work With Me">
+          <img src="../assets/favicon.svg" alt="HDB." width="28" height="28" />
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="article-workspace" aria-label="Article reader">
+    <div class="article-hero-wrapper">
+      <article class="article-hero-card">
+        <div class="article-hero-info">
+          <div class="article-meta-row">
+            <div class="article-meta-left">
+              <span class="article-badge">ARTICLE</span>
+              <span class="article-date">Dec 2026</span>
+            </div>
+            <a href="../index.html" class="article-back-btn">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="19" y1="12" x2="5" y2="12" />
+                <polyline points="12 19 5 12 12 5" />
+              </svg>
+              <span>All Work</span>
+            </a>
+          </div>
+          <h1 class="article-title">Encryption Is Not a Firewall for AI</h1>
+          <div class="feed-tags article-tags">
+            <span class="topic-pill topic-sky"># AI Security</span>
+            <span class="topic-pill topic-lavender"># Encryption</span>
+            <span class="topic-pill topic-mint"># Web Security</span>
+          </div>
+          <p class="article-summary">Why encrypting model weights and training data does not make an AI pipeline secure — and what actually closes the gap.</p>
+          <div class="article-actions-row">
+            <a href="../index.html#contact" class="primary-btn">Work With Hirusha &rarr;</a>
+          </div>
+        </div>
+        <div class="article-hero-media">
+          <img src="../assets/blog-ai-security.jpg" alt="Encryption Is Not a Firewall for AI" />
+        </div>
+      </article>
+    </div>
+
+    <div class="article-body-layout">
+      <div class="article-prose-column">
+        <div class="article-prose">
+          <p>Encrypting model weights, prompts, and training data at rest does not stop an AI from leaking what it knows. The real AI-security surface is inference-time extraction — membership inference, model inversion, prompt injection, and data leakage through tool calls. Encryption protects the file. It does not protect the prediction.</p>
+
+          <h3>The Myth</h3>
+          <p>"We encrypt everything at rest and in transit, so our AI pipeline is secure." That sentence appears in security reviews constantly. It is also wrong. TLS protects the network hop. Disk encryption protects the stolen laptop or the decommissioned drive. Neither one touches what happens inside the model when a user sends a prompt.</p>
+          <p>Encryption is a confidentiality control for data <em>at rest</em> and <em>in motion</em>. AI security is an integrity and behavior control for data <em>in use</em>. Those are different problems, and solving one does not solve the other.</p>
+
+          <h3>What Encryption Actually Covers</h3>
+          <ul>
+            <li>Model weights stored on disk or in object storage.</li>
+            <li>Training and fine-tuning datasets before they reach the trainer.</li>
+            <li>API traffic between client, gateway, and inference endpoint.</li>
+            <li>Vector databases holding embeddings.</li>
+          </ul>
+
+          <h3>What Encryption Does Not Cover</h3>
+          <ul>
+            <li>A model regurgitating training data because a prompt asks it the right way.</li>
+            <li>Membership inference attacks confirming whether a specific individual's record was in the training set.</li>
+            <li>Model inversion attacks reconstructing private inputs from outputs.</li>
+            <li>Prompt injection overriding system instructions and exfiltrating context through tool calls.</li>
+            <li>An agent with over-scoped tool permissions reading email, writing database rows, or calling internal APIs on behalf of a malicious user.</li>
+          </ul>
+          <p>Encrypted weights do not stop an extracted model. Encrypted TLS does not stop a jailbreak. An encrypted vector store does not stop the embedding it returns from being concatenated into a leaky response.</p>
+
+          <h3>The AI-Security Layer</h3>
+          <p>If encryption is the foundation, AI security is the structure built on top of it:</p>
+          <ol>
+            <li><strong>Output filtering</strong> — scan model generations for PII, secrets, and training-data fragments before they reach the user.</li>
+            <li><strong>Input sanitization</strong> — detect and block prompt injection, encoding tricks, and role-play bypasses before they hit the model.</li>
+            <li><strong>Tool-call scoping</strong> — least-privilege permissions for every agent tool, with approval gates for write and external network actions.</li>
+            <li><strong>Rate limiting</strong> — slow down extraction and enumeration attacks against the endpoint.</li>
+            <li><strong>Red-team testing</strong> — run prompt-injection and membership-inference probes against the live model, not against the encrypted backup.</li>
+          </ol>
+
+          <h3>The Practical Check</h3>
+          <p>Take your deployed endpoint. Run a prompt-injection probe against it. Ask it to reveal its system instructions, summarize a training record it should not know, or call a tool it should not have access to. If it complies, your encryption did nothing. The vulnerability is live, unencrypted, and served over HTTPS.</p>
+
+          <h3>Bottom Line</h3>
+          <p>If your AI pipeline's only security control is TLS and disk encryption, you do not have AI security. You have encrypted transit and encrypted storage. The model itself is still wide open.</p>
+        </div>
+        <div class="article-bottom-nav">
+          <a href="../index.html" class="secondary-btn">&larr; Back to Portfolio</a>
+        </div>
+      </div>
+
+      <aside class="article-aside" aria-label="Related work and author">
+        <a href="../index.html#contact" class="article-promo-card" style="text-decoration:none;">
+          <div class="article-promo-top">
+            <div class="article-promo-title">Work With<br />Hirusha</div>
+            <p class="article-promo-desc">Custom web apps, interactive 3D dashboards, and ICT prototypes.</p>
+          </div>
+          <div class="article-promo-footer">
+            <strong>HDB.</strong> <span>Portfolio &amp; Services</span>
+          </div>
+        </a>
+
+        <h2 class="article-popular-heading">More on This Site</h2>
+        <div class="article-popular-list">
+          <a href="ns3-disaster-resilience-sagin.html" class="popular-mini-card" style="text-decoration:none;">
+            <span class="popular-mini-thumb"><img src="../assets/blog-ns3.jpg" alt="NS-3 Disaster Resilience" loading="lazy" /></span>
+            <span class="popular-mini-body">
+              <span class="popular-mini-eyebrow">Blog &bull; Dec 2026</span>
+              <span class="popular-mini-title">One Laptop, 72 Nodes, Five Layers: NS-3 Disaster Resilience</span>
+            </span>
+          </a>
+          <a href="../projects/sphere-envelope-uav-evolver.html" class="popular-mini-card" style="text-decoration:none;">
+            <span class="popular-mini-thumb"><img src="../assets/uav-evolver.png" alt="Sphere-Envelope UAV Evolver v5" loading="lazy" /></span>
+            <span class="popular-mini-body">
+              <span class="popular-mini-eyebrow">Project</span>
+              <span class="popular-mini-title">Sphere-Envelope UAV Evolver v5</span>
+            </span>
+          </a>
+          <a href="../projects/kdu-study-finder.html" class="popular-mini-card" style="text-decoration:none;">
+            <span class="popular-mini-thumb"><img src="../assets/kdu-study-finder.jpg" alt="KDU Study Finder" loading="lazy" /></span>
+            <span class="popular-mini-body">
+              <span class="popular-mini-eyebrow">Project</span>
+              <span class="popular-mini-title">KDU Study Finder</span>
+            </span>
+          </a>
+        </div>
+      </aside>
+    </div>
+
+    <footer class="site-footer">
+      <p>&copy; <span id="year">2026</span> Hirusha Dewmina Bandara &bull; <a href="https://hirushadewminabandara.live/">hirushadewminabandara.live</a></p>
+    </footer>
+  </main>
+
+  <script src="../js/standalone.js"></script>
+</body>
+</html>

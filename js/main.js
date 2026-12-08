@@ -5,6 +5,7 @@
 const PROJECTS = [
   {
     title: "Sphere-Envelope UAV Evolver v5",
+    url: "projects/sphere-envelope-uav-evolver.html",
     category: "ict",
     dateScore: 202612,
     popularity: 100,
@@ -48,6 +49,7 @@ const PROJECTS = [
   },
   {
     title: "KDU Study Finder",
+    url: "projects/kdu-study-finder.html",
     category: "web",
     dateScore: 202610,
     popularity: 92,
@@ -76,6 +78,7 @@ const PROJECTS = [
   },
   {
     title: "Indo-Pacific Resilient Comms Framework",
+    url: "projects/indo-pacific-resilient-comms.html",
     category: "ict",
     dateScore: 202609,
     popularity: 85,
@@ -92,6 +95,7 @@ const PROJECTS = [
   },
   {
     title: "KiCad Hardware Design",
+    url: "projects/kicad-hardware-design.html",
     category: "ict",
     dateScore: 202608,
     popularity: 82,
@@ -107,6 +111,7 @@ const PROJECTS = [
   },
   {
     title: "Project Bulbasaur",
+    url: "projects/project-bulbasaur.html",
     category: "experiment",
     dateScore: 202607,
     popularity: 76,
@@ -277,6 +282,7 @@ const IDEAS = [
 const BLOGS = [
   {
     title: "Why I Built My Own Corner on the Web",
+    url: "blogs/why-i-built-my-own-corner-on-the-web.html",
     date: "Oct 2026",
     category: "web",
     dateScore: 202610,
@@ -295,6 +301,7 @@ const BLOGS = [
   },
   {
     title: "Getting Started with Web & ICT Fundamentals",
+    url: "blogs/getting-started-with-web-and-ict-fundamentals.html",
     date: "Nov 2026",
     category: "ict",
     dateScore: 202611,
@@ -314,6 +321,7 @@ const BLOGS = [
   {
     id: "blog-encryption-ai",
     title: "Encryption Is Not a Firewall for AI",
+    url: "blogs/encryption-is-not-a-firewall-for-ai.html",
     date: "Dec 2026",
     category: "ict",
     dateScore: 202612,
@@ -366,6 +374,7 @@ const BLOGS = [
   {
     id: "blog-ns3-disaster-resilience",
     title: "One Laptop, 72 Nodes, Five Layers: NS-3 Disaster Resilience",
+    url: "blogs/ns3-disaster-resilience-sagin.html",
     date: "Dec 2026",
     category: "ict",
     dateScore: 202612,
@@ -448,6 +457,7 @@ function buildFeedItems() {
       type: "project",
       eyebrow: "Project",
       title: p.title,
+      url: p.url,
       description: p.description,
       category: p.category,
       tags: p.tags || [],
@@ -518,6 +528,7 @@ function buildFeedItems() {
       type: "blog",
       eyebrow: `Blog \u2022 ${b.date}`,
       title: b.title,
+      url: b.url,
       description: b.summary,
       category: b.category,
       tags: b.tags || [],
@@ -742,7 +753,9 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     }
 
-    const shareUrl = `${window.location.origin || "https://hirushadewminabandara.live"}${window.location.pathname || "/"}#item=${item.id}`;
+    const shareUrl = item.url
+      ? `https://hirushadewminabandara.live/${item.url}`
+      : `${window.location.origin || "https://hirushadewminabandara.live"}${window.location.pathname || "/"}#item=${item.id}`;
     const encodedUrl = encodeURIComponent(shareUrl);
     const encodedTitle = encodeURIComponent(item.title);
     if (shareXBtn) shareXBtn.href = `https://twitter.com/intent/tweet?text=${encodedTitle}&url=${encodedUrl}`;
@@ -814,7 +827,10 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   copyLinkBtn?.addEventListener("click", async () => {
-    const url = `${window.location.origin || "https://hirushadewminabandara.live"}${window.location.pathname || "/"}#item=${activeArticleId || ""}`;
+    const activeItem = allItems.find((x) => x.id === activeArticleId);
+    const url = activeItem?.url
+      ? `https://hirushadewminabandara.live/${activeItem.url}`
+      : `${window.location.origin || "https://hirushadewminabandara.live"}${window.location.pathname || "/"}#item=${activeArticleId || ""}`;
     try {
       await navigator.clipboard.writeText(url);
       copyLinkBtn.setAttribute("title", "Link copied!");
@@ -1000,11 +1016,12 @@ document.addEventListener("DOMContentLoaded", () => {
           })
           .join("");
 
+        const itemHref = item.url || `#item=${item.id}`;
         return `
           <article class="feed-item" data-id="${item.id}">
             <div class="feed-item-body">
               <span class="feed-eyebrow">${item.eyebrow}${item.new ? `<span class="feed-badge-new">NEW</span>` : ""}</span>
-              <button type="button" class="feed-title-btn" data-open-id="${item.id}">${item.title}</button>
+              <a class="feed-title-btn" href="${itemHref}" data-open-id="${item.id}">${item.title}</a>
               <p class="feed-desc">${item.description}</p>
               <div class="feed-tags">${tagsMarkup}</div>
             </div>
@@ -1044,6 +1061,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const openBtn = e.target.closest("[data-open-id]");
     if (openBtn) {
+      if (openBtn.tagName === "A" && (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0)) {
+        return;
+      }
+      e.preventDefault();
       const item = allItems.find((x) => x.id === openBtn.dataset.openId);
       openArticleView(item, true);
     }
