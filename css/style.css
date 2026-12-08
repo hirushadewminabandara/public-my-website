@@ -722,6 +722,20 @@ textarea {
   margin-bottom: 0.38rem;
 }
 
+.feed-badge-new {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #fff;
+  background: var(--rose, #f43f5e);
+  padding: 0.18rem 0.5rem;
+  border-radius: 999px;
+  margin-left: 0.5rem;
+  vertical-align: middle;
+}
+
 .feed-title-btn {
   display: block;
   width: 100%;

@@ -312,12 +312,14 @@ const BLOGS = [
     `
   },
   {
+    id: "blog-encryption-ai",
     title: "Encryption Is Not a Firewall for AI",
     date: "Dec 2026",
     category: "ict",
     dateScore: 202612,
     popularity: 85,
-    image: "assets/blog-ict-fundamentals.svg",
+    new: true,
+    image: "assets/blog-ai-security.jpg",
     summary: "Why encrypting model weights and training data does not make an AI pipeline secure — and what actually closes the gap.",
     tags: ["AI Security", "Encryption", "Web Security"],
     content: `
@@ -812,15 +814,19 @@ document.addEventListener("DOMContentLoaded", () => {
       return true;
     });
 
+    // Sort: new items bubble to the top first, then apply the requested sort
+    const newItems = filtered.filter((item) => item.new);
+    const restItems = filtered.filter((item) => !item.new);
+
     if (state.sort === "latest") {
-      filtered.sort((a, b) => b.dateScore - a.dateScore || a.defaultOrder - b.defaultOrder);
+      restItems.sort((a, b) => b.dateScore - a.dateScore || a.defaultOrder - b.defaultOrder);
     } else if (state.sort === "popular") {
-      filtered.sort((a, b) => b.popularity - a.popularity || a.defaultOrder - b.defaultOrder);
+      restItems.sort((a, b) => b.popularity - a.popularity || a.defaultOrder - b.defaultOrder);
     } else {
-      filtered.sort((a, b) => a.defaultOrder - b.defaultOrder);
+      restItems.sort((a, b) => a.defaultOrder - b.defaultOrder);
     }
 
-    return filtered;
+    return [...newItems, ...restItems];
   }
 
   function updateHeaderAndControls() {
@@ -938,7 +944,7 @@ document.addEventListener("DOMContentLoaded", () => {
         return `
           <article class="feed-item" data-id="${item.id}">
             <div class="feed-item-body">
-              <span class="feed-eyebrow">${item.eyebrow}</span>
+              <span class="feed-eyebrow">${item.eyebrow}${item.new ? `<span class="feed-badge-new">NEW</span>` : ""}</span>
               <button type="button" class="feed-title-btn" data-open-id="${item.id}">${item.title}</button>
               <p class="feed-desc">${item.description}</p>
               <div class="feed-tags">${tagsMarkup}</div>
