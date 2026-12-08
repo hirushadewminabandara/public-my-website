@@ -385,6 +385,16 @@ function getTopicClass(tag) {
   return TOPIC_CLASSES[hash % TOPIC_CLASSES.length];
 }
 
+function stripHtml(html) {
+  return String(html)
+    .replace(/<style[\s\S]*?<\/style>/gi, " ")
+    .replace(/<script[\s\S]*?<\/script>/gi, " ")
+    .replace(/<[^>]*>/g, " ")
+    .replace(/&[a-z#0-9]+;/gi, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
 function buildFeedItems() {
   const items = [];
 
@@ -809,7 +819,11 @@ document.addEventListener("DOMContentLoaded", () => {
       if (state.category !== "all" && item.category !== state.category) return false;
       if (state.topic && !item.tags.some((t) => t.toLowerCase() === state.topic.toLowerCase())) return false;
       if (q) {
-        const haystack = `${item.eyebrow} ${item.title} ${item.description} ${item.tags.join(" ")}`.toLowerCase();
+        const haystackParts = [item.eyebrow, item.title, item.description, item.tags.join(" ")];
+        if (item.content) haystackParts.push(stripHtml(item.content));
+        if (item.detailsHtml) haystackParts.push(stripHtml(item.detailsHtml));
+        if (item.diagram) haystackParts.push(stripHtml(item.diagram));
+        const haystack = haystackParts.join(" ").toLowerCase();
         if (!haystack.includes(q)) return false;
       }
       return true;
