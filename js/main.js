@@ -318,7 +318,6 @@ const BLOGS = [
     category: "ict",
     dateScore: 202612,
     popularity: 85,
-    new: true,
     image: "assets/blog-ai-security.jpg",
     summary: "Why encrypting model weights and training data does not make an AI pipeline secure — and what actually closes the gap.",
     tags: ["AI Security", "Encryption", "Web Security"],
@@ -372,7 +371,7 @@ const BLOGS = [
     dateScore: 202612,
     popularity: 90,
     new: true,
-    image: "assets/blog-ai-security.jpg",
+    image: "assets/blog-ns3.jpg",
     summary: "Simulating a 72-node, 5-layer SAGIN network for Indo-Pacific disaster resilience in NS-3.41 on a single Windows laptop — no cluster, no cloud.",
     tags: ["NS-3", "Networking", "Disaster Response", "WSL2", "SAGIN"],
     content: `
