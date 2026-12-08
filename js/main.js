@@ -277,9 +277,9 @@ const IDEAS = [
 const BLOGS = [
   {
     title: "Why I Built My Own Corner on the Web",
-    date: "Dec 2026",
+    date: "Oct 2026",
     category: "web",
-    dateScore: 202612,
+    dateScore: 202610,
     popularity: 87,
     image: "assets/blog-corner-web.svg",
     summary: "Thoughts on owning a .live domain, balancing clean editorial design with technical proof, and learning in public.",
@@ -472,7 +472,8 @@ function buildFeedItems() {
       content: b.content,
       dateScore: b.dateScore || 202601,
       popularity: b.popularity || 74,
-      defaultOrder: 80 + idx
+      defaultOrder: 80 + idx,
+      new: b.new || false
     });
   });
 
