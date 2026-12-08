@@ -27,3 +27,13 @@
 - LinkedIn: https://www.linkedin.com/in/hirusha-dewmina-bandara
 - Instagram: https://www.instagram.com/hirushadewminabandara/
 - Email: hirushadewminabandara@gmail.com
+
+## Service Pages
+- **Custom Websites & Web Applications** (`https://hirushadewminabandara.live/services/custom-websites-web-applications.html`)
+- **Interactive 3D Dashboards & Visualizations** (`https://hirushadewminabandara.live/services/interactive-3d-dashboards.html`)
+- **Engineering & Simulation Systems** (`https://hirushadewminabandara.live/services/engineering-simulation-systems.html`)
+- **ICT Systems & KiCad Hardware Prototyping** (`https://hirushadewminabandara.live/services/ict-systems-kicad-hardware.html`)
+
+## Skill Pages
+- **Web Development & Interactive UI** (`https://hirushadewminabandara.live/skills/web-development-interactive-ui.html`)
+- **ICT Systems, Networking & Engineering** (`https://hirushadewminabandara.live/skills/ict-systems-networking-engineering.html`)
