@@ -363,6 +363,51 @@ const BLOGS = [
       <h3>Bottom Line</h3>
       <p>If your AI pipeline's only security control is TLS and disk encryption, you do not have AI security. You have encrypted transit and encrypted storage. The model itself is still wide open.</p>
     `
+  },
+  {
+    id: "blog-ns3-disaster-resilience",
+    title: "One Laptop, 72 Nodes, Five Layers: NS-3 Disaster Resilience",
+    date: "Dec 2026",
+    category: "ict",
+    dateScore: 202612,
+    popularity: 90,
+    new: true,
+    image: "assets/blog-ai-security.jpg",
+    summary: "Simulating a 72-node, 5-layer SAGIN network for Indo-Pacific disaster resilience in NS-3.41 on a single Windows laptop — no cluster, no cloud.",
+    tags: ["NS-3", "Networking", "Disaster Response", "WSL2", "SAGIN"],
+    content: `
+      <p>72 nodes across 5 layers: VLEO satellites, HAPS, UAVs, and a ground mesh, all running inside one NS-3.41 simulation on a single Windows laptop. No cluster. No cloud.</p>
+
+      <p>It is a disaster-resilience network for the Indo-Pacific — built to keep a packet moving when the grid goes down and a sky layer drops out.</p>
+
+      <p>The hard part is not the node count.</p>
+
+      <p>It is keeping connectivity alive when infrastructure disappears.</p>
+
+      <h3>The Topology</h3>
+      <p>The stack is five layers deep:</p>
+      <ul>
+        <li><strong>VLEO satellites</strong> — wide but short-lived coverage over the disaster zone</li>
+        <li><strong>HAPS</strong> — persistent regional relay holding the backbone steady</li>
+        <li><strong>UAVs</strong> — re-tasked toward whichever island or region lost its link</li>
+        <li><strong>Ground mesh</strong> — 868 MHz sub-GHz, 802.15.4g, chosen for range over throughput because it keeps working when licensed infrastructure fails</li>
+        <li><strong>DTN overlay</strong> — store-and-forward underneath everything, holding packets when a link is simply absent instead of treating loss as a retry error</li>
+      </ul>
+
+      <h3>The Routing</h3>
+      <p>A packet hopping VLEO to HAPS to UAV to ground crosses four different delay and Doppler regimes. That is where ACLRP comes in — a cross-layer router that sits on top of the DTN overlay. When a sky layer drops out, ACLRP reroutes through whatever layer is still alive. When nothing is alive, DTN stores and forwards until a path reappears.</p>
+
+      <h3>The Environment</h3>
+      <p>NS-3.41, running inside WSL2, on one Windows laptop. Everything is reproducible on hardware anyone in the lab already owns. No cluster time, no cloud bill, no remote cluster dependency.</p>
+
+      <h3>The Trade-Offs</h3>
+      <p>The ground mesh runs 868 MHz because range matters more than throughput when the grid is down. You sacrifice bandwidth for reach, and you accept that some links will simply be absent. That is exactly why DTN sits underneath ACLRP — the network is designed to degrade gracefully, not to fail hard.</p>
+
+      <h3>Bottom Line</h3>
+      <p>Disaster resilience is not about building the most powerful network. It is about building a network that keeps working when the powerful one is gone. One laptop, 72 nodes, five layers — and a packet that keeps moving.</p>
+
+      <p style="margin-top:1.5rem;"><em>Architecture write-up and node breakdown are on the site.</em></p>
+    `
   }
 ];
 
