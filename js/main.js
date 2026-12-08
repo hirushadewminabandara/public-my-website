@@ -310,6 +310,57 @@ const BLOGS = [
       <h3>Habits That Compound</h3>
       <p>Version-controlling every experiment on <a href="https://github.com/hirushadewminabandara" target="_blank" rel="noopener">GitHub</a>, documenting architecture diagrams alongside code, and shipping small, verifiable iterations consistently beat waiting for a perfect first version.</p>
     `
+  },
+  {
+    title: "Encryption Is Not a Firewall for AI",
+    date: "Dec 2026",
+    category: "ict",
+    dateScore: 202612,
+    popularity: 85,
+    image: "assets/blog-ict-fundamentals.svg",
+    summary: "Why encrypting model weights and training data does not make an AI pipeline secure — and what actually closes the gap.",
+    tags: ["AI Security", "Encryption", "Web Security"],
+    content: `
+      <p>Encrypting model weights, prompts, and training data at rest does not stop an AI from leaking what it knows. The real AI-security surface is inference-time extraction — membership inference, model inversion, prompt injection, and data leakage through tool calls. Encryption protects the file. It does not protect the prediction.</p>
+
+      <h3>The Myth</h3>
+      <p>"We encrypt everything at rest and in transit, so our AI pipeline is secure." That sentence appears in security reviews constantly. It is also wrong. TLS protects the network hop. Disk encryption protects the stolen laptop or the decommissioned drive. Neither one touches what happens inside the model when a user sends a prompt.</p>
+      <p>Encryption is a confidentiality control for data <em>at rest</em> and <em>in motion</em>. AI security is an integrity and behavior control for data <em>in use</em>. Those are different problems, and solving one does not solve the other.</p>
+
+      <h3>What Encryption Actually Covers</h3>
+      <ul>
+        <li>Model weights stored on disk or in object storage.</li>
+        <li>Training and fine-tuning datasets before they reach the trainer.</li>
+        <li>API traffic between client, gateway, and inference endpoint.</li>
+        <li>Vector databases holding embeddings.</li>
+      </ul>
+
+      <h3>What Encryption Does Not Cover</h3>
+      <ul>
+        <li>A model regurgitating training data because a prompt asks it the right way.</li>
+        <li>Membership inference attacks confirming whether a specific individual's record was in the training set.</li>
+        <li>Model inversion attacks reconstructing private inputs from outputs.</li>
+        <li>Prompt injection overriding system instructions and exfiltrating context through tool calls.</li>
+        <li>An agent with over-scoped tool permissions reading email, writing database rows, or calling internal APIs on behalf of a malicious user.</li>
+      </ul>
+      <p>Encrypted weights do not stop an extracted model. Encrypted TLS does not stop a jailbreak. An encrypted vector store does not stop the embedding it returns from being concatenated into a leaky response.</p>
+
+      <h3>The AI-Security Layer</h3>
+      <p>If encryption is the foundation, AI security is the structure built on top of it:</p>
+      <ol>
+        <li><strong>Output filtering</strong> — scan model generations for PII, secrets, and training-data fragments before they reach the user.</li>
+        <li><strong>Input sanitization</strong> — detect and block prompt injection, encoding tricks, and role-play bypasses before they hit the model.</li>
+        <li><strong>Tool-call scoping</strong> — least-privilege permissions for every agent tool, with approval gates for write and external network actions.</li>
+        <li><strong>Rate limiting</strong> — slow down extraction and enumeration attacks against the endpoint.</li>
+        <li><strong>Red-team testing</strong> — run prompt-injection and membership-inference probes against the live model, not against the encrypted backup.</li>
+      </ol>
+
+      <h3>The Practical Check</h3>
+      <p>Take your deployed endpoint. Run a prompt-injection probe against it. Ask it to reveal its system instructions, summarize a training record it should not know, or call a tool it should not have access to. If it complies, your encryption did nothing. The vulnerability is live, unencrypted, and served over HTTPS.</p>
+
+      <h3>Bottom Line</h3>
+      <p>If your AI pipeline's only security control is TLS and disk encryption, you do not have AI security. You have encrypted transit and encrypted storage. The model itself is still wide open.</p>
+    `
   }
 ];
 
