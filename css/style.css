@@ -744,6 +744,15 @@ textarea {
   vertical-align: middle;
 }
 
+.feed-read-time {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-left: 0.5rem;
+  vertical-align: middle;
+}
+
 .feed-title-btn {
   display: block;
   width: 100%;
@@ -1363,6 +1372,13 @@ textarea {
   font-size: 0.94rem;
   color: var(--text-muted);
   font-weight: 600;
+}
+
+.article-read-time {
+  font-size: 0.94rem;
+  color: var(--text-muted);
+  font-weight: 600;
+  margin-left: 0.5rem;
 }
 
 .article-title {

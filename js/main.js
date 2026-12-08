@@ -290,6 +290,7 @@ const BLOGS = [
     image: "assets/blog-corner-web.svg",
     summary: "Thoughts on owning a .live domain, balancing clean editorial design with technical proof, and learning in public.",
     tags: ["Personal", "Web App", "Learning in Public"],
+    readTime: "1 min read",
     content: `
       <p>Owning your own domain—like <strong>hirushadewminabandara.live</strong>—gives you a permanent, independent home on the internet. Instead of scattering projects across temporary social feeds or isolated repositories, everything lives under one structured roof.</p>
       <h3>Cross-Stack Proof of Work</h3>
@@ -309,6 +310,7 @@ const BLOGS = [
     image: "assets/blog-ict-fundamentals.svg",
     summary: "Key lessons from combining university ICT theory with hands-on web development and systems projects.",
     tags: ["ICT", "Education", "Networking", "Web App"],
+    readTime: "1 min read",
     content: `
       <p>University theory and hands-on software engineering reinforce each other far more than they seem to at first glance. Understanding how HTTP requests, DNS resolution, relational databases, and browser rendering actually work makes building reliable web applications much more intuitive.</p>
       <h3>From Classroom Concepts to Shipped Pages</h3>
@@ -329,6 +331,7 @@ const BLOGS = [
     image: "assets/blog-ai-security.jpg",
     summary: "Why encrypting model weights and training data does not make an AI pipeline secure — and what actually closes the gap.",
     tags: ["AI Security", "Encryption", "Web Security"],
+    readTime: "2 min read",
     content: `
       <p>Encrypting model weights, prompts, and training data at rest does not stop an AI from leaking what it knows. The real AI-security surface is inference-time extraction — membership inference, model inversion, prompt injection, and data leakage through tool calls. Encryption protects the file. It does not protect the prediction.</p>
 
@@ -383,6 +386,7 @@ const BLOGS = [
     image: "assets/blog-ns3.jpg",
     summary: "Simulating a 72-node, 5-layer SAGIN network for Indo-Pacific disaster resilience in NS-3.41 on a single Windows laptop — no cluster, no cloud.",
     tags: ["NS-3", "Networking", "Disaster Response", "WSL2", "SAGIN"],
+    readTime: "2 min read",
     content: `
       <p>72 nodes across 5 layers: VLEO satellites, HAPS, UAVs, and a ground mesh, all running inside one NS-3.41 simulation on a single Windows laptop. No cluster. No cloud.</p>
 
@@ -538,7 +542,8 @@ function buildFeedItems() {
       dateScore: b.dateScore || 202601,
       popularity: b.popularity || 74,
       defaultOrder: 80 + idx,
-      new: b.new || false
+      new: b.new || false,
+    readTime: b.readTime || ""
     });
   });
 
@@ -669,6 +674,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const articleBottomBackBtn = document.getElementById("articleBottomBackBtn");
   const articleBadge = document.getElementById("articleBadge");
   const articleDate = document.getElementById("articleDate");
+  const articleReadTime = document.getElementById("articleReadTime");
   const articleTitle = document.getElementById("articleTitle");
   const articleTags = document.getElementById("articleTags");
   const articleSummary = document.getElementById("articleSummary");
@@ -714,6 +720,9 @@ document.addEventListener("DOMContentLoaded", () => {
     if (articleBadge) articleBadge.textContent = BADGE_LABELS[item.type] || "ARTICLE";
     if (articleDate) {
       articleDate.textContent = item.date || (item.status ? `Status: ${item.status}` : (CATEGORY_LABELS[item.category] || "Portfolio"));
+    }
+    if (articleReadTime) {
+      articleReadTime.textContent = item.readTime || "";
     }
     if (articleTitle) articleTitle.textContent = item.title;
     if (articleSummary) articleSummary.textContent = item.description;
@@ -1024,6 +1033,7 @@ document.addEventListener("DOMContentLoaded", () => {
               <a class="feed-title-btn" href="${itemHref}" data-open-id="${item.id}">${item.title}</a>
               <p class="feed-desc">${item.description}</p>
               <div class="feed-tags">${tagsMarkup}</div>
+              ${item.type === "blog" && item.readTime ? `<span class="feed-read-time">${item.readTime}</span>` : ""}
             </div>
             <button type="button" class="feed-thumb-btn" data-open-id="${item.id}" aria-label="Open details for ${item.title}">
               ${thumbMarkup}
