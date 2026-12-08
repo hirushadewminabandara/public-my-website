@@ -152,6 +152,7 @@ textarea {
   font-size: 1.12rem;
   letter-spacing: -0.015em;
   white-space: nowrap;
+  min-width: 0;
 }
 
 .brand:hover {
@@ -160,11 +161,18 @@ textarea {
 }
 
 .brand-logo {
-  width: 32px;
-  height: 32px;
+  width: 28px;
+  height: 28px;
   border-radius: 7px;
   display: block;
   flex-shrink: 0;
+}
+
+.brand-title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-width: 0;
 }
 
 .topbar-right {
