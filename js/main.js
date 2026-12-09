@@ -382,7 +382,6 @@ const BLOGS = [
     category: "ict",
     dateScore: 202612,
     popularity: 90,
-    new: true,
     image: "assets/blog-ns3.jpg",
     summary: "Simulating a 72-node, 5-layer SAGIN network for Indo-Pacific disaster resilience in NS-3.41 on a single Windows laptop — no cluster, no cloud.",
     tags: ["NS-3", "Networking", "Disaster Response", "WSL2", "SAGIN"],
@@ -419,6 +418,45 @@ const BLOGS = [
       <p>Disaster resilience is not about building the most powerful network. It is about building a network that keeps working when the powerful one is gone. One laptop, 72 nodes, five layers — and a packet that keeps moving.</p>
 
       <p style="margin-top:1.5rem;"><em>Architecture write-up and node breakdown are on the site.</em></p>
+    `
+  },
+  {
+    id: "blog-oil-prices-ai-impact",
+    title: "Oil Prices Dropped 20 Percent — What That Means for AI and Tech",
+    url: "blogs/oil-prices-ai-impact.html",
+    date: "Dec 9, 2026 at 09:15 AM",
+    category: "ict",
+    dateScore: 20261209,
+    popularity: 85,
+    new: true,
+    image: "assets/blog-oil-prices.jpg",
+    summary: "Oil fell 20 percent last month even with the Strait of Hormuz blocked — and what that means for AI infrastructure, data centers, and tech economics.",
+    tags: ["Oil", "Energy", "AI", "Markets", "Technology"],
+    readTime: "3 min read",
+    content: `
+      <p>Oil prices dropped 20 percent last month even though the Strait of Hormuz stayed blocked. That is the headline no one expected. Geopolitical risk usually sends crude higher. This time, supply and demand did the opposite.</p>
+      <p>The connection to AI and technology is not obvious at first glance. Energy prices move through everything — data center power bills, hardware shipping costs, the economics of running inference at scale. When oil falls 20 percent, the ripple reaches the labs building the next generation of models.</p>
+      <p>Here is what happened, why it matters for tech, and where the risks actually lie.</p>
+      <h3>What Caused the Drop</h3>
+      <p>Oil prices extended losses after a disappointing US employment report, with crude and fuel inventories building at the same time. Brent and WTI both fell. On December 4, prices dropped as demand concerns and available supply outweighed any support from the blocked shipping lane. By December 7, oil settled almost 2 percent lower on a mixed supply outlook.</p>
+      <p>The Strait of Hormuz remains closed. Normally that would be a price floor. Instead, recovered inventories and strong supply forecasts overwhelmed the geopolitical premium. The market is betting that supply will hold even if a key chokepoint does not.</p>
+      <h3>Why It Matters for AI and Tech</h3>
+      <p>Data centers are power-hungry. A 20 percent drop in oil does not directly cut electricity costs — most grids run on gas, coal, nuclear, and renewables — but it softens the broader energy complex. Diesel for backup generators gets cheaper. Cooling and HVAC overhead eases slightly. The effect is marginal at the margin, but margins are where AI economics live.</p>
+      <p>Hardware shipping is more directly exposed. GPUs and servers move by air and sea. Bunker fuel and jet fuel prices feed into landed cost. A sustained drop in oil trims logistics friction for the hardware refresh cycles that AI companies depend on.</p>
+      <p>The bigger signal is macro. Oil is a confidence barometer. When it falls 20 percent despite a war-risk chokepoint, traders are pricing in weaker global demand. That same demand weakness shows up in enterprise software budgets, cloud consumption, and the willingness to pay for AI inference. Cheap energy is not a free pass if your customers are cutting spend.</p>
+      <h3>The Real Risk Is Not the Price</h3>
+      <p>The risk is what comes next. If inventories keep building and demand stays soft, oil could fall further — or snap back violently if supply cracks. Either direction creates planning uncertainty for the multi-year capital commitments AI infrastructure requires.</p>
+      <p>Building a data center is a 5- to 10-year bet. Energy cost assumptions are baked into the financial model. A market that swings 20 percent on inventory reports makes those assumptions look fragile. The smart move is not to chase the oil price. It is to design systems that work whether crude is $50 or $90.</p>
+      <h3>Bottom Line</h3>
+      <p>Oil dropped because supply beat fear. For AI and tech, the takeaway is not celebration — it is caution. Cheap energy helps at the edges, but demand signals matter more. Build for volatility, not for today's price.</p>
+      <p style="margin-top:1.5rem;"><strong>Sources</strong></p>
+      <ol>
+        <li>Reuters — Oil falls after US employment declines, crude inventories build (December 4, 2026): US jobs report disappointment and rising crude/fuel inventories drove oil prices lower; Brent and WTI both fell on demand concerns.</li>
+        <li>Business Insider — Why Oil Prices Have Plunged 20% While Strait of Hormuz Remains Blocked (December 7, 2026): Recovered inventories and strong supply forecasts overwhelmed geopolitical risk premium despite blocked shipping lane.</li>
+        <li>Reuters — Oil settles down almost 2% on mixed supply outlook (December 7, 2026): Oil prices settled nearly 2 percent lower on mixed supply outlook.</li>
+        <li>ScienceDaily — Artificial Intelligence News (December 2, 2026): Yale researchers developed technology letting people control video games with their minds.</li>
+        <li>McKinsey — Technology Trends Outlook 2026 (September 15, 2026): The technology story of 2026 moved off the screen and into the physical world; agentic AI, multiagent systems, AI for science and engineering, robotics, autonomous mobility, quantum.</li>
+      </ol>
     `
   }
 ];
