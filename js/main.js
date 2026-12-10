@@ -776,7 +776,8 @@ const CATEGORY_LABELS = {
   web: "Web & Apps",
   ict: "ICT & Systems",
   experiment: "Experiments",
-  "ai-ml": "AI Blog Series"
+  "ai-ml": "AI",
+  cybersecurity: "Cybersecurity"
 };
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -1306,6 +1307,11 @@ document.addEventListener("DOMContentLoaded", () => {
     }
     const catBtn = e.target.closest("[data-category-chip]");
     if (catBtn) {
+      const href = catBtn.dataset.href;
+      if (href) {
+        window.location.href = href;
+        return;
+      }
       state.category = catBtn.dataset.categoryChip;
       renderFeed();
     }
@@ -1336,6 +1342,12 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     if (itemBtn.dataset.category) {
+      const href = itemBtn.dataset.href;
+      if (href) {
+        window.location.href = href;
+        closeMobileSidebar();
+        return;
+      }
       showFeedView(true);
       state.collection = "all";
       state.category = itemBtn.dataset.category;

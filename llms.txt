@@ -25,6 +25,13 @@
 - **AlgoPilot — A Reasoning System That Helps LLMs Pick the Right Problem-Solving Strategy** (`https://hirushadewminabandara.live/blogs/algopilot-llm-reasoning.html`)
 - **What AI and Machine Learning Actually Are — A Beginner's Guide** (`https://hirushadewminabandara.live/blogs/ai-ml-foundations.html`)
 
+## Blog Series
+- **AI Blog Series** (`https://hirushadewminabandara.live/blogs/ai/`): Artificial intelligence, machine learning, LLMs, and practical guides for beginners.
+- **Cybersecurity Blog Series** (`https://hirushadewminabandara.live/blogs/cybersecurity/`): Vulnerability research, secure AI, encryption, and defensive security notes.
+
+## Main Blogs Page
+- **All Blogs** (`https://hirushadewminabandara.live/blogs/`): Complete blog index with both series and latest posts.
+
 ## Links & Contact
 - Website: https://hirushadewminabandara.live/
 - GitHub: https://github.com/hirushadewminabandara
