@@ -467,7 +467,7 @@ const BLOGS = [
     dateScore: 2026120910,
     popularity: 92,
     new: true,
-    image: "assets/blog-nemesiis-cve.jpg",
+    image: "assets/blog-nemesiis-cve.png",
     summary: "NemesIIS (CVE-2026-142748) is a critical unauthenticated remote code execution vulnerability in Microsoft IIS and classic ASP.NET, CVSS 9.8, exploited in the wild within hours of disclosure.",
     tags: ["CVE", "IIS", "ASP.NET", "RCE", "Cybersecurity", "Microsoft"],
     readTime: "4 min read",
