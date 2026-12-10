@@ -21,6 +21,7 @@
 - **Getting Started with Web & ICT Fundamentals** (`https://hirushadewminabandara.live/blogs/getting-started-with-web-and-ict-fundamentals.html`)
 - **Why I Built My Own Corner on the Web** (`https://hirushadewminabandara.live/blogs/why-i-built-my-own-corner-on-the-web.html`)
 - **Oil Prices Dropped 20 Percent — What That Means for AI and Tech** (`https://hirushadewminabandara.live/blogs/oil-prices-ai-impact.html`)
+- **NemesIIS (CVE-2026-142748): Critical RCE in Microsoft IIS and ASP.NET** (`https://hirushadewminabandara.live/blogs/nemesiis-cve-2026-142748.html`)
 
 ## Links & Contact
 - Website: https://hirushadewminabandara.live/

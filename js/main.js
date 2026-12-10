@@ -428,7 +428,6 @@ const BLOGS = [
     category: "ict",
     dateScore: 20261209,
     popularity: 85,
-    new: true,
     image: "assets/blog-oil-prices.jpg",
     summary: "Oil fell 20 percent last month even with the Strait of Hormuz blocked — and what that means for AI infrastructure, data centers, and tech economics.",
     tags: ["Oil", "Energy", "AI", "Markets", "Technology"],
@@ -458,6 +457,48 @@ const BLOGS = [
         <li>McKinsey — Technology Trends Outlook 2026 (September 15, 2026): The technology story of 2026 moved off the screen and into the physical world; agentic AI, multiagent systems, AI for science and engineering, robotics, autonomous mobility, quantum.</li>
       </ol>
     `
+  },
+  {
+    id: "blog-nemesiis-cve-2026-142748",
+    title: "NemesIIS (CVE-2026-142748): Critical RCE in Microsoft IIS and ASP.NET",
+    url: "blogs/nemesiis-cve-2026-142748.html",
+    date: "Dec 9, 2026 at 10:30 AM",
+    category: "ict",
+    dateScore: 2026120910,
+    popularity: 92,
+    new: true,
+    image: "assets/blog-nemesiis-cve.jpg",
+    summary: "NemesIIS (CVE-2026-142748) is a critical unauthenticated remote code execution vulnerability in Microsoft IIS and classic ASP.NET, CVSS 9.8, exploited in the wild within hours of disclosure.",
+    tags: ["CVE", "IIS", "ASP.NET", "RCE", "Cybersecurity", "Microsoft"],
+    readTime: "4 min read",
+    content: `
+      <p>On December 8, 2026, Microsoft disclosed a critical vulnerability in its Internet Information Services (IIS) web server and classic ASP.NET stack. Dubbed <strong>NemesIIS</strong> and tracked as <strong>CVE-2026-142748</strong>, it carries a CVSSv3.1 score of <strong>9.8</strong> and is classified as CWE-94 — improper control of generation of code.</p>
+      <p>What makes NemesIIS dangerous is not just the score. It is an <strong>unauthenticated remote code execution</strong> flaw. An attacker sends a specially crafted HTTP request to an affected IIS server and can execute arbitrary code without logging in, without user interaction, and without any prior foothold.</p>
+      <p>Within 24 hours of public disclosure, security researchers observed active exploitation in the wild. Previdian logged 56 requests from 10 unique source IP addresses targeting the vulnerability. watchTowr and CISA confirmed exploitation. This is not a theoretical risk — it is live.</p>
+      <h3>What Is Affected</h3>
+      <p>NemesIIS affects applications running ASP.NET on vulnerable versions of Microsoft .NET Framework, including IIS environments on <strong>Windows Server 2012 through 2025</strong>. Multiple generations of IIS are in scope: IIS 8.0, IIS 8.5, and IIS 10.0 — whenever they run affected ASP.NET configurations (System.Web on .NET Framework).</p>
+      <p>If you operate public-facing IIS servers running classic ASP.NET, you are in the blast radius. Modern ASP.NET Core applications are not affected, but the legacy .NET Framework stack still powers a large portion of enterprise and government web infrastructure.</p>
+      <h3>What the Attack Looks Like</h3>
+      <p>The vulnerability is an improper control of code generation issue. A crafted HTTP request triggers unsafe code generation or compilation behavior in the ASP.NET pipeline, allowing the attacker to inject and execute arbitrary code on the server with the privileges of the IIS worker process.</p>
+      <p>Because no authentication is required, the attack surface is every exposed IIS endpoint. Scanners and automated exploit scripts began appearing within hours of disclosure. CISA added NemesIIS to its Known Exploited Vulnerabilities catalog based on confirmed in-the-wild activity.</p>
+      <h3>What You Should Do Now</h3>
+      <ol>
+        <li><strong>Patch immediately.</strong> Microsoft released security updates for CVE-2026-142748 as part of its December 2026 Patch Tuesday. Apply the cumulative updates for affected .NET Framework versions on all Windows Server hosts running IIS.</li>
+        <li><strong>Identify exposed assets.</strong> Inventory every IIS server in your environment. Flag any running classic ASP.NET (System.Web on .NET Framework). Prioritize internet-facing hosts.</li>
+        <li><strong>Watch for exploitation.</strong> Review IIS logs for unusual HTTP requests, especially POSTs with abnormal payloads to ASP.NET endpoints. CISA and watchTowr have published hunting guidance with specific indicators.</li>
+        <li><strong>Reduce the surface.</strong> If a server does not need to be public-facing, remove it from the internet or place it behind a VPN. Disable unnecessary IIS features and modules.</li>
+      </ol>
+      <h3>Bottom Line</h3>
+      <p>NemesIIS is a textbook critical internet-facing RCE: unauthenticated, remotely exploitable, and already being actively used against targets. The patch is available. The exploit window is open. If you run IIS with classic ASP.NET, patch now.</p>
+      <p style="margin-top:1.5rem;"><strong>Sources</strong></p>
+      <ol>
+        <li>Rapid7 — NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution in Microsoft .NET Framework (December 8, 2026): CVSSv3.1 9.8, CWE-94 code injection, unauthenticated RCE via specially crafted HTTP request.</li>
+        <li>Akamai — CVE-2026-142748: Defending Against Unauthenticated RCE NemesIIS (December 8, 2026): Microsoft announced security fix for critical unauthenticated RCE in stock Microsoft IIS running classic ASP.NET.</li>
+        <li>Sophos X-Ops — Microsoft .NET Framework vulnerability (CVE-2026-142748) dubbed NemesIIS disclosed December 8, 2026.</li>
+        <li>Huntress — Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET: Observed exploitation in the wild, hunting guidance and patch recommendations.</li>
+        <li>Previdian — NemesIIS (CVE-2026-142748): What We Know So Far: 56 requests from 10 unique IPs observed within 24 hours of disclosure.</li>
+      </ol>
+    `  
   }
 ];
 
