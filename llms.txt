@@ -22,6 +22,8 @@
 - **Why I Built My Own Corner on the Web** (`https://hirushadewminabandara.live/blogs/why-i-built-my-own-corner-on-the-web.html`)
 - **Oil Prices Dropped 20 Percent — What That Means for AI and Tech** (`https://hirushadewminabandara.live/blogs/oil-prices-ai-impact.html`)
 - **NemesIIS (CVE-2026-142748): Critical RCE in Microsoft IIS and ASP.NET** (`https://hirushadewminabandara.live/blogs/nemesiis-cve-2026-142748.html`)
+- **AlgoPilot — A Reasoning System That Helps LLMs Pick the Right Problem-Solving Strategy** (`https://hirushadewminabandara.live/blogs/algopilot-llm-reasoning.html`)
+- **What AI and Machine Learning Actually Are — A Beginner's Guide** (`https://hirushadewminabandara.live/blogs/ai-ml-foundations.html`)
 
 ## Links & Contact
 - Website: https://hirushadewminabandara.live/

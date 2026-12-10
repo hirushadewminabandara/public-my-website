@@ -466,7 +466,7 @@ const BLOGS = [
     category: "ict",
     dateScore: 2026120910,
     popularity: 92,
-    new: true,
+    new: false,
     image: "assets/blog-nemesiis-cve.png",
     summary: "NemesIIS (CVE-2026-142748) is a critical unauthenticated remote code execution vulnerability in Microsoft IIS and classic ASP.NET, CVSS 9.8, exploited in the wild within hours of disclosure.",
     tags: ["CVE", "IIS", "ASP.NET", "RCE", "Cybersecurity", "Microsoft"],
@@ -499,8 +499,118 @@ const BLOGS = [
         <li>Previdian — NemesIIS (CVE-2026-142748): What We Know So Far: 56 requests from 10 unique IPs observed within 24 hours of disclosure.</li>
       </ol>
     `  
+  },
+  {
+    id: "blog-algopilot-llm-reasoning",
+    title: "AlgoPilot — A Reasoning System That Helps LLMs Pick the Right Problem-Solving Strategy",
+    url: "blogs/algopilot-llm-reasoning.html",
+    date: "Dec 10, 2026 at 12:00 PM",
+    category: "ai-ml",
+    dateScore: 2026121012,
+    popularity: 88,
+    new: false,
+    image: "assets/blog-algopilot.jpg",
+    summary: "AlgoPilot, a new reasoning system from MIT, Harvard, and MIT-IBM, helps LLMs choose the right problem-solving strategy, improving accuracy by over 34 percent.",
+    tags: ["AI", "LLMs", "Reasoning", "Machine Learning"],
+    readTime: "5 min read",
+    content: `
+      <p>Most LLMs are good at text. They are not good at knowing which tool to use for a given problem. A research team from MIT, Harvard, and the MIT-IBM Computing Research Lab built a system that fixes that gap.</p>
+      <p>Called <strong>AlgoPilot</strong>, it is an automatic reasoning layer that sits on top of an LLM and guides it to select the right solving strategy for each task — whether that is plain text reasoning, code generation, or an engineering solver. Tested across dozens of domains, it improved average LLM accuracy by more than 34 percent.</p>
+      <h3>What AlgoPilot Does</h3>
+      <p>AlgoPilot does not try to build one all-powerful model that remembers everything. Instead, it asks foundation models to use the right mathematical and engineering tools for each domain. The system reads an input problem, decides which of five solution paradigms to apply — natural language, code generation, or three types of engineering solvers — then formats the problem correctly and, when needed, runs a solver to produce the answer.</p>
+      <h3>How It Works: SteerLLM and GuideLLM</h3>
+      <p>The system has two components. <strong>SteerLLM</strong> reads the problem and picks the solving paradigm. It also decides whether extra guidance is needed based on problem complexity — because guidance can drive up compute cost or disrupt reasoning on simple tasks. <strong>GuideLLM</strong> then generates step-by-step formulation directions using templates built for that specific solution method.</p>
+      <h3>The Numbers</h3>
+      <p>On realistic problems from dozens of domains, AlgoPilot improved average LLM accuracy by more than 34 percent. It also helped LLMs solve unseen problems in unfamiliar domains — the kind of generalization that matters for real-world deployment.</p>
+      <h3>Why This Matters</h3>
+      <p>LLMs excel at natural language reasoning but struggle with problems that need specialized mathematical solvers or planning software. AlgoPilot bridges that gap without retraining the model. For applications like factory robot task planning or multi-location delivery coordination, this means LLMs can call the right tool for the job instead of guessing.</p>
+      <h3>Bottom Line</h3>
+      <p>The next step for LLMs is not bigger models. It is smarter routing — knowing which tool to use, and when. AlgoPilot shows that approach works, and it is being presented at NeurIPS.</p>
+      <p style="margin-top:1.5rem;"><strong>Sources</strong></p>
+      <ol>
+        <li>MIT News — Reasoning system guides LLMs to choose the best problem-solving strategy (December 10, 2026): AlgoPilot system developed by MIT, Harvard, and MIT-IBM Computing Research Lab; improved average LLM accuracy by more than 34 percent across dozens of domains; two components SteerLLM and GuideLLM; five solution paradigms including natural language, code generation, and three engineering solver types; to be presented at NeurIPS.</li>
+      </ol>
+    `   ,
+  },
+  {
+    id: "blog-ai-ml-foundations",
+    title: "What AI and Machine Learning Actually Are — A Beginner's Guide",
+    url: "blogs/ai-ml-foundations.html",
+    date: "Dec 10, 2026 at 2:00 PM",
+    category: "ai-ml",
+    dateScore: 2026121014,
+    popularity: 85,
+    new: true,
+    image: "assets/blog-ai-ml-foundations.jpg",
+    summary: "AI and machine learning explained in plain language, with practical tips, real examples, and a first-week plan for anyone who wants to go from beginner to confident user.",
+    tags: ["AI", "Machine Learning", "Beginners", "Guide"],
+    readTime: "6 min read",
+    content: `
+      <p>AI and machine learning are everywhere now — in your phone, your browser, your shopping apps. But most explanations either sound like science fiction or like a math textbook. This post cuts through both. Here is what AI and ML actually are, how they work, and how to start using them — no coding required.</p>
+      <h3>AI vs ML vs Deep Learning</h3>
+      <p><strong>Artificial Intelligence (AI)</strong> is the broad field of building machines that can do tasks normally requiring human intelligence — recognizing speech, understanding language, making decisions.</p>
+      <p><strong>Machine Learning (ML)</strong> is a subset of AI. Instead of being programmed with explicit rules, an ML system learns patterns from data. Think of it as the engine inside most modern AI.</p>
+      <p><strong>Deep Learning</strong> is a subset of ML that uses multi-layered neural networks. It powers image generation, voice synthesis, and the best LLMs.</p>
+      <p>Analogy: AI is the whole car. ML is the engine. Deep learning is a high-performance turbo engine.</p>
+      <h3>How Machine Learning Works (No Math)</h3>
+      <p>An ML system learns the same way you learn to recognize a dog: by seeing many examples. Show it thousands of photos labeled "dog" and "not dog," and it figures out the patterns — ears, snout, fur texture. Once trained, it can recognize a dog in a photo it has never seen.</p>
+      <p>The three ingredients:</p>
+      <ul>
+        <li><strong>Data:</strong> Examples the system learns from.</li>
+        <li><strong>Algorithm:</strong> The method that finds patterns in the data.</li>
+        <li><strong>Training:</strong> The process of adjusting the system until its predictions match the examples.</li>
+      </ul>
+      <h3>AI You Already Use Every Day</h3>
+      <ul>
+        <li><strong>Spam filters:</strong> ML learned what spam looks like from millions of emails.</li>
+        <li><strong>Recommendations:</strong> Netflix, YouTube, and Spotify use ML to predict what you will watch or listen to next.</li>
+        <li><strong>Voice assistants:</strong> Siri and Google Assistant use AI to understand speech and respond.</li>
+        <li><strong>Photo search:</strong> Searching "beach" in your phone's gallery uses AI to recognize the scene.</li>
+      </ul>
+      <h3>How to Start Using AI Today</h3>
+      <ol>
+        <li><strong>Pick one tool.</strong> Start with a free LLM (ChatGPT, Claude, or Gemini) or an AI image generator. Do not try five tools at once.</li>
+        <li><strong>Give it a real task.</strong> Ask it to summarize an email, draft a reply, or explain a concept you do not understand. Concrete tasks beat abstract chats.</li>
+        <li><strong>Treat it like a junior assistant.</strong> It is fast and knowledgeable, but it makes mistakes. Always check important facts.</li>
+        <li><strong>Save what works.</strong> When you get a good result, save the prompt. Reuse it instead of starting from scratch.</li>
+      </ol>
+      <h3>Tips and Hints for Beginners</h3>
+      <ul>
+        <li><strong>Be specific.</strong> "Explain quantum computing" is vague. "Explain quantum computing like I am 15, with one real-world example" gets a better answer.</li>
+        <li><strong>Ask for sources.</strong> If an AI gives you a fact, ask where it came from. LLMs can hallucinate — invent details that sound confident but are wrong.</li>
+        <li><strong>Iterate.</strong> If the first answer is not useful, tell the AI what is wrong and ask again. "Too technical," "make it shorter," "give me a table instead" all work.</li>
+        <li><strong>Use system instructions.</strong> Many LLMs let you set a standing preference ("I am a beginner, keep explanations simple"). This saves you repeating yourself.</li>
+        <li><strong>Do not paste private data.</strong> Never enter passwords, financial details, or personal identifiers into a public AI tool.</li>
+      </ul>
+      <h3>Common Myths to Avoid</h3>
+      <ul>
+        <li><strong>Myth: AI thinks like a human.</strong> It does not. It predicts the next word based on patterns. There is no understanding, no consciousness.</li>
+        <li><strong>Myth: AI is always right.</strong> It is confident even when wrong. Verify important outputs.</li>
+        <li><strong>Myth: You need to code to use AI.</strong> You do not. Most useful AI tools work through plain conversation.</li>
+      </ul>
+      <h3>Your First Week Plan</h3>
+      <ul>
+        <li><strong>Day 1:</strong> Sign up for one free AI tool. Ask it to explain something you are curious about.</li>
+        <li><strong>Day 2:</strong> Ask it to draft an email or message you need to send.</li>
+        <li><strong>Day 3:</strong> Ask it to summarize a long article or document.</li>
+        <li><strong>Day 4:</strong> Try an image generator with a simple description.</li>
+        <li><strong>Day 5:</strong> Review what worked and what did not. Note the prompts that gave good results.</li>
+        <li><strong>Day 6:</strong> Teach someone else one thing you learned. Teaching cements the skill.</li>
+        <li><strong>Day 7:</strong> Pick your next AI skill to explore.</li>
+      </ul>
+      <h3>Bottom Line</h3>
+      <p>AI and ML are tools, not magic. The people who get the most from them are not the ones who know the most math — they are the ones who know what to ask, how to verify, and when to trust their own judgment over the machine's output. Start small, stay skeptical, and build from there.</p>
+      <p style="margin-top:1.5rem;"><strong>Sources</strong></p>
+      <ol>
+        <li>MIT News — Reasoning system guides LLMs to choose the best problem-solving strategy (December 10, 2026): Context on current AI capabilities and limitations.</li>
+        <li>GeeksforGeeks — Introduction to Machine Learning (2026): ML defined as learning patterns from data without explicit programming.</li>
+        <li>Scribbr — What Is Machine Learning? A Beginner's Guide: ML as a subfield of AI using data and algorithms.</li>
+        <li>Learning Tree — Artificial Intelligence: A Beginner's Guide: AI performs tasks requiring human intelligence such as pattern recognition and language understanding.</li>
+      </ol>
+    `
   }
 ];
+
 
 const TOPIC_CLASSES = [
   "topic-lavender",
@@ -665,7 +775,8 @@ const COLLECTION_META = {
 const CATEGORY_LABELS = {
   web: "Web & Apps",
   ict: "ICT & Systems",
-  experiment: "Experiments"
+  experiment: "Experiments",
+  "ai-ml": "AI Blog Series"
 };
 
 document.addEventListener("DOMContentLoaded", () => {
