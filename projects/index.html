@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects &amp; Engineering — hirushadewminabandara.live</title>
+  <meta name="description" content="Full-stack web applications, interactive Three.js 3D dashboards, NS-3.41 network resilience simulations, and KiCad embedded hardware prototypes by Hirusha Dewmina Bandara." />
+  <meta name="author" content="Hirusha Dewmina Bandara" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://hirushadewminabandara.live/projects/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Hirusha Dewmina Bandara" />
+  <meta property="og:title" content="Projects &amp; Engineering — Hirusha Dewmina Bandara" />
+  <meta property="og:description" content="Full-stack web applications, interactive Three.js 3D dashboards, NS-3.41 network simulations, and KiCad hardware prototypes." />
+  <meta property="og:url" content="https://hirushadewminabandara.live/projects/" />
+  <meta property="og:image" content="https://hirushadewminabandara.live/assets/og-preview.png" />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon-animated.svg" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#0044C3',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#145AF2',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#0D1117',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#1E242E',
+        'light-on-secondary-container': '#FFFFFF',
+        'light-tertiary': '#003CAE',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#DCE1FF',
+        'light-on-tertiary-container': '#00164E',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#0044C3',
+        'light-on-background': '#FFFFFF',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E8ECF5',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF3FF',
+        'light-surface-container': '#DCE4FF',
+        'light-surface-container-high': '#C8D5FF',
+        'light-surface-container-highest': '#B5C4FF',
+        'light-on-surface': '#0D1117',
+        'light-surface-variant': '#DCE1FF',
+        'light-on-surface-variant': '#2C303E',
+        'light-outline': '#0D1117',
+        'light-outline-variant': '#0D1117',
+        'light-inverse-surface': '#0D1117',
+        'light-inverse-on-surface': '#FFFFFF',
+        'light-inverse-primary': '#B5C4FF',
+        'dark-primary': '#B5C4FF',
+        'dark-on-primary': '#00287C',
+        'dark-primary-container': '#145AF2',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#E2E8F0',
+        'dark-on-secondary': '#0D1117',
+        'dark-secondary-container': '#1E242E',
+        'dark-on-secondary-container': '#FFFFFF',
+        'dark-tertiary': '#8EA7FF',
+        'dark-on-tertiary': '#00164E',
+        'dark-tertiary-container': '#003CAE',
+        'dark-on-tertiary-container': '#DCE1FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0D1117',
+        'dark-on-background': '#FFFFFF',
+        'dark-surface': '#0D1117',
+        'dark-surface-dim': '#0D1117',
+        'dark-surface-bright': '#1E242E',
+        'dark-surface-container-lowest': '#090C10',
+        'dark-surface-container-low': '#121722',
+        'dark-surface-container': '#161D2B',
+        'dark-surface-container-high': '#1E2738',
+        'dark-surface-container-highest': '#263147',
+        'dark-on-surface': '#FFFFFF',
+        'dark-surface-variant': '#1E2738',
+        'dark-on-surface-variant': '#DCE1FF',
+        'dark-outline': '#8EA7FF',
+        'dark-outline-variant': '#2C3850',
+        'dark-inverse-surface': '#FFFFFF',
+        'dark-inverse-on-surface': '#0D1117',
+        'dark-inverse-primary': '#0044C3',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Red Hat Display"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&amp;family=Red+Hat+Display:wght@600;700;800&amp;family=Red+Hat+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface dark:bg-dark-background text-light-on-surface dark:text-dark-on-background font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Shell Header -->
+    <header class="sticky top-0 z-30 bg-light-surface dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border-b-2 border-light-secondary dark:border-dark-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="../index.html" class="flex items-center gap-gutter-sm">
+          <img src="../assets/hdb-avatar.gif" alt="HDB. official brand mark" class="w-10 h-10 rounded object-contain">
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface leading-none" data-design-text-token="title-lg">Hirusha D. Bandara</span>
+            <span class="font-mono text-label-sm text-light-primary dark:text-dark-primary" data-design-text-token="label-sm">hirushadewminabandara.live</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="../index.html" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">Home</a>
+          <a href="#top" class="font-label text-label-lg text-light-primary dark:text-dark-primary underline underline-offset-4">Projects</a>
+          <a href="../blogs/" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">Blog</a>
+          <a href="../dns/" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">DNS</a>
+          <a href="../signup/" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">Sign Up</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <button id="theme-toggle" type="button" aria-label="Toggle dark and light mode" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-10 h-10 bg-light-surface-container-low dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface rounded border-2 border-light-secondary dark:border-dark-outline-variant hover:border-light-primary transition-colors duration-state-change">
+            <span id="theme-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">dark_mode</span>
+          </button>
+          <a href="../index.html#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-light-primary dark:bg-dark-primary-container text-light-on-primary dark:text-dark-on-primary-container rounded border-2 border-light-secondary dark:border-dark-outline-variant hover:bg-light-primary-container transition-colors duration-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Start a Project</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Strip -->
+      <nav aria-label="Mobile navigation" class="md:hidden border-t border-light-outline-variant/15 dark:border-dark-outline-variant px-gutter-xl py-gutter-xs flex items-center gap-gutter-md overflow-x-auto">
+        <a href="../index.html" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface shrink-0">Home</a>
+        <a href="#top" class="font-label text-label-lg text-light-primary dark:text-dark-primary shrink-0">Projects</a>
+        <a href="../blogs/" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface shrink-0">Blog</a>
+        <a href="../dns/" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface shrink-0">DNS</a>
+        <a href="../signup/" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface shrink-0">Sign Up</a>
+      </nav>
+    </header>
+
+    <main id="top" class="flex-1 max-w-6xl w-full mx-auto px-gutter-xl py-section flex flex-col gap-gutter-xl">
+
+      <!-- Page Header + Filter Bar -->
+      <section class="bg-light-primary-container dark:bg-dark-surface-container-low border-2 border-light-secondary dark:border-dark-outline-variant rounded-md p-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-label-sm text-light-on-primary dark:text-dark-primary uppercase">Engineering Archive // 2024–2026</span>
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-primary dark:text-dark-on-surface" data-design-text-token="display-lg">
+              Projects &amp; Systems Builds
+            </h1>
+            <p class="font-body text-body-lg text-light-on-primary-container dark:text-dark-on-surface-variant max-w-prose">
+              Full-stack web applications, interactive Three.js 3D dashboards, NS-3.41 network resilience simulations, and KiCad embedded hardware prototypes.
+            </p>
+          </div>
+          <div class="bg-light-surface dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border-2 border-light-secondary dark:border-dark-outline-variant rounded p-gutter-md shrink-0">
+            <div class="font-mono text-label-sm text-light-primary dark:text-dark-primary uppercase">Shipped Builds</div>
+            <div class="font-headline text-headline-md tabular-nums">6 Active Systems</div>
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md pt-gutter-md border-t border-light-on-primary dark:border-dark-outline-variant">
+          <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter projects by category">
+            <button type="button" data-filter="all" aria-pressed="true" class="filter-chip px-gutter-md py-gutter-xs rounded-full border-2 border-light-secondary dark:border-dark-primary bg-light-secondary dark:bg-dark-primary text-light-on-secondary dark:text-dark-on-primary font-label text-label-lg transition-colors duration-state-change">All Projects</button>
+            <button type="button" data-filter="web" aria-pressed="false" class="filter-chip px-gutter-md py-gutter-xs rounded-full border-2 border-light-secondary dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">Full-Stack Web</button>
+            <button type="button" data-filter="3d" aria-pressed="false" class="filter-chip px-gutter-md py-gutter-xs rounded-full border-2 border-light-secondary dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">3D &amp; Simulation</button>
+            <button type="button" data-filter="ict" aria-pressed="false" class="filter-chip px-gutter-md py-gutter-xs rounded-full border-2 border-light-secondary dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">ICT &amp; Hardware</button>
+          </div>
+          <div class="w-full sm:w-64">
+            <label for="project-search" class="sr-only">Search projects</label>
+            <input id="project-search" type="search" placeholder="Filter by stack (e.g. NS-3, Three.js)..." class="w-full rounded border-2 border-light-secondary dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface font-mono text-label-sm focus:border-light-primary focus:ring-light-primary">
+          </div>
+        </div>
+      </section>
+
+      <!-- Detailed Project Cards Grid -->
+      <section class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+
+        <!-- 1. Sphere-Envelope UAV Evolver v5 -->
+        <article data-category="3d web" data-search="uav evolver matlab node three.js webgl 3d" class="project-item h-full bg-light-surface dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border-2 border-light-secondary dark:border-dark-outline-variant rounded-md p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-mono text-label-sm text-light-primary dark:text-dark-primary uppercase">3D &amp; Simulation • v5.0</span>
+              <span class="px-gutter-sm py-gutter-xs rounded bg-light-secondary dark:bg-dark-surface-container-high text-light-on-secondary dark:text-dark-on-surface font-mono text-label-sm">SHIPPED</span>
+            </div>
+            <h2 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">Sphere-Envelope UAV Evolver v5</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              End-to-end evolutionary design system synthesizing and optimizing Fixed-Wing and Helium-Buoyant Airship UAV geometries in MATLAB, streamed live to a Node.js + Three.js WebGL engineering dashboard.
+            </p>
+            <div class="bg-light-surface-container-low dark:bg-dark-surface-container border border-light-secondary dark:border-dark-outline-variant rounded p-gutter-md font-mono text-label-sm flex flex-col gap-gutter-xs">
+              <span>STACK: MATLAB • Node.js • Three.js • WebGL</span>
+              <span>OUTPUT: Parametric STL/OBJ + Real-Time Telemetry</span>
+            </div>
+          </div>
+          <div class="pt-gutter-md border-t border-light-secondary dark:border-dark-outline-variant flex items-center justify-between gap-gutter-sm">
+            <a href="sphere-envelope-uav-evolver.html" class="font-label text-label-lg text-light-primary dark:text-dark-primary hover:underline inline-flex items-center gap-gutter-xs">
+              <span>Read Case Study</span>
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+            </a>
+            <a href="../index.html#contact" class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary">Request Walkthrough</a>
+          </div>
+        </article>
+
+        <!-- 2. Indo-Pacific Resilient Comms (NS-3.41 SAGIN) -->
+        <article data-category="ict 3d" data-search="sagin ns-3 dtn aclrp vleo haps uav 868 mhz" class="project-item h-full bg-light-surface dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border-2 border-light-secondary dark:border-dark-outline-variant rounded-md p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-mono text-label-sm text-light-primary dark:text-dark-primary uppercase">Research • NS-3.41</span>
+              <span class="px-gutter-sm py-gutter-xs rounded bg-light-primary dark:bg-dark-primary-container text-light-on-primary dark:text-dark-on-primary-container font-mono text-label-sm">72 NODES</span>
+            </div>
+            <h2 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">Indo-Pacific Resilient Comms (SAGIN)</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              72-node, 5-layer Space-Air-Ground Integrated Network simulation (VLEO satellites, HAPS, UAVs, 868 MHz 802.15.4g ground mesh) with DTN store-and-forward and ACLRP cross-layer routing on one laptop.
+            </p>
+            <div class="bg-light-surface-container-low dark:bg-dark-surface-container border border-light-secondary dark:border-dark-outline-variant rounded p-gutter-md font-mono text-label-sm flex flex-col gap-gutter-xs">
+              <span>STACK: NS-3.41 (WSL2) • C++ • DTN • ACLRP</span>
+              <span>FOCUS: Disaster Resilience &amp; Anti-Jamming</span>
+            </div>
+          </div>
+          <div class="pt-gutter-md border-t border-light-secondary dark:border-dark-outline-variant flex items-center justify-between gap-gutter-sm">
+            <a href="indo-pacific-resilient-comms.html" class="font-label text-label-lg text-light-primary dark:text-dark-primary hover:underline inline-flex items-center gap-gutter-xs">
+              <span>Project Architecture</span>
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+            </a>
+            <a href="../blogs/ns3-disaster-resilience-sagin.html" class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary">Simulation Notes</a>
+          </div>
+        </article>
+
+        <!-- 3. KDU Study Finder -->
+        <article data-category="web" data-search="kdu study finder web html css js full-stack" class="project-item h-full bg-light-surface dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border-2 border-light-secondary dark:border-dark-outline-variant rounded-md p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-mono text-label-sm text-light-primary dark:text-dark-primary uppercase">Full-Stack Web</span>
+              <span class="px-gutter-sm py-gutter-xs rounded bg-light-secondary dark:bg-dark-surface-container-high text-light-on-secondary dark:text-dark-on-surface font-mono text-label-sm">YEAR 1 FINAL</span>
+            </div>
+            <h2 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">KDU Study Finder</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              Campus web application built for KDU undergraduates to quickly discover quiet study spaces, lecture resources, and campus facilities with fast filtering.
+            </p>
+            <div class="bg-light-surface-container-low dark:bg-dark-surface-container border border-light-secondary dark:border-dark-outline-variant rounded p-gutter-md font-mono text-label-sm flex flex-col gap-gutter-xs">
+              <span>STACK: HTML5 • CSS3 • JavaScript • GitHub</span>
+              <span>USERS: KDU Undergraduate Cohorts</span>
+            </div>
+          </div>
+          <div class="pt-gutter-md border-t border-light-secondary dark:border-dark-outline-variant flex items-center justify-between gap-gutter-sm">
+            <a href="kdu-study-finder.html" class="font-label text-label-lg text-light-primary dark:text-dark-primary hover:underline inline-flex items-center gap-gutter-xs">
+              <span>Inspect Architecture</span>
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+            </a>
+            <a href="https://github.com/hirushadewminabandara/kdu-study-finder" target="_blank" rel="noopener" class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary">GitHub Repo</a>
+          </div>
+        </article>
+
+        <!-- 4. KiCad Hardware Design -->
+        <article data-category="ict" data-search="kicad pcb hardware embedded schematic" class="project-item h-full bg-light-surface dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border-2 border-light-secondary dark:border-dark-outline-variant rounded-md p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-mono text-label-sm text-light-primary dark:text-dark-primary uppercase">Embedded Hardware</span>
+              <span class="px-gutter-sm py-gutter-xs rounded bg-light-secondary dark:bg-dark-surface-container-high text-light-on-secondary dark:text-dark-on-surface font-mono text-label-sm">PCB</span>
+            </div>
+            <h2 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">KiCad Hardware Design</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              Custom schematic capture, ERC/DRC validation, and multi-layer PCB layout for embedded ICT sensor nodes and sub-GHz communication prototypes.
+            </p>
+            <div class="bg-light-surface-container-low dark:bg-dark-surface-container border border-light-secondary dark:border-dark-outline-variant rounded p-gutter-md font-mono text-label-sm flex flex-col gap-gutter-xs">
+              <span>STACK: KiCad • Gerber Export • Embedded C</span>
+              <span>TARGET: Field-Ready Sensor &amp; Mesh Nodes</span>
+            </div>
+          </div>
+          <div class="pt-gutter-md border-t border-light-secondary dark:border-dark-outline-variant flex items-center justify-between gap-gutter-sm">
+            <a href="kicad-hardware-design.html" class="font-label text-label-lg text-light-primary dark:text-dark-primary hover:underline inline-flex items-center gap-gutter-xs">
+              <span>View Hardware Notes</span>
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+            </a>
+            <a href="../index.html#contact" class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary">Discuss Build</a>
+          </div>
+        </article>
+
+        <!-- 5. Project Bulbasaur -->
+        <article data-category="ict" data-search="bulbasaur research proposal system design" class="project-item h-full bg-light-surface dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border-2 border-light-secondary dark:border-dark-outline-variant rounded-md p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-mono text-label-sm text-light-primary dark:text-dark-primary uppercase">Seed Research</span>
+              <span class="px-gutter-sm py-gutter-xs rounded bg-light-surface-variant dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-mono text-label-sm">PROPOSAL</span>
+            </div>
+            <h2 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">Project Bulbasaur</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              Seed research proposal and experimental concept exploring structured problem-solving, resilient state modeling, and early-stage system design.
+            </p>
+            <div class="bg-light-surface-container-low dark:bg-dark-surface-container border border-light-secondary dark:border-dark-outline-variant rounded p-gutter-md font-mono text-label-sm flex flex-col gap-gutter-xs">
+              <span>DOMAIN: Systems Architecture • ICT Research</span>
+              <span>STATUS: Proposal &amp; Validation</span>
+            </div>
+          </div>
+          <div class="pt-gutter-md border-t border-light-secondary dark:border-dark-outline-variant flex items-center justify-between gap-gutter-sm">
+            <a href="project-bulbasaur.html" class="font-label text-label-lg text-light-primary dark:text-dark-primary hover:underline inline-flex items-center gap-gutter-xs">
+              <span>Inspect Proposal</span>
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+            </a>
+            <a href="../index.html#contact" class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary">Collaborate</a>
+          </div>
+        </article>
+
+        <!-- 6. Ideas Lab -->
+        <article id="ideas" data-category="web 3d" data-search="molecular bonding offline notes markdown simulation" class="project-item h-full bg-light-surface dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border-2 border-light-secondary dark:border-dark-outline-variant rounded-md p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-mono text-label-sm text-light-primary dark:text-dark-primary uppercase">Ideas Lab</span>
+              <span class="px-gutter-sm py-gutter-xs rounded bg-light-primary dark:bg-dark-primary-container text-light-on-primary dark:text-dark-on-primary-container font-mono text-label-sm">EXPLORING</span>
+            </div>
+            <h2 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">Molecular Bonding &amp; Offline Notes</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              Two active prototypes: an interactive 3D simulation visualizing molecular bonding and energy states, plus an offline-first keyboard-driven markdown notebook for campus lectures.
+            </p>
+            <div class="bg-light-surface-container-low dark:bg-dark-surface-container border border-light-secondary dark:border-dark-outline-variant rounded p-gutter-md font-mono text-label-sm flex flex-col gap-gutter-xs">
+              <span>STACK: Three.js • IndexedDB • Local-First Sync</span>
+              <span>STATUS: Active Prototyping</span>
+            </div>
+          </div>
+          <div class="pt-gutter-md border-t border-light-secondary dark:border-dark-outline-variant flex items-center justify-between">
+            <a href="../blogs/" class="font-label text-label-lg text-light-primary dark:text-dark-primary hover:underline inline-flex items-center gap-gutter-xs">
+              <span>Follow Build Logs</span>
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </article>
+
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t-2 border-light-secondary dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface">
+      <div class="max-w-6xl mx-auto px-gutter-xl py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <span class="font-body text-body-md">© 2026 Hirusha Dewmina Bandara • Projects Archive</span>
+        <div class="flex items-center gap-gutter-md">
+          <a href="../ai-agent/" class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary">AI Agent View</a>
+          <span class="font-mono text-label-sm text-light-primary dark:text-dark-primary font-bold">hirushadewminabandara.live/projects</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var html = document.documentElement;
+      var toggle = document.getElementById('theme-toggle');
+      var icon = document.getElementById('theme-icon');
+      try {
+        if (localStorage.getItem('hdb-theme') === 'dark') {
+          html.classList.add('dark');
+          if (icon) icon.textContent = 'light_mode';
+        }
+      } catch (e) {}
+      if (toggle) {
+        toggle.addEventListener('click', function () {
+          var isDark = html.classList.toggle('dark');
+          if (icon) icon.textContent = isDark ? 'light_mode' : 'dark_mode';
+          try { localStorage.setItem('hdb-theme', isDark ? 'dark' : 'light'); } catch (e) {}
+        });
+      }
+
+      var currentFilter = 'all';
+      var currentQuery = '';
+      var buttons = document.querySelectorAll('.filter-chip');
+      var items = document.querySelectorAll('.project-item');
+      var searchInput = document.getElementById('project-search');
+
+      function applyFilters() {
+        items.forEach(function (item) {
+          var cats = item.getAttribute('data-category') || '';
+          var search = item.getAttribute('data-search') || '';
+          var matchCat = currentFilter === 'all' || cats.indexOf(currentFilter) !== -1;
+          var matchSearch = !currentQuery || search.indexOf(currentQuery) !== -1;
+          if (matchCat && matchSearch) {
+            item.removeAttribute('hidden');
+          } else {
+            item.setAttribute('hidden', 'true');
+          }
+        });
+      }
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          currentFilter = btn.getAttribute('data-filter');
+          buttons.forEach(function (b) {
+            var active = b === btn;
+            b.setAttribute('aria-pressed', active ? 'true' : 'false');
+            b.className = active
+              ? 'filter-chip px-gutter-md py-gutter-xs rounded-full border-2 border-light-secondary dark:border-dark-primary bg-light-secondary dark:bg-dark-primary text-light-on-secondary dark:text-dark-on-primary font-label text-label-lg transition-colors duration-state-change'
+              : 'filter-chip px-gutter-md py-gutter-xs rounded-full border-2 border-light-secondary dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change';
+          });
+          applyFilters();
+        });
+      });
+
+      if (searchInput) {
+        searchInput.addEventListener('input', function () {
+          currentQuery = searchInput.value.trim().toLowerCase();
+          applyFilters();
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

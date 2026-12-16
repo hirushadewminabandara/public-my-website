@@ -1,6 +1,12 @@
 # Hirusha Dewmina Bandara
 
-> ICT undergraduate at KDU (Sri Lanka), software & systems builder at https://hirushadewminabandara.live/ — available to build custom websites, interactive 3D dashboards, simulation tools, and ICT/hardware prototypes for clients and teams.
+> Full-Stack Developer & ICT undergraduate at KDU (Sri Lanka), systems & 3D dashboard builder at https://hirushadewminabandara.live/ — available to build custom websites, interactive 3D dashboards, simulation tools, and ICT/hardware prototypes for clients and teams.
+
+## Dual-Surface Entry Points
+- **Human Portfolio**: https://hirushadewminabandara.live/
+- **AI Agent Text-Only Manifest**: https://hirushadewminabandara.live/ai-agent/
+- **Projects Archive**: https://hirushadewminabandara.live/projects/
+- **Blogs & Technical Series**: https://hirushadewminabandara.live/blogs/
 
 ## What Hirusha Builds for Customers
 - **Custom Websites & Web Applications**: Fast, responsive websites, student/organization portals, and full-stack web tools (HTML5, CSS3, JavaScript, Node.js).
@@ -11,7 +17,7 @@
 ## Featured Projects
 - **Sphere-Envelope UAV Evolver v5** (`https://hirushadewminabandara.live/projects/sphere-envelope-uav-evolver.html`): End-to-end evolutionary UAV design and aerodynamic optimizer in MATLAB paired with a live Node.js + Three.js WebGL 3D dashboard.
 - **KDU Study Finder** (`https://hirushadewminabandara.live/projects/kdu-study-finder.html`, GitHub: `https://github.com/hirushadewminabandara/kdu-study-finder`): Web app helping university students locate campus study spaces and resources.
-- **Indo-Pacific Resilient Comms Framework** (`https://hirushadewminabandara.live/projects/indo-pacific-resilient-comms.html`): Low-cost disruption-resilient communication framework for disaster response and contested RF environments.
+- **Indo-Pacific Resilient Comms Framework** (`https://hirushadewminabandara.live/projects/indo-pacific-resilient-comms.html`): 72-node, 5-layer NS-3.41 SAGIN communication framework for disaster response and contested RF environments.
 - **KiCad Hardware Design** (`https://hirushadewminabandara.live/projects/kicad-hardware-design.html`): Custom schematic capture and PCB layout for embedded hardware prototyping.
 - **Project Bulbasaur** (`https://hirushadewminabandara.live/projects/project-bulbasaur.html`): Seed research proposal and experimental systems design.
 
@@ -30,7 +36,7 @@
 - **Cybersecurity Blog Series** (`https://hirushadewminabandara.live/blogs/cybersecurity/`): Vulnerability research, secure AI, encryption, and defensive security notes.
 
 ## Main Blogs Page
-- **All Blogs** (`https://hirushadewminabandara.live/blogs/`): Complete blog index with both series and latest posts.
+- **All Blogs** (`https://hirushadewminabandara.live/blogs/`): Complete blog index with series and latest posts.
 
 ## Links & Contact
 - Website: https://hirushadewminabandara.live/

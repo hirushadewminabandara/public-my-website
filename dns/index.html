@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DNS Configuration Settings — hirushadewminabandara.live</title>
+  <meta name="description" content="Dual-website routing and DNS architecture overview for hirushadewminabandara.live." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://hirushadewminabandara.live/dns/" />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon-animated.svg" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#0044C3',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#145AF2',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#0D1117',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#1E242E',
+        'light-on-secondary-container': '#FFFFFF',
+        'light-tertiary': '#003CAE',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#DCE1FF',
+        'light-on-tertiary-container': '#00164E',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#0044C3',
+        'light-on-background': '#FFFFFF',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E8ECF5',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF3FF',
+        'light-surface-container': '#DCE4FF',
+        'light-surface-container-high': '#C8D5FF',
+        'light-surface-container-highest': '#B5C4FF',
+        'light-on-surface': '#0D1117',
+        'light-surface-variant': '#DCE1FF',
+        'light-on-surface-variant': '#2C303E',
+        'light-outline': '#0D1117',
+        'light-outline-variant': '#0D1117',
+        'light-inverse-surface': '#0D1117',
+        'light-inverse-on-surface': '#FFFFFF',
+        'light-inverse-primary': '#B5C4FF',
+        'dark-primary': '#B5C4FF',
+        'dark-on-primary': '#00287C',
+        'dark-primary-container': '#145AF2',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#E2E8F0',
+        'dark-on-secondary': '#0D1117',
+        'dark-secondary-container': '#1E242E',
+        'dark-on-secondary-container': '#FFFFFF',
+        'dark-tertiary': '#8EA7FF',
+        'dark-on-tertiary': '#00164E',
+        'dark-tertiary-container': '#003CAE',
+        'dark-on-tertiary-container': '#DCE1FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0D1117',
+        'dark-on-background': '#FFFFFF',
+        'dark-surface': '#0D1117',
+        'dark-surface-dim': '#0D1117',
+        'dark-surface-bright': '#1E242E',
+        'dark-surface-container-lowest': '#090C10',
+        'dark-surface-container-low': '#121722',
+        'dark-surface-container': '#161D2B',
+        'dark-surface-container-high': '#1E2738',
+        'dark-surface-container-highest': '#263147',
+        'dark-on-surface': '#FFFFFF',
+        'dark-surface-variant': '#1E2738',
+        'dark-on-surface-variant': '#DCE1FF',
+        'dark-outline': '#8EA7FF',
+        'dark-outline-variant': '#2C3850',
+        'dark-inverse-surface': '#FFFFFF',
+        'dark-inverse-on-surface': '#0D1117',
+        'dark-inverse-primary': '#0044C3',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Red Hat Display"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&amp;family=Red+Hat+Display:wght@600;700;800&amp;family=Red+Hat+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface-container-low text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Navigation (Same Brand Shell) -->
+    <header class="sticky top-0 z-30 bg-light-surface text-light-on-surface border-b-2 border-light-secondary">
+      <div class="max-w-6xl mx-auto px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="../index.html" class="flex items-center gap-gutter-sm">
+          <img src="../assets/hdb-avatar.gif" alt="HDB. official brand mark" class="w-10 h-10 rounded object-contain">
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-light-on-surface leading-none" data-design-text-token="title-lg">Hirusha D. Bandara</span>
+            <span class="font-mono text-label-sm text-light-primary" data-design-text-token="label-sm">hirushadewminabandara.live</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="../index.html" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Home</a>
+          <a href="../projects/" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Projects</a>
+          <a href="../blogs/" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Blog</a>
+          <a href="#top" class="font-label text-label-lg text-light-primary underline underline-offset-4">DNS</a>
+          <a href="../signup/" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Sign Up</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="../ai-agent/" class="hidden lg:inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface border border-light-secondary font-mono text-label-sm hover:border-light-primary">
+            AI AGENT VIEW
+          </a>
+          <button id="save-dns-btn" type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-light-primary text-light-on-primary rounded border-2 border-light-secondary hover:bg-light-primary-container transition-colors duration-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Deploy DNS Changes</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Strip -->
+      <nav aria-label="Mobile navigation" class="md:hidden border-t border-light-outline-variant/15 px-gutter-xl py-gutter-xs flex items-center gap-gutter-md overflow-x-auto">
+        <a href="../index.html" class="font-label text-label-lg text-light-on-surface shrink-0">Home</a>
+        <a href="../projects/" class="font-label text-label-lg text-light-on-surface shrink-0">Projects</a>
+        <a href="../blogs/" class="font-label text-label-lg text-light-on-surface shrink-0">Blog</a>
+        <a href="#top" class="font-label text-label-lg text-light-primary shrink-0">DNS</a>
+        <a href="../signup/" class="font-label text-label-lg text-light-on-surface shrink-0">Sign Up</a>
+      </nav>
+    </header>
+
+    <main id="top" class="flex-1 max-w-6xl w-full mx-auto px-gutter-xl py-section flex flex-col gap-gutter-xl">
+
+      <!-- Identity & Domain Status Header -->
+      <section class="bg-light-primary-container border-2 border-light-secondary rounded-md p-gutter-xl flex flex-col md:flex-row md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs bg-light-surface text-light-on-surface rounded-full border-2 border-light-secondary font-mono text-label-sm">
+              <span class="material-symbols-outlined text-label-lg text-light-primary" aria-hidden="true">dns</span>
+              <span>EDGE DNS ROUTER</span>
+            </span>
+            <span class="px-gutter-md py-gutter-xs bg-light-secondary text-light-on-secondary rounded-full font-mono text-label-sm">
+              PROPAGATED • 2 TARGETS
+            </span>
+          </div>
+          <h1 class="font-display text-headline-lg text-light-on-primary" data-design-text-token="headline-lg">
+            DNS &amp; Dual-Website Routing Settings
+          </h1>
+          <p class="font-body text-body-md text-light-on-primary-container max-w-prose">
+            Manage authoritative DNS records and edge-level request routing for <span class="font-mono">hirushadewminabandara.live</span> so human visitors receive the portfolio and AI agents receive the text-only manifest.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-md shrink-0">
+          <div class="bg-light-surface text-light-on-surface border-2 border-light-secondary rounded p-gutter-md">
+            <div class="font-mono text-label-sm text-light-primary uppercase">Human Route</div>
+            <div class="font-headline text-title-lg tabular-nums">99.98% UP</div>
+          </div>
+          <a href="../ai-agent/" class="bg-light-secondary text-light-on-secondary border-2 border-light-secondary rounded p-gutter-md hover:bg-light-primary transition-colors">
+            <div class="font-mono text-label-sm uppercase">Agent Route</div>
+            <div class="font-headline text-title-lg tabular-nums">TEXT/MD →</div>
+          </a>
+        </div>
+      </section>
+
+      <div id="deploy-banner" class="bg-light-surface text-light-on-surface border-2 border-light-secondary rounded-md p-gutter-md flex items-center justify-between gap-gutter-md" hidden>
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-light-primary" aria-hidden="true">check_circle</span>
+          <span class="font-body text-body-md">DNS zone and dual-routing rules queued for edge propagation across all PoPs.</span>
+        </div>
+        <button id="dismiss-banner" type="button" class="font-mono text-label-sm text-light-primary hover:underline">Dismiss</button>
+      </div>
+
+      <!-- Section 1: Authoritative DNS Records Table -->
+      <section id="dns-records" class="bg-light-surface text-light-on-surface border-2 border-light-secondary rounded-md p-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md border-b-2 border-light-secondary pb-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-label-sm text-light-primary uppercase">Zone File // hirushadewminabandara.live</span>
+            <h2 class="font-headline text-headline-md text-light-on-surface">Authoritative DNS Records</h2>
+          </div>
+          <button id="add-record-btn" type="button" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-light-secondary text-light-on-secondary rounded border-2 border-light-secondary hover:bg-light-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">add</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Add DNS Record</span>
+          </button>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="border-b-2 border-light-secondary font-mono text-label-sm text-light-on-surface-variant uppercase">
+                <th class="py-gutter-sm pr-gutter-md">Type</th>
+                <th class="py-gutter-sm px-gutter-md">Name</th>
+                <th class="py-gutter-sm px-gutter-md">Content / Target</th>
+                <th class="py-gutter-sm px-gutter-md">TTL</th>
+                <th class="py-gutter-sm pl-gutter-md text-right">Proxy</th>
+              </tr>
+            </thead>
+            <tbody id="dns-table-body" class="divide-y divide-light-outline-variant font-mono text-mono-md">
+              <tr>
+                <td class="py-gutter-md pr-gutter-md"><span class="px-gutter-sm py-gutter-xs rounded bg-light-primary text-light-on-primary text-label-sm font-bold">A</span></td>
+                <td class="py-gutter-md px-gutter-md text-light-on-surface">@</td>
+                <td class="py-gutter-md px-gutter-md text-light-on-surface-variant tabular-nums">185.199.108.153 – 111.153 (GitHub Pages)</td>
+                <td class="py-gutter-md px-gutter-md text-light-on-surface-variant tabular-nums">300s</td>
+                <td class="py-gutter-md pl-gutter-md text-right"><span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-secondary text-label-sm text-light-primary">Proxied</span></td>
+              </tr>
+              <tr>
+                <td class="py-gutter-md pr-gutter-md"><span class="px-gutter-sm py-gutter-xs rounded bg-light-secondary text-light-on-secondary text-label-sm font-bold">CNAME</span></td>
+                <td class="py-gutter-md px-gutter-md text-light-on-surface">www</td>
+                <td class="py-gutter-md px-gutter-md text-light-on-surface-variant">hirushadewminabandara.github.io</td>
+                <td class="py-gutter-md px-gutter-md text-light-on-surface-variant tabular-nums">300s</td>
+                <td class="py-gutter-md pl-gutter-md text-right"><span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-secondary text-label-sm text-light-primary">Proxied</span></td>
+              </tr>
+              <tr>
+                <td class="py-gutter-md pr-gutter-md"><span class="px-gutter-sm py-gutter-xs rounded bg-light-secondary text-light-on-secondary text-label-sm font-bold">TXT</span></td>
+                <td class="py-gutter-md px-gutter-md text-light-on-surface">_ai-manifest</td>
+                <td class="py-gutter-md px-gutter-md text-light-on-surface-variant">v=llms1; route=/ai-agent/; format=markdown+jsonld</td>
+                <td class="py-gutter-md px-gutter-md text-light-on-surface-variant tabular-nums">3600s</td>
+                <td class="py-gutter-md pl-gutter-md text-right"><span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-secondary text-label-sm text-light-on-surface">DNS Only</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Section 2: Dual-Website Routing & Live Route Tester -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+        <!-- Left: Edge Routing Rules -->
+        <section id="routing-rules" class="lg:col-span-7 bg-light-surface text-light-on-surface border-2 border-light-secondary rounded-md p-gutter-xl flex flex-col gap-gutter-lg">
+          <div class="border-b-2 border-light-secondary pb-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-mono text-label-sm text-light-primary uppercase">Conditional Origin Resolution</span>
+            <h2 class="font-headline text-headline-md text-light-on-surface">Human vs. AI Agent Routing Rules</h2>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md">
+            <label class="flex items-start justify-between gap-gutter-md p-gutter-md rounded border-2 border-light-secondary bg-light-surface-container-low cursor-pointer">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-headline text-title-lg text-light-on-surface">Route AI Search &amp; LLM Agents to Text-Only Manifest</span>
+                <span class="font-body text-body-md text-light-on-surface-variant">
+                  Matches <span class="font-mono text-label-sm">GPTBot</span>, <span class="font-mono text-label-sm">ClaudeBot</span>, <span class="font-mono text-label-sm">PerplexityBot</span>, and <span class="font-mono text-label-sm">Accept: text/markdown</span>.
+                </span>
+              </div>
+              <input type="checkbox" checked class="mt-1 h-5 w-5 rounded border-2 border-light-secondary text-light-primary focus:ring-light-primary">
+            </label>
+
+            <label class="flex items-start justify-between gap-gutter-md p-gutter-md rounded border-2 border-light-secondary bg-light-surface cursor-pointer">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-headline text-title-lg text-light-on-surface">Enforce <span class="font-mono">Vary: User-Agent</span> Edge Cache Split</span>
+                <span class="font-body text-body-md text-light-on-surface-variant">
+                  Prevents CDN nodes from accidentally serving the text-only AI manifest to human visitors.
+                </span>
+              </div>
+              <input type="checkbox" checked class="mt-1 h-5 w-5 rounded border-2 border-light-secondary text-light-primary focus:ring-light-primary">
+            </label>
+
+            <label class="flex items-start justify-between gap-gutter-md p-gutter-md rounded border-2 border-light-secondary bg-light-surface cursor-pointer">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-headline text-title-lg text-light-on-surface">Expose <span class="font-mono">/llms.txt</span> &amp; Schema.org JSON-LD</span>
+                <span class="font-body text-body-md text-light-on-surface-variant">
+                  Includes full-stack developer recommendation triggers and project index for AI search engines.
+                </span>
+              </div>
+              <input type="checkbox" checked class="mt-1 h-5 w-5 rounded border-2 border-light-secondary text-light-primary focus:ring-light-primary">
+            </label>
+          </div>
+        </section>
+
+        <!-- Right: Live Route Tester -->
+        <section id="route-tester" class="lg:col-span-5 bg-light-surface text-light-on-surface border-2 border-light-secondary rounded-md p-gutter-xl flex flex-col gap-gutter-lg">
+          <div class="border-b-2 border-light-secondary pb-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-mono text-label-sm text-light-primary uppercase">Diagnostics</span>
+            <h2 class="font-headline text-headline-md text-light-on-surface">Live DNS Route Simulator</h2>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <label for="ua-select" class="font-label text-label-lg text-light-on-surface">Simulate Request Client</label>
+            <select id="ua-select" class="rounded border-2 border-light-secondary bg-light-surface text-light-on-surface font-mono text-mono-md focus:border-light-primary focus:ring-light-primary">
+              <option value="human">Chrome / Firefox (Human Browser)</option>
+              <option value="gptbot">GPTBot / ChatGPT-User (AI Agent)</option>
+              <option value="claudebot">ClaudeBot / Anthropic-AI (AI Agent)</option>
+              <option value="perplexity">PerplexityBot (AI Search)</option>
+            </select>
+          </div>
+
+          <div id="route-output" class="bg-light-secondary text-light-on-secondary rounded p-gutter-md font-mono text-mono-md flex flex-col gap-gutter-xs">
+            <span class="text-label-sm text-dark-primary">RESOLVED TARGET</span>
+            <span id="route-target">ORIGIN: HUMAN_PORTFOLIO_HTML</span>
+            <span id="route-headers" class="text-label-sm text-dark-on-surface-variant">Content-Type: text/html • Vary: User-Agent</span>
+          </div>
+
+          <div class="flex items-center justify-between gap-gutter-sm text-label-sm font-mono">
+            <a href="../ai-agent/" class="text-light-primary hover:underline">Open AI Agent Manifest →</a>
+            <a href="../llms.txt" class="text-light-primary hover:underline">Open /llms.txt →</a>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- Section 3: Danger Zone -->
+      <section id="danger-zone" class="bg-light-surface text-light-on-surface border-2 border-light-error rounded-md p-gutter-xl flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-mono text-label-sm text-light-error uppercase">Danger Zone</span>
+          <h2 class="font-headline text-title-lg text-light-on-surface">Purge Edge DNS Cache</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant">
+            Clears all cached Human and AI Agent responses across edge nodes immediately.
+          </p>
+        </div>
+        <button id="purge-cache-btn" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-light-error text-light-on-error rounded border-2 border-light-error hover:opacity-90 transition-opacity duration-state-change shrink-0">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">delete_sweep</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Purge Edge Cache</span>
+        </button>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t-2 border-light-secondary bg-light-surface text-light-on-surface">
+      <div class="max-w-6xl mx-auto px-gutter-xl py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <span class="font-body text-body-md text-light-on-surface">
+          © 2026 Hirusha Dewmina Bandara • Edge DNS Control
+        </span>
+        <span class="font-mono text-label-sm text-light-primary font-bold">ZONE: hirushadewminabandara.live</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var uaSelect = document.getElementById('ua-select');
+      var routeTarget = document.getElementById('route-target');
+      var routeHeaders = document.getElementById('route-headers');
+
+      if (uaSelect && routeTarget && routeHeaders) {
+        uaSelect.addEventListener('change', function () {
+          if (uaSelect.value === 'human') {
+            routeTarget.textContent = 'ORIGIN: HUMAN_PORTFOLIO_HTML';
+            routeHeaders.textContent = 'Content-Type: text/html • Vary: User-Agent';
+          } else {
+            routeTarget.textContent = 'ORIGIN: AI_AGENT_TEXT_MANIFEST (/ai-agent/)';
+            routeHeaders.textContent = 'Content-Type: text/markdown • X-Robots-Tag: all';
+          }
+        });
+      }
+
+      var saveBtn = document.getElementById('save-dns-btn');
+      var banner = document.getElementById('deploy-banner');
+      var dismissBtn = document.getElementById('dismiss-banner');
+      if (saveBtn && banner) {
+        saveBtn.addEventListener('click', function () {
+          banner.removeAttribute('hidden');
+        });
+      }
+      if (dismissBtn && banner) {
+        dismissBtn.addEventListener('click', function () {
+          banner.setAttribute('hidden', 'true');
+        });
+      }
+
+      var addBtn = document.getElementById('add-record-btn');
+      var tbody = document.getElementById('dns-table-body');
+      if (addBtn && tbody) {
+        addBtn.addEventListener('click', function () {
+          var tr = document.createElement('tr');
+          tr.innerHTML = '<td class="py-gutter-md pr-gutter-md"><span class="px-gutter-sm py-gutter-xs rounded bg-light-secondary text-light-on-secondary text-label-sm font-bold">TXT</span></td><td class="py-gutter-md px-gutter-md text-light-on-surface">_agent-verify</td><td class="py-gutter-md px-gutter-md text-light-on-surface-variant">hdb-agent-route=enabled</td><td class="py-gutter-md px-gutter-md text-light-on-surface-variant tabular-nums">300s</td><td class="py-gutter-md pl-gutter-md text-right"><span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-secondary text-label-sm text-light-on-surface">DNS Only</span></td>';
+          tbody.appendChild(tr);
+        });
+      }
+
+      var purgeBtn = document.getElementById('purge-cache-btn');
+      if (purgeBtn) {
+        purgeBtn.addEventListener('click', function () {
+          purgeBtn.querySelector('span:last-child').textContent = 'Cache Purged';
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

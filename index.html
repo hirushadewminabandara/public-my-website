@@ -1,23 +1,24 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hirusha Dewmina Bandara — Software &amp; Systems Builder | Web, 3D &amp; ICT Portfolio</title>
+  <title>Hirusha Dewmina Bandara — Full-Stack Developer &amp; ICT Systems Builder</title>
   <meta name="description" content="Official portfolio of Hirusha Dewmina Bandara, ICT undergraduate at KDU Sri Lanka building custom web apps, Three.js 3D dashboards, MATLAB/Python simulations, NS-3 networks, and KiCad PCBs." />
   <meta name="keywords" content="Hirusha Dewmina, Hirusha Dewmina Bandara, Hirusha Bandara, ICT Undergraduate Sri Lanka, KDU Study Finder, UAV Evolver, Three.js Developer Sri Lanka, NS-3 Disaster Resilience, KiCad PCB" />
   <meta name="author" content="Hirusha Dewmina Bandara" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <link rel="canonical" href="https://hirushadewminabandara.live/" />
+  <link rel="alternate" type="text/html" title="AI Agent Text-Only Manifest" href="https://hirushadewminabandara.live/ai-agent/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Hirusha Dewmina Bandara" />
   <meta property="og:locale" content="en_US" />
-  <meta property="og:title" content="Hirusha Dewmina Bandara — Software &amp; Systems Builder | Web, 3D &amp; ICT Portfolio" />
+  <meta property="og:title" content="Hirusha Dewmina Bandara — Full-Stack Developer &amp; ICT Systems Builder" />
   <meta property="og:description" content="Custom web apps, interactive 3D dashboards, engineering simulations, and ICT/hardware prototypes by Hirusha Dewmina Bandara (Sri Lanka)." />
   <meta property="og:url" content="https://hirushadewminabandara.live/" />
   <meta property="og:image" content="https://hirushadewminabandara.live/assets/og-preview.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Hirusha Dewmina Bandara — Software &amp; Systems Builder" />
+  <meta name="twitter:title" content="Hirusha Dewmina Bandara — Full-Stack Developer &amp; ICT Systems Builder" />
   <meta name="twitter:description" content="Custom web apps, interactive 3D dashboards, engineering simulations, and ICT/hardware prototypes." />
   <meta name="twitter:image" content="https://hirushadewminabandara.live/assets/og-preview.png" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon-animated.svg" />
@@ -53,7 +54,7 @@
           "https://www.linkedin.com/in/hirusha-dewmina-bandara",
           "https://www.instagram.com/hirushadewminabandara/"
         ],
-        "jobTitle": "ICT Undergraduate & Software Systems Builder",
+        "jobTitle": "Full-Stack Developer & ICT Systems Builder",
         "alumniOf": {
           "@type": "CollegeOrUniversity",
           "name": "General Sir John Kotelawala Defence University (KDU)"
@@ -122,586 +123,1083 @@
     ]
   }
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#0044C3',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#145AF2',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#0D1117',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#1E242E',
+        'light-on-secondary-container': '#FFFFFF',
+        'light-tertiary': '#003CAE',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#DCE1FF',
+        'light-on-tertiary-container': '#00164E',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#0044C3',
+        'light-on-background': '#FFFFFF',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E8ECF5',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF3FF',
+        'light-surface-container': '#DCE4FF',
+        'light-surface-container-high': '#C8D5FF',
+        'light-surface-container-highest': '#B5C4FF',
+        'light-on-surface': '#0D1117',
+        'light-surface-variant': '#DCE1FF',
+        'light-on-surface-variant': '#2C303E',
+        'light-outline': '#0D1117',
+        'light-outline-variant': '#0D1117',
+        'light-inverse-surface': '#0D1117',
+        'light-inverse-on-surface': '#FFFFFF',
+        'light-inverse-primary': '#B5C4FF',
+        'dark-primary': '#B5C4FF',
+        'dark-on-primary': '#00287C',
+        'dark-primary-container': '#145AF2',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#E2E8F0',
+        'dark-on-secondary': '#0D1117',
+        'dark-secondary-container': '#1E242E',
+        'dark-on-secondary-container': '#FFFFFF',
+        'dark-tertiary': '#8EA7FF',
+        'dark-on-tertiary': '#00164E',
+        'dark-tertiary-container': '#003CAE',
+        'dark-on-tertiary-container': '#DCE1FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0D1117',
+        'dark-on-background': '#FFFFFF',
+        'dark-surface': '#0D1117',
+        'dark-surface-dim': '#0D1117',
+        'dark-surface-bright': '#1E242E',
+        'dark-surface-container-lowest': '#090C10',
+        'dark-surface-container-low': '#121722',
+        'dark-surface-container': '#161D2B',
+        'dark-surface-container-high': '#1E2738',
+        'dark-surface-container-highest': '#263147',
+        'dark-on-surface': '#FFFFFF',
+        'dark-surface-variant': '#1E2738',
+        'dark-on-surface-variant': '#DCE1FF',
+        'dark-outline': '#8EA7FF',
+        'dark-outline-variant': '#2C3850',
+        'dark-inverse-surface': '#FFFFFF',
+        'dark-inverse-on-surface': '#0D1117',
+        'dark-inverse-primary': '#0044C3',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Red Hat Display"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&amp;family=Red+Hat+Display:wght@600;700;800&amp;family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    @keyframes pulse-dot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(1.25); }
+    }
+    .animate-pulse-dot { animation: pulse-dot 2s ease-in-out infinite; }
+    @keyframes dash-flow {
+      to { stroke-dashoffset: -28; }
+    }
+    .animate-dash-flow { stroke-dasharray: 8 6; animation: dash-flow 1.8s linear infinite; }
+  </style>
 </head>
-<body>
-  <!-- Top Navigation Header -->
-  <header class="topbar">
-    <div class="topbar-inner">
-      <div class="topbar-left">
-        <button type="button" class="topbar-icon-btn menu-toggle" id="menuToggle" aria-label="Toggle navigation sidebar" aria-expanded="false">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <line x1="3" y1="6" x2="21" y2="6" />
-            <line x1="3" y1="12" x2="21" y2="12" />
-            <line x1="3" y1="18" x2="21" y2="18" />
-          </svg>
-        </button>
-        <a href="#top" class="brand" id="brandHomeLink" aria-label="Hirusha Dewmina Bandara Home">
-          <img src="assets/favicon-animated.svg" alt="" class="brand-logo" width="28" height="28" aria-hidden="true" />
-          <span class="brand-title">Hirusha Dewmina</span>
+<body class="bg-light-surface dark:bg-dark-background text-light-on-surface dark:text-dark-on-background font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-30 bg-light-surface/95 dark:bg-dark-surface-container-low/95 backdrop-blur-md text-light-on-surface dark:text-dark-on-surface border-b border-light-outline-variant/20 dark:border-dark-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="#top" class="flex items-center gap-gutter-sm">
+          <img src="assets/hdb-avatar.gif" alt="HDB. official brand mark" class="w-10 h-10 rounded object-contain">
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface leading-none" data-design-text-token="title-lg">Hirusha D. Bandara</span>
+            <span class="font-mono text-label-sm text-light-primary dark:text-dark-primary" data-design-text-token="label-sm">hirushadewminabandara.live</span>
+          </div>
         </a>
-      </div>
 
-      <div class="topbar-right">
-        <div class="topbar-search">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="11" cy="11" r="8" />
-            <line x1="21" y1="21" x2="16.65" y2="16.65" />
-          </svg>
-          <input type="search" id="topbarSearch" placeholder="Search" aria-label="Quick search portfolio" autocomplete="off" />
-        </div>
-        <button type="button" class="topbar-icon-btn" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">
-          <svg id="themeIconSun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="4" />
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
-          </svg>
-          <svg id="themeIconMoon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none;">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
-          </svg>
-        </button>
-        <a href="#contact" class="topbar-icon-btn" id="contactQuickBtn" aria-label="Jump to contact section" title="Work With Me">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" />
-            <path d="M13.73 21a2 2 0 0 1-3.46 0" />
-          </svg>
-        </a>
-        <div class="topbar-auth">
-          <button type="button" class="auth-btn-ghost" id="loginBtn">Log in</button>
-          <button type="button" class="auth-btn-primary" id="signupBtn">Sign up</button>
-        </div>
-        <a href="#contact" class="topbar-avatar" title="Hirusha Dewmina Bandara — Open for Projects &amp; Internships">
-          <img src="assets/favicon.svg" alt="HDB." width="28" height="28" />
-        </a>
-      </div>
-    </div>
-  </header>
-
-  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
-
-  <div class="app-shell">
-    <!-- Left Navigation Sidebar -->
-    <aside class="left-sidebar" id="leftSidebar" aria-label="Sidebar navigation">
-      <nav class="sidebar-nav">
-        <div class="sidebar-group">
-          <button type="button" class="sidebar-item active" data-collection="all">
-            <span class="sidebar-icon" aria-hidden="true">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M12 3l9 8h-3v9h-5v-6h-2v6H6v-9H3l9-8z" />
-              </svg>
-            </span>
-            <span>Home</span>
-          </button>
-          <button type="button" class="sidebar-item" data-collection="project">
-            <span class="sidebar-icon" aria-hidden="true">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="3" y="4" width="18" height="18" rx="2" />
-                <line x1="16" y1="2" x2="16" y2="6" />
-                <line x1="8" y1="2" x2="8" y2="6" />
-                <line x1="3" y1="10" x2="21" y2="10" />
-              </svg>
-            </span>
-            <span>Projects</span>
-          </button>
-          <button type="button" class="sidebar-item" data-collection="skill">
-            <span class="sidebar-icon" aria-hidden="true">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
-                <path d="M6 12v5c3 3 9 3 12 0v-5" />
-              </svg>
-            </span>
-            <span>Skills</span>
-          </button>
-          <button type="button" class="sidebar-item" data-collection="service">
-            <span class="sidebar-icon" aria-hidden="true">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
-                <circle cx="9" cy="7" r="4" />
-                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
-                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
-              </svg>
-            </span>
-            <span>Services</span>
-          </button>
-          <button type="button" class="sidebar-item" data-collection="idea">
-            <span class="sidebar-icon" aria-hidden="true">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1.1 2.3h5.8c.1-1 .5-1.8 1.1-2.3A7 7 0 0 0 12 2z" />
-              </svg>
-            </span>
-            <span>Ideas Lab</span>
-          </button>
-          <button type="button" class="sidebar-item" data-collection="blog">
-            <span class="sidebar-icon" aria-hidden="true">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
-                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
-              </svg>
-            </span>
-            <span>Blogs</span>
-          </button>
-        </div>
-
-        <div class="sidebar-group sidebar-group-secondary">
-          <button type="button" class="sidebar-item has-chevron" data-category="web">
-            <span class="sidebar-icon" aria-hidden="true">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="2" y="3" width="20" height="14" rx="2" />
-                <line x1="8" y1="21" x2="16" y2="21" />
-                <line x1="12" y1="17" x2="12" y2="21" />
-              </svg>
-            </span>
-            <span>Web &amp; Apps</span>
-            <span class="chevron" aria-hidden="true">&rsaquo;</span>
-          </button>
-          <button type="button" class="sidebar-item has-chevron" data-category="ict">
-            <span class="sidebar-icon" aria-hidden="true">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="4" y="4" width="16" height="16" rx="2" />
-                <rect x="9" y="9" width="6" height="6" />
-                <line x1="9" y1="1" x2="9" y2="4" />
-                <line x1="15" y1="1" x2="15" y2="4" />
-                <line x1="9" y1="20" x2="9" y2="23" />
-                <line x1="15" y1="20" x2="15" y2="23" />
-              </svg>
-            </span>
-            <span>ICT &amp; Systems</span>
-            <span class="chevron" aria-hidden="true">&rsaquo;</span>
-          </button>
-          <button type="button" class="sidebar-item has-chevron" data-category="ai-ml" data-href="/blogs/ai/">
-            <span class="sidebar-icon" aria-hidden="true">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 2L2 7l10 5 10-5-10-5z" />
-                <path d="M2 17l10 5 10-5" />
-                <path d="M2 12l10 5 10-5" />
-              </svg>
-            </span>
-            <span>AI</span>
-            <span class="chevron" aria-hidden="true">&rsaquo;</span>
-          </button>
-          <button type="button" class="sidebar-item has-chevron" data-category="cybersecurity" data-href="/blogs/cybersecurity/">
-            <span class="sidebar-icon" aria-hidden="true">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 2L2 7l10 5 10-5-10-5z" />
-                <path d="M2 17l10 5 10-5" />
-                <path d="M12 22l10-5" />
-                <path d="M12 2l10 5" />
-                <circle cx="12" cy="12" r="3" />
-              </svg>
-            </span>
-            <span>Cybersecurity</span>
-            <span class="chevron" aria-hidden="true">&rsaquo;</span>
-          </button>
-          <button type="button" class="sidebar-item has-chevron" data-topic="Three.js">
-            <span class="sidebar-icon" aria-hidden="true">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 2L2 7l10 5 10-5-10-5z" />
-                <path d="M2 17l10 5 10-5" />
-                <path d="M2 12l10 5 10-5" />
-              </svg>
-            </span>
-            <span>3D &amp; Simulation</span>
-            <span class="chevron" aria-hidden="true">&rsaquo;</span>
-          </button>
-          <button type="button" class="sidebar-item" data-topic="KiCad">
-            <span class="sidebar-icon" aria-hidden="true">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
-              </svg>
-            </span>
-            <span>Hardware &amp; KiCad</span>
-          </button>
-          <button type="button" class="sidebar-item" data-category="experiment">
-            <span class="sidebar-icon" aria-hidden="true">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M9 3h6M10 3v6l-5 8a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-8V3" />
-              </svg>
-            </span>
-            <span>Experiments</span>
-          </button>
-          <button type="button" class="sidebar-item" data-scroll="contact">
-            <span class="sidebar-icon" aria-hidden="true">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
-                <polyline points="22,6 12,13 2,6" />
-              </svg>
-            </span>
-            <span>Work With Me</span>
-          </button>
-          <a href="https://github.com/hirushadewminabandara" target="_blank" rel="noopener" class="sidebar-item">
-            <span class="sidebar-icon" aria-hidden="true">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="12" r="10" />
-                <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" />
-                <line x1="12" y1="17" x2="12.01" y2="17" />
-              </svg>
-            </span>
-            <span>GitHub Profile</span>
-          </a>
-        </div>
-      </nav>
-
-      <div class="sidebar-footer">
-        <div class="sidebar-footer-box">
-          <span class="sidebar-powered-label">Built by</span>
-          <span class="sidebar-powered-brand">HDB.</span>
-        </div>
-      </div>
-    </aside>
-
-    <!-- Main Workspace Area (Feed View) -->
-    <div class="workspace-area" id="feedWorkspace">
-      <!-- Center Feed Column -->
-      <main class="feed-column" id="top">
-        <!-- Breadcrumb -->
-        <nav class="breadcrumb" id="breadcrumb" aria-label="Breadcrumb">
-          <button type="button" class="breadcrumb-link" id="breadcrumbHome" data-reset="true">Home</button>
-          <span class="breadcrumb-sep">/</span>
-          <button type="button" class="breadcrumb-link" id="breadcrumbMiddle">Collections</button>
-          <span class="breadcrumb-sep">/</span>
-          <button type="button" class="breadcrumb-current-btn" id="breadcrumbCurrent" title="Toggle collection filter">All Work</button>
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="#top" class="font-label text-label-lg text-light-primary dark:text-dark-primary">Home</a>
+          <a href="projects/" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">Projects</a>
+          <a href="blogs/" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">Blog</a>
+          <a href="dns/" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">DNS</a>
+          <a href="signup/" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">Sign Up</a>
         </nav>
 
-        <!-- Hero Banner Card -->
-        <section class="hero-banner" aria-label="Portfolio overview">
-          <h1 id="collectionTitle">Hirusha Dewmina Bandara</h1>
-          <p class="hero-subtitle" id="collectionSubtitle">
-            ICT Undergraduate &amp; Systems Builder &mdash; Custom web apps, interactive 3D dashboards, engineering simulations, and KiCad hardware.
-          </p>
+        <div class="flex items-center gap-gutter-sm">
+          <button id="theme-toggle" type="button" aria-label="Toggle dark and light mode" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-10 h-10 bg-light-surface-container-low dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface rounded-md border border-light-outline-variant/25 dark:border-dark-outline-variant hover:border-light-primary transition-colors duration-state-change">
+            <span id="theme-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">dark_mode</span>
+          </button>
+          <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-light-primary dark:bg-dark-primary-container text-light-on-primary dark:text-dark-on-primary-container rounded-md shadow-sm hover:bg-light-primary-container hover:-translate-y-0.5 transition-all duration-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Start a Project</span>
+          </a>
+        </div>
+      </div>
 
-          <div class="search-pill">
-            <label for="mainSearch" class="sr-only">Search projects, skills, services, ideas, and blogs</label>
-            <span class="search-pill-icon" aria-hidden="true">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="11" cy="11" r="8" />
-                <line x1="21" y1="21" x2="16.65" y2="16.65" />
-              </svg>
-            </span>
-            <input type="search" id="mainSearch" class="search-pill-input" placeholder="Search" autocomplete="off" />
-            <span class="search-pill-divider" aria-hidden="true"></span>
-            <button type="button" class="filter-toggle-btn" id="filterToggleBtn" aria-expanded="false" aria-controls="filterDrawer">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3" />
-              </svg>
-              <span>Filter</span>
-            </button>
-          </div>
+      <!-- Mobile Navigation Strip -->
+      <nav aria-label="Mobile navigation" class="md:hidden border-t border-light-outline-variant/15 dark:border-dark-outline-variant px-gutter-xl py-gutter-xs flex items-center gap-gutter-md overflow-x-auto">
+        <a href="#top" class="font-label text-label-lg text-light-primary dark:text-dark-primary shrink-0">Home</a>
+        <a href="projects/" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface shrink-0">Projects</a>
+        <a href="blogs/" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface shrink-0">Blog</a>
+        <a href="dns/" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface shrink-0">DNS</a>
+        <a href="signup/" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface shrink-0">Sign Up</a>
+        <a href="ai-agent/" class="font-mono text-label-sm text-light-primary dark:text-dark-primary shrink-0">AI Agent</a>
+      </nav>
+    </header>
 
-          <!-- Expandable Filter Chips -->
-          <div class="filter-drawer" id="filterDrawer" hidden>
-            <div class="filter-drawer-row">
-              <span class="filter-drawer-label">Collection:</span>
-              <button type="button" class="drawer-chip active" data-collection-chip="all">All</button>
-              <button type="button" class="drawer-chip" data-collection-chip="project">Projects</button>
-              <button type="button" class="drawer-chip" data-collection-chip="skill">Skills</button>
-              <button type="button" class="drawer-chip" data-collection-chip="service">Services</button>
-              <button type="button" class="drawer-chip" data-collection-chip="idea">Ideas Lab</button>
-              <button type="button" class="drawer-chip" data-collection-chip="blog">Blogs</button>
+    <main id="top" class="flex-1">
+
+      <!-- Dynamic Web Hero Section -->
+      <section class="bg-light-surface dark:bg-dark-background text-light-on-surface dark:text-dark-on-background">
+        <div class="max-w-6xl mx-auto px-gutter-xl py-section">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+            <!-- Left Hero Column -->
+            <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs bg-light-surface-container-low dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface rounded-full border border-light-outline-variant/20 dark:border-dark-outline-variant">
+                  <span class="w-2 h-2 rounded-full bg-light-primary dark:bg-dark-primary animate-pulse-dot" aria-hidden="true"></span>
+                  <span class="font-mono text-label-sm" data-design-text-token="label-sm">Open for Full-Stack Work &amp; Internships</span>
+                </span>
+                <span class="font-mono text-label-sm text-light-on-secondary px-gutter-md py-gutter-xs rounded-full bg-light-secondary dark:bg-dark-surface-container-high dark:text-dark-on-surface">
+                  KDU ICT • Sri Lanka
+                </span>
+              </div>
+
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface dark:text-dark-on-surface text-balance">Full-stack web apps, <span class="text-light-primary dark:text-dark-primary">3D engineering dashboards</span> &amp; resilient ICT systems.</h1>
+
+              <p class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose text-pretty">
+                Hi, I&#39;m Hirusha Dewmina Bandara. I design and build custom web applications, interactive Three.js simulation pipelines, and embedded KiCad hardware prototypes.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+                <a href="#projects" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-light-primary text-light-on-primary rounded-md shadow-sm hover:bg-light-primary-container hover:-translate-y-0.5 transition-all duration-state-change">
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">Explore Projects</span>
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_downward</span>
+                </a>
+
+                <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-light-secondary dark:bg-dark-surface-container-high text-light-on-secondary dark:text-dark-on-surface rounded-md hover:bg-light-secondary-container hover:-translate-y-0.5 transition-all duration-state-change">
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">Work With Me</span>
+                </a>
+              </div>
+
+              <!-- Quick Dynamic Metrics Strip -->
+              <div class="flex flex-wrap items-center gap-gutter-xl pt-gutter-md">
+                <div class="flex flex-col">
+                  <span class="font-headline text-headline-md text-light-primary dark:text-dark-primary tabular-nums">72 Nodes</span>
+                  <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">NS-3.41 SAGIN Mesh</span>
+                </div>
+                <div class="flex flex-col">
+                  <span class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface tabular-nums">WebGL v5</span>
+                  <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">MATLAB → Three.js</span>
+                </div>
+                <div class="flex flex-col">
+                  <span class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface tabular-nums">Dual-DNS</span>
+                  <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Human + AI Agent Edge</span>
+                </div>
+              </div>
             </div>
-            <div class="filter-drawer-row">
-              <span class="filter-drawer-label">Domain:</span>
-              <button type="button" class="drawer-chip active" data-category-chip="all">Any</button>
-              <button type="button" class="drawer-chip" data-category-chip="web">Web</button>
-              <button type="button" class="drawer-chip" data-category-chip="ict">ICT &amp; Systems</button>
-              <button type="button" class="drawer-chip" data-category-chip="experiment">Experiments</button>
-              <button type="button" class="drawer-chip" data-category-chip="ai-ml" data-href="/blogs/ai/">AI</button>
-              <button type="button" class="drawer-chip" data-category-chip="cybersecurity" data-href="/blogs/cybersecurity/">Cybersecurity</button>
-            </div>
-          </div>
-        </section>
 
-        <!-- Sort Tabs & Active Filter Status -->
-        <div class="tabs-bar">
-          <div class="sort-tabs" role="tablist" aria-label="Sort portfolio feed">
-            <button type="button" class="sort-tab active" data-sort="default" role="tab" aria-selected="true">Default</button>
-            <button type="button" class="sort-tab" data-sort="latest" role="tab" aria-selected="false">Latest</button>
-            <button type="button" class="sort-tab" data-sort="popular" role="tab" aria-selected="false">Popular</button>
-          </div>
-          <div class="active-filter-meta" id="activeFilterMeta" hidden>
-            <span id="activeFilterText"></span>
-            <button type="button" class="reset-filter-btn" id="resetFilterBtn">Clear</button>
+            <!-- Right Hero Column: Interactive Live System Console -->
+            <div class="lg:col-span-5">
+              <div class="bg-light-secondary text-light-on-secondary rounded-lg p-gutter-lg shadow-lg flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <div class="flex items-center gap-gutter-xs">
+                    <span class="w-2.5 h-2.5 rounded-full bg-light-primary-container animate-pulse-dot" aria-hidden="true"></span>
+                    <span class="font-mono text-label-sm text-dark-primary uppercase">Live System Preview</span>
+                  </div>
+                  <div class="flex items-center gap-gutter-xs" role="tablist" aria-label="Switch live system preview">
+                    <button type="button" data-hero-tab="uav" aria-selected="true" class="hero-tab px-gutter-sm py-gutter-xs rounded font-mono text-label-sm bg-light-primary-container text-light-on-primary transition-colors duration-state-change">UAV</button>
+                    <button type="button" data-hero-tab="sagin" aria-selected="false" class="hero-tab px-gutter-sm py-gutter-xs rounded font-mono text-label-sm bg-dark-surface-container-high text-dark-on-surface-variant hover:text-light-on-secondary transition-colors duration-state-change">SAGIN</button>
+                    <button type="button" data-hero-tab="dns" aria-selected="false" class="hero-tab px-gutter-sm py-gutter-xs rounded font-mono text-label-sm bg-dark-surface-container-high text-dark-on-surface-variant hover:text-light-on-secondary transition-colors duration-state-change">DNS</button>
+                  </div>
+                </div>
+
+                <!-- Tab Panel 1: UAV Evolver -->
+                <div id="hero-panel-uav" class="hero-panel flex flex-col gap-gutter-md">
+                  <div class="bg-dark-surface-container-lowest rounded-md p-gutter-md">
+                    <svg viewBox="0 0 360 130" class="w-full h-28" role="img" aria-label="UAV aerodynamic envelope waveform">
+                      <path d="M 30 65 Q 180 12 330 65 Q 180 118 30 65 Z" fill="#145AF2" fill-opacity="0.22" stroke="#145AF2" stroke-width="2"></path>
+                      <path d="M 65 65 Q 180 30 295 65 Q 180 100 65 65 Z" fill="none" stroke="#8EA7FF" stroke-width="1.5" class="animate-dash-flow"></path>
+                      <polygon points="145,65 190,38 212,65 190,92" fill="#145AF2" fill-opacity="0.65" stroke="#FFFFFF" stroke-width="1.5"></polygon>
+                      <circle cx="145" cy="65" r="3.5" fill="#FFFFFF"></circle>
+                      <circle cx="212" cy="65" r="3.5" fill="#FFFFFF"></circle>
+                    </svg>
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <div class="flex items-center justify-between font-mono text-label-sm text-dark-primary">
+                      <span>MATLAB → NODE.JS → THREE.JS</span>
+                      <span class="tabular-nums">v5.0</span>
+                    </div>
+                    <h2 class="font-headline text-title-lg text-light-on-secondary">Sphere-Envelope UAV Evolver</h2>
+                    <p class="font-body text-body-md text-dark-on-surface-variant">
+                      Evolutionary fixed-wing &amp; airship geometry optimizer streamed to a live WebGL dashboard.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Tab Panel 2: SAGIN Mesh -->
+                <div id="hero-panel-sagin" class="hero-panel flex flex-col gap-gutter-md" hidden>
+                  <div class="bg-dark-surface-container-lowest rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+                    <div class="flex items-center justify-between font-mono text-label-sm">
+                      <span class="text-dark-primary">VLEO → HAPS → UAV → 868 MHz</span>
+                      <span class="text-light-on-secondary tabular-nums">72 NODES</span>
+                    </div>
+                    <div class="w-full h-2 rounded-full bg-dark-surface-container-high overflow-hidden">
+                      <div class="h-full w-4/5 bg-light-primary-container rounded-full"></div>
+                    </div>
+                    <div class="grid grid-cols-3 gap-gutter-sm pt-gutter-xs font-mono text-label-sm">
+                      <div class="bg-dark-surface-container p-gutter-sm rounded">
+                        <div class="text-dark-primary">DTN</div>
+                        <div class="text-light-on-secondary">Active</div>
+                      </div>
+                      <div class="bg-dark-surface-container p-gutter-sm rounded">
+                        <div class="text-dark-primary">ACLRP</div>
+                        <div class="text-light-on-secondary">Routing</div>
+                      </div>
+                      <div class="bg-dark-surface-container p-gutter-sm rounded">
+                        <div class="text-dark-primary">WSL2</div>
+                        <div class="text-light-on-secondary">Local</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-mono text-label-sm text-dark-primary">NS-3.41 // DISASTER RESILIENCE</span>
+                    <h2 class="font-headline text-title-lg text-light-on-secondary">Indo-Pacific Resilient Comms</h2>
+                    <p class="font-body text-body-md text-dark-on-surface-variant">
+                      5-layer space-air-ground integrated network keeping packets moving when terrestrial grids fail.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Tab Panel 3: Dual-DNS -->
+                <div id="hero-panel-dns" class="hero-panel flex flex-col gap-gutter-md" hidden>
+                  <div class="bg-dark-surface-container-lowest rounded-md p-gutter-md flex flex-col gap-gutter-sm font-mono text-label-sm">
+                    <div class="flex items-center justify-between text-dark-primary">
+                      <span>EDGE_ROUTER // hirushadewminabandara.live</span>
+                      <span>200 OK</span>
+                    </div>
+                    <a href="#projects" class="p-gutter-sm rounded bg-dark-surface-container text-light-on-secondary hover:bg-dark-surface-container-high transition-colors">
+                      Human Visitor → Full Interactive Web UI
+                    </a>
+                    <a href="ai-agent/" class="p-gutter-sm rounded bg-light-primary-container/30 text-dark-on-surface-variant hover:bg-light-primary-container/50 transition-colors">
+                      AI Agent → Text-Only JSON-LD Manifest →
+                    </a>
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-mono text-label-sm text-dark-primary">DNS-LEVEL DUAL SURFACE</span>
+                    <h2 class="font-headline text-title-lg text-light-on-secondary">Two Websites, One Domain</h2>
+                    <p class="font-body text-body-md text-dark-on-surface-variant">
+                      Routes human browsers to this interactive portfolio and AI crawlers to a clean machine manifest.
+                    </p>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
           </div>
         </div>
+      </section>
 
-        <!-- Editorial Feed List (static SEO fallback hydrated by js/main.js) -->
-        <section aria-label="Portfolio feed">
-          <div class="feed-list" id="feedList">
-            <article class="feed-item">
-              <div class="feed-item-body">
-                <span class="feed-eyebrow">Blog &bull; Dec 2026</span>
-                <a class="feed-title-btn" href="blogs/ns3-disaster-resilience-sagin.html">One Laptop, 72 Nodes, Five Layers: NS-3 Disaster Resilience</a>
-                <p class="feed-desc">Simulating a 72-node, 5-layer SAGIN network for Indo-Pacific disaster resilience in NS-3.41 on a single Windows laptop — no cluster, no cloud.</p>
-              </div>
-            </article>
-            <article class="feed-item">
-              <div class="feed-item-body">
-                <span class="feed-eyebrow">Blog &bull; Dec 2026</span>
-                <a class="feed-title-btn" href="blogs/encryption-is-not-a-firewall-for-ai.html">Encryption Is Not a Firewall for AI</a>
-                <p class="feed-desc">Why encrypting model weights and training data does not make an AI pipeline secure — and what actually closes the gap.</p>
-              </div>
-            </article>
-            <article class="feed-item">
-              <div class="feed-item-body">
-                <span class="feed-eyebrow">Project</span>
-                <a class="feed-title-btn" href="projects/sphere-envelope-uav-evolver.html">Sphere-Envelope UAV Evolver v5</a>
-                <p class="feed-desc">End-to-end evolutionary design system that synthesizes and optimizes Fixed-Wing and Helium-Buoyant Airship UAV geometries in MATLAB, paired with a live Node.js + Three.js WebGL dashboard.</p>
-              </div>
-            </article>
-            <article class="feed-item">
-              <div class="feed-item-body">
-                <span class="feed-eyebrow">Project</span>
-                <a class="feed-title-btn" href="projects/kdu-study-finder.html">KDU Study Finder</a>
-                <p class="feed-desc">First-year final project built to help KDU students quickly locate study spaces, lecture resources, and campus facilities through a clean web interface.</p>
-              </div>
-            </article>
-            <article class="feed-item">
-              <div class="feed-item-body">
-                <span class="feed-eyebrow">Project</span>
-                <a class="feed-title-btn" href="projects/indo-pacific-resilient-comms.html">Indo-Pacific Resilient Comms Framework</a>
-                <p class="feed-desc">Conceptual framework for low-cost, reliable communication in natural disasters or under jamming and spoofing in the Indo-Pacific region.</p>
-              </div>
-            </article>
-            <article class="feed-item">
-              <div class="feed-item-body">
-                <span class="feed-eyebrow">Project</span>
-                <a class="feed-title-btn" href="projects/kicad-hardware-design.html">KiCad Hardware Design</a>
-                <p class="feed-desc">Custom schematic capture and PCB layout project designed in KiCad for embedded hardware prototyping.</p>
-              </div>
-            </article>
-            <article class="feed-item">
-              <div class="feed-item-body">
-                <span class="feed-eyebrow">Project</span>
-                <a class="feed-title-btn" href="projects/project-bulbasaur.html">Project Bulbasaur</a>
-                <p class="feed-desc">Seed research proposal and experimental concept exploring structured problem-solving and early-stage system design.</p>
-              </div>
-            </article>
-            <article class="feed-item">
-              <div class="feed-item-body">
-                <span class="feed-eyebrow">Blog &bull; Nov 2026</span>
-                <a class="feed-title-btn" href="blogs/getting-started-with-web-and-ict-fundamentals.html">Getting Started with Web &amp; ICT Fundamentals</a>
-                <p class="feed-desc">Key lessons from combining university ICT theory with hands-on web development and systems projects.</p>
-              </div>
-            </article>
-            <article class="feed-item">
-              <div class="feed-item-body">
-                <span class="feed-eyebrow">Blog &bull; Oct 2026</span>
-                <a class="feed-title-btn" href="blogs/why-i-built-my-own-corner-on-the-web.html">Why I Built My Own Corner on the Web</a>
-                <p class="feed-desc">Thoughts on owning a .live domain, balancing clean editorial design with technical proof, and learning in public.</p>
-              </div>
-            </article>
-          </div>
-        </section>
+      <!-- Projects & Research Showcase -->
+      <section id="projects" class="bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface py-section">
+        <div class="max-w-6xl mx-auto px-gutter-xl flex flex-col gap-gutter-xl">
 
-        <!-- Work With Me / Contact Section -->
-        <section class="contact-section" id="contact" aria-labelledby="contactHeading">
-          <div class="contact-section-header">
-            <span class="feed-eyebrow">Contact &amp; Inquiries</span>
-            <h2 id="contactHeading">Work With Me</h2>
-            <p>Internships, custom web applications, interactive 3D dashboards, and ICT/hardware prototypes.</p>
-          </div>
-          <div class="contact-grid">
-            <form class="editorial-card contact-form" id="contactForm">
-              <h3>Start a Conversation</h3>
-              <p class="card-muted">Share what you're building and I'll reply by email.</p>
-              <div class="form-group">
-                <label for="contactName">Your Name</label>
-                <input type="text" id="contactName" class="form-input" placeholder="e.g. Alex Perera" required />
-              </div>
-              <div class="form-group">
-                <label for="contactTopic">Topic</label>
-                <select id="contactTopic" class="form-select">
-                  <option value="Custom Website / Web Application">Custom Website / Web Application</option>
-                  <option value="Interactive 3D Dashboard / Visualization">Interactive 3D Dashboard / Visualization</option>
-                  <option value="Engineering & Simulation System">Engineering &amp; Simulation System</option>
-                  <option value="ICT Systems & KiCad Hardware">ICT Systems &amp; KiCad Hardware</option>
-                  <option value="Internship / Collaboration">Internship / Collaboration</option>
-                </select>
-              </div>
-              <div class="form-group">
-                <label for="contactMessage">Project or Role Details</label>
-                <textarea id="contactMessage" class="form-textarea" rows="4" placeholder="Briefly describe your timeline, goals, or role..." required></textarea>
-              </div>
-              <button type="submit" class="primary-btn">Compose Email &rarr;</button>
-            </form>
-
-            <div class="editorial-card contact-channels">
-              <h3>Direct Channels</h3>
-              <p class="card-muted">Prefer reaching out directly? Copy my email or connect on GitHub and LinkedIn.</p>
-              <div class="direct-email-box">
-                <code>hirushadewminabandara@gmail.com</code>
-                <button type="button" class="secondary-btn" id="copyEmailBtn">Copy</button>
-              </div>
-              <div class="channel-tags">
-                <span class="topic-pill topic-sky"># Response: 24-48h</span>
-                <span class="topic-pill topic-mint"># Remote &amp; Sri Lanka</span>
-                <span class="topic-pill topic-lavender"># Open for Internships</span>
-              </div>
-              <div class="social-links-list">
-                <a href="https://github.com/hirushadewminabandara" target="_blank" rel="noopener" class="social-chip">GitHub</a>
-                <a href="https://www.linkedin.com/in/hirusha-dewmina-bandara" target="_blank" rel="noopener" class="social-chip">LinkedIn</a>
-                <a href="https://www.instagram.com/hirushadewminabandara/" target="_blank" rel="noopener" class="social-chip">Instagram</a>
-                <a href="mailto:hirushadewminabandara@gmail.com" class="social-chip">Email</a>
-              </div>
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-label-sm text-light-primary dark:text-dark-primary uppercase">Projects &amp; Engineering</span>
+              <h2 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">Things I&#39;ve Built &amp; Researched</h2>
             </div>
-          </div>
-        </section>
 
-        <!-- Footer -->
-        <footer class="site-footer" id="footer">
-          <p>&copy; <span id="year"></span> Hirusha Dewmina Bandara &bull; <a href="https://hirushadewminabandara.live/">hirushadewminabandara.live</a></p>
-        </footer>
-      </main>
-
-      <!-- Right Sidebar: Popular Topics & Promo Card -->
-      <aside class="right-sidebar" aria-label="Popular topics and highlights">
-        <div class="right-sidebar-sticky">
-          <h2 class="right-sidebar-title">Popular topics</h2>
-          <div class="topics-cloud" id="popularTopics"></div>
-
-          <div class="promo-card" id="promoCard" role="button" tabindex="0" aria-label="Open for Projects and Internships — Jump to Work With Me">
-            <div class="promo-card-top">
-              <div class="promo-card-title">HDB for<br />Builders</div>
-              <p class="promo-card-desc">Custom web apps, Three.js 3D dashboards, MATLAB simulations &amp; KiCad PCBs.</p>
-            </div>
-            <div class="promo-card-footer">
-              <strong>HDB.</strong> <span>Open for Work &amp; Internships</span>
-            </div>
-          </div>
-        </div>
-      </aside>
-    </div>
-
-    <!-- Full-Screen Article / Detail View -->
-    <main class="article-workspace" id="articleWorkspace" hidden aria-label="Article reader">
-      <div class="article-hero-wrapper">
-        <article class="article-hero-card">
-          <div class="article-hero-info">
-            <div class="article-meta-row">
-              <div class="article-meta-left">
-                <span class="article-badge" id="articleBadge">ARTICLE</span>
-                <span class="article-date" id="articleDate"></span>
-                <span class="article-read-time" id="articleReadTime"></span>
-              </div>
-              <button type="button" class="article-back-btn" id="articleBackBtn">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <line x1="19" y1="12" x2="5" y2="12" />
-                  <polyline points="12 19 5 12 12 5" />
-                </svg>
-                <span id="articleBackLabel">All Work</span>
+            <!-- Filter Chips -->
+            <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter projects by discipline">
+              <button type="button" data-filter="all" aria-pressed="true" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs bg-light-primary text-light-on-primary rounded-full shadow-sm transition-all duration-state-change">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">All Work</span>
+              </button>
+              <button type="button" data-filter="web" aria-pressed="false" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs bg-light-surface dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface rounded-full border border-light-outline-variant/25 dark:border-dark-outline-variant hover:border-light-primary transition-all duration-state-change">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Full-Stack Web</span>
+              </button>
+              <button type="button" data-filter="3d" aria-pressed="false" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs bg-light-surface dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface rounded-full border border-light-outline-variant/25 dark:border-dark-outline-variant hover:border-light-primary transition-all duration-state-change">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">3D &amp; Simulation</span>
+              </button>
+              <button type="button" data-filter="ict" aria-pressed="false" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs bg-light-surface dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface rounded-full border border-light-outline-variant/25 dark:border-dark-outline-variant hover:border-light-primary transition-all duration-state-change">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">ICT &amp; Hardware</span>
               </button>
             </div>
-            <h1 class="article-title" id="articleTitle"></h1>
-            <div class="feed-tags article-tags" id="articleTags"></div>
-            <p class="article-summary" id="articleSummary"></p>
-            <div class="article-actions-row">
-              <div class="article-share-circles">
-                <a href="#" target="_blank" rel="noopener" class="share-circle-btn" id="shareXBtn" aria-label="Share on X" title="Share on X">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
-                  </svg>
+          </div>
+
+          <!-- Dynamic Active Project Stage -->
+          <div id="active-project-stage" class="bg-light-secondary text-light-on-secondary rounded-lg p-gutter-xl shadow-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary font-mono text-label-sm">
+                  <span class="w-2 h-2 rounded-full bg-light-surface animate-pulse-dot" aria-hidden="true"></span>
+                  <span id="stage-badge">ACTIVE PROJECT // 3D &amp; SIMULATION</span>
+                </span>
+                <span id="stage-stack" class="font-mono text-label-sm text-dark-primary">MATLAB • Node.js • Three.js</span>
+              </div>
+              <h3 id="stage-title" class="font-headline text-headline-md text-light-on-secondary">Sphere-Envelope UAV Evolver v5</h3>
+              <p id="stage-desc" class="font-body text-body-md text-dark-on-surface-variant">
+                End-to-end evolutionary design system synthesizing Fixed-Wing and Helium-Buoyant Airship UAV geometries with a live WebGL dashboard for aerodynamic evaluation.
+              </p>
+              <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+                <button id="stage-inquire-btn" type="button" data-target-scope="3D WebGL Dashboard" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-light-primary-container text-light-on-primary rounded-md font-label text-label-lg hover:bg-light-primary transition-colors duration-state-change">
+                  <span>Inquire About This Project</span>
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+                </button>
+                <a id="stage-detail-link" href="projects/sphere-envelope-uav-evolver.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-md bg-dark-surface-container-high text-light-on-secondary font-label text-label-lg hover:bg-dark-surface-container-highest transition-colors duration-state-change">
+                  <span>Read Case Study</span>
                 </a>
-                <a href="#" target="_blank" rel="noopener" class="share-circle-btn" id="shareLinkedinBtn" aria-label="Share on LinkedIn" title="Share on LinkedIn">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
-                  </svg>
+                <a href="projects/" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-md border border-dark-outline-variant text-dark-on-surface-variant font-label text-label-lg hover:text-light-on-secondary transition-colors duration-state-change">
+                  <span>Full Project Archive</span>
                 </a>
-                <a href="#" class="share-circle-btn" id="shareEmailBtn" aria-label="Share via Email" title="Share via Email">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
-                    <polyline points="22,6 12,13 2,6" />
-                  </svg>
-                </a>
-                <button type="button" class="share-circle-btn" id="copyLinkBtn" aria-label="Copy link" title="Copy link">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
-                    <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
-                  </svg>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-1 gap-gutter-sm">
+              <div class="bg-dark-surface-container-lowest rounded-md p-gutter-md flex items-center justify-between gap-gutter-sm">
+                <span class="font-mono text-label-sm text-dark-on-surface-variant">Pipeline</span>
+                <span id="stage-metric-1" class="font-mono text-label-sm text-dark-primary font-bold tabular-nums">MATLAB → Three.js</span>
+              </div>
+              <div class="bg-dark-surface-container-lowest rounded-md p-gutter-md flex items-center justify-between gap-gutter-sm">
+                <span class="font-mono text-label-sm text-dark-on-surface-variant">Output</span>
+                <span id="stage-metric-2" class="font-mono text-label-sm text-light-on-secondary font-bold tabular-nums">Live WebGL Mesh</span>
+              </div>
+              <div class="bg-dark-surface-container-lowest rounded-md p-gutter-md flex items-center justify-between gap-gutter-sm">
+                <span class="font-mono text-label-sm text-dark-on-surface-variant">Status</span>
+                <span id="stage-metric-3" class="font-mono text-label-sm text-dark-primary font-bold tabular-nums">v5.0 Production</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Grid -->
+          <div id="project-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+
+            <!-- Card 1: UAV Evolver -->
+            <article data-project-id="uav" data-category="3d web" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card cursor-pointer h-full bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-primary ring-2 ring-light-primary rounded-lg p-gutter-lg shadow-md hover:-translate-y-1 transition-all duration-state-change flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <header class="flex items-start justify-between gap-gutter-sm">
+                  <div>
+                    <p class="font-mono text-label-sm text-light-primary dark:text-dark-primary uppercase" data-design-text-token="label-sm">MATLAB • Node.js • Three.js</p>
+                    <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Sphere-Envelope UAV Evolver v5</h3>
+                  </div>
+                  <span class="material-symbols-outlined text-light-primary dark:text-dark-primary" aria-hidden="true">deployed_code</span>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+                  End-to-end evolutionary design system synthesizing Fixed-Wing and Helium-Buoyant Airship UAV geometries with a live WebGL dashboard.
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant/15 dark:border-dark-outline-variant flex items-center justify-between">
+                <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">3D &amp; Simulation</span>
+                <button type="button" data-select-project="uav" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary dark:text-dark-primary hover:underline">
+                  <span>Inspect Live</span>
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Card 2: SAGIN -->
+            <article data-project-id="sagin" data-category="ict 3d" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card cursor-pointer h-full bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant/15 dark:border-dark-outline-variant rounded-lg p-gutter-lg shadow-sm hover:shadow-md hover:-translate-y-1 hover:border-light-primary transition-all duration-state-change flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <header class="flex items-start justify-between gap-gutter-sm">
+                  <div>
+                    <p class="font-mono text-label-sm text-light-primary dark:text-dark-primary uppercase" data-design-text-token="label-sm">NS-3.41 • DTN • ACLRP</p>
+                    <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Indo-Pacific Resilient Comms</h3>
+                  </div>
+                  <span class="material-symbols-outlined text-light-primary dark:text-dark-primary" aria-hidden="true">satellite_alt</span>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+                  72-node, 5-layer SAGIN disaster-resilience network spanning VLEO satellites, HAPS, UAVs, and 868 MHz ground mesh on one laptop.
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant/15 dark:border-dark-outline-variant flex items-center justify-between">
+                <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Research</span>
+                <button type="button" data-select-project="sagin" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary dark:text-dark-primary hover:underline">
+                  <span>Inspect Live</span>
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Card 3: KDU Study Finder -->
+            <article data-project-id="kdu" data-category="web" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card cursor-pointer h-full bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant/15 dark:border-dark-outline-variant rounded-lg p-gutter-lg shadow-sm hover:shadow-md hover:-translate-y-1 hover:border-light-primary transition-all duration-state-change flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <header class="flex items-start justify-between gap-gutter-sm">
+                  <div>
+                    <p class="font-mono text-label-sm text-light-primary dark:text-dark-primary uppercase" data-design-text-token="label-sm">Full-Stack • Web App</p>
+                    <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">KDU Study Finder</h3>
+                  </div>
+                  <span class="material-symbols-outlined text-light-primary dark:text-dark-primary" aria-hidden="true">school</span>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+                  First-year final project helping KDU undergraduates locate quiet study spaces, lecture resources, and campus facilities fast.
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant/15 dark:border-dark-outline-variant flex items-center justify-between">
+                <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Web App</span>
+                <button type="button" data-select-project="kdu" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary dark:text-dark-primary hover:underline">
+                  <span>Inspect Live</span>
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Card 4: KiCad Hardware -->
+            <article data-project-id="kicad" data-category="ict" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card cursor-pointer h-full bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant/15 dark:border-dark-outline-variant rounded-lg p-gutter-lg shadow-sm hover:shadow-md hover:-translate-y-1 hover:border-light-primary transition-all duration-state-change flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <header class="flex items-start justify-between gap-gutter-sm">
+                  <div>
+                    <p class="font-mono text-label-sm text-light-primary dark:text-dark-primary uppercase" data-design-text-token="label-sm">KiCad • PCB • Embedded</p>
+                    <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">KiCad Hardware Design</h3>
+                  </div>
+                  <span class="material-symbols-outlined text-light-primary dark:text-dark-primary" aria-hidden="true">memory</span>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+                  Custom schematic capture and multi-layer PCB layout workflows built for field-ready embedded ICT prototypes.
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant/15 dark:border-dark-outline-variant flex items-center justify-between">
+                <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Hardware</span>
+                <button type="button" data-select-project="kicad" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary dark:text-dark-primary hover:underline">
+                  <span>Inspect Live</span>
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Card 5: Project Bulbasaur -->
+            <article data-project-id="bulbasaur" data-category="ict" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card cursor-pointer h-full bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant/15 dark:border-dark-outline-variant rounded-lg p-gutter-lg shadow-sm hover:shadow-md hover:-translate-y-1 hover:border-light-primary transition-all duration-state-change flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <header class="flex items-start justify-between gap-gutter-sm">
+                  <div>
+                    <p class="font-mono text-label-sm text-light-primary dark:text-dark-primary uppercase" data-design-text-token="label-sm">Research Proposal</p>
+                    <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Project Bulbasaur</h3>
+                  </div>
+                  <span class="material-symbols-outlined text-light-primary dark:text-dark-primary" aria-hidden="true">science</span>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+                  Seed research proposal and experimental concept exploring structured problem-solving and early-stage system architecture.
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant/15 dark:border-dark-outline-variant flex items-center justify-between">
+                <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Concept</span>
+                <button type="button" data-select-project="bulbasaur" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary dark:text-dark-primary hover:underline">
+                  <span>Inspect Live</span>
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Card 6: Ideas Lab -->
+            <article data-project-id="ideas" data-category="web 3d" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card cursor-pointer h-full bg-light-surface-container dark:bg-dark-surface-container-high border border-light-outline-variant/15 dark:border-dark-outline-variant rounded-lg p-gutter-lg shadow-sm hover:shadow-md hover:-translate-y-1 hover:border-light-primary transition-all duration-state-change flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <header class="flex items-start justify-between gap-gutter-sm">
+                  <div>
+                    <p class="font-mono text-label-sm text-light-primary dark:text-dark-primary uppercase" data-design-text-token="label-sm">Ideas Lab • Active</p>
+                    <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Molecular Bonding &amp; Offline Notes</h3>
+                  </div>
+                  <span class="material-symbols-outlined text-light-primary dark:text-dark-primary" aria-hidden="true">biotech</span>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+                  Two active experiments: an interactive atomic energy simulation and a keyboard-driven offline-first markdown notebook for lectures.
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant/15 dark:border-dark-outline-variant flex items-center justify-between">
+                <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">2 Prototypes</span>
+                <button type="button" data-select-project="ideas" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary dark:text-dark-primary hover:underline">
+                  <span>Inspect Live</span>
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Research Spotlight & Interactive 5-Layer SAGIN Stack Explorer -->
+      <section id="research" class="bg-light-surface dark:bg-dark-background text-light-on-surface dark:text-dark-on-background max-w-6xl mx-auto px-gutter-xl py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+            <span class="font-mono text-label-sm text-light-primary dark:text-dark-primary uppercase">Featured Research Deep-Dive</span>
+            <h2 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="headline-lg">
+              One Laptop, 72 Nodes, Five Layers: NS-3 Disaster Resilience
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+              Built to keep packets moving across the Indo-Pacific when the grid goes down. Click any layer in the interactive stack to inspect how VLEO satellites, HAPS relays, UAVs, 868 MHz ground mesh, and DTN + ACLRP work together on one laptop.
+            </p>
+            <div class="grid grid-cols-3 gap-gutter-md pt-gutter-sm">
+              <div class="bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface rounded-lg p-gutter-md">
+                <div class="font-headline text-headline-md text-light-primary dark:text-dark-primary tabular-nums">72</div>
+                <div class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Simulated Nodes</div>
+              </div>
+              <div class="bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface rounded-lg p-gutter-md">
+                <div class="font-headline text-headline-md text-light-primary dark:text-dark-primary tabular-nums">5</div>
+                <div class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Network Layers</div>
+              </div>
+              <div class="bg-light-secondary text-light-on-secondary rounded-lg p-gutter-md">
+                <div class="font-headline text-headline-md text-light-on-secondary tabular-nums">868 MHz</div>
+                <div class="font-mono text-label-sm text-light-on-secondary">Sub-GHz Mesh</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 bg-light-secondary text-light-on-secondary rounded-lg p-gutter-lg shadow-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between pb-gutter-xs">
+              <span class="font-mono text-label-sm text-dark-primary uppercase">Interactive NS-3.41 Stack</span>
+              <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums">CLICK A LAYER</span>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs" role="group" aria-label="Interactive SAGIN network layers">
+              <button type="button" data-layer="L1" aria-pressed="true" class="sagin-layer w-full text-left px-gutter-md py-gutter-sm rounded-md bg-light-primary-container text-light-on-primary font-mono text-label-sm flex items-center justify-between transition-all duration-state-change">
+                <span>L1 // VLEO SATELLITES</span>
+                <span class="tabular-nums">280 km Orbit</span>
+              </button>
+              <button type="button" data-layer="L2" aria-pressed="false" class="sagin-layer w-full text-left px-gutter-md py-gutter-sm rounded-md bg-dark-surface-container text-light-on-secondary font-mono text-label-sm flex items-center justify-between hover:bg-dark-surface-container-high transition-all duration-state-change">
+                <span>L2 // HAPS RELAYS</span>
+                <span class="tabular-nums">20 km Stratosphere</span>
+              </button>
+              <button type="button" data-layer="L3" aria-pressed="false" class="sagin-layer w-full text-left px-gutter-md py-gutter-sm rounded-md bg-dark-surface-container text-light-on-secondary font-mono text-label-sm flex items-center justify-between hover:bg-dark-surface-container-high transition-all duration-state-change">
+                <span>L3 // RE-TASKED UAVs</span>
+                <span class="tabular-nums">Dynamic Relay</span>
+              </button>
+              <button type="button" data-layer="L4" aria-pressed="false" class="sagin-layer w-full text-left px-gutter-md py-gutter-sm rounded-md bg-dark-surface-container text-light-on-secondary font-mono text-label-sm flex items-center justify-between hover:bg-dark-surface-container-high transition-all duration-state-change">
+                <span>L4 // 868 MHz GROUND MESH</span>
+                <span class="tabular-nums">IEEE 802.15.4g</span>
+              </button>
+              <button type="button" data-layer="L5" aria-pressed="false" class="sagin-layer w-full text-left px-gutter-md py-gutter-sm rounded-md bg-dark-surface-container text-light-on-secondary font-mono text-label-sm flex items-center justify-between hover:bg-dark-surface-container-high transition-all duration-state-change">
+                <span>L5 // DTN + ACLRP ROUTER</span>
+                <span class="tabular-nums">Store &amp; Forward</span>
+              </button>
+            </div>
+
+            <div id="sagin-readout" class="bg-dark-surface-container-lowest rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between font-mono text-label-sm text-dark-primary">
+                <span id="sagin-layer-title">L1 // VLEO SATELLITES</span>
+                <span id="sagin-layer-metric" class="tabular-nums">Pass Window: 6–8 min</span>
+              </div>
+              <p id="sagin-layer-desc" class="font-body text-body-md text-dark-on-surface-variant">
+                Provides wide-area burst backhaul across isolated Indo-Pacific islands when submarine fiber or terrestrial towers go offline.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Blog Section -->
+      <section id="blog" class="bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface py-section">
+        <div class="max-w-6xl mx-auto px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-label-sm text-light-primary dark:text-dark-primary uppercase">Technical Writing</span>
+              <h2 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">Field Notes &amp; Blogs</h2>
+            </div>
+            <div class="flex flex-col md:items-end gap-gutter-xs">
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-md md:text-right">
+                Notes on network simulation, AI security, owning a .live domain, and combining university ICT theory with full-stack builds.
+              </p>
+              <a href="blogs/" class="font-label text-label-lg text-light-primary dark:text-dark-primary hover:underline inline-flex items-center gap-gutter-xs">
+                <span>Browse All Blogs &amp; Series</span>
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <article class="bg-light-surface dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant/15 dark:border-dark-outline-variant rounded-lg p-gutter-lg shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-state-change flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-mono text-label-sm text-light-primary dark:text-dark-primary tabular-nums">DEC 2026 • SYSTEMS</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">One Laptop, 72 Nodes, Five Layers: NS-3 Disaster Resilience</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  Designing graceful degradation with DTN store-and-forward and cross-layer ACLRP routing without cloud clusters.
+                </p>
+              </div>
+              <a href="blogs/ns3-disaster-resilience-sagin.html" class="font-label text-label-lg text-light-primary dark:text-dark-primary hover:underline inline-flex items-center gap-gutter-xs">
+                <span>Read Field Note</span>
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+              </a>
+            </article>
+
+            <article class="bg-light-surface dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant/15 dark:border-dark-outline-variant rounded-lg p-gutter-lg shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-state-change flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-mono text-label-sm text-light-primary dark:text-dark-primary tabular-nums">DEC 2026 • WEB</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">Why I Built My Own Corner on the Web</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  Thoughts on owning a .live domain, balancing clean engineering design with personality, and learning in public.
+                </p>
+              </div>
+              <a href="blogs/why-i-built-my-own-corner-on-the-web.html" class="font-label text-label-lg text-light-primary dark:text-dark-primary hover:underline inline-flex items-center gap-gutter-xs">
+                <span>Read Field Note</span>
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+              </a>
+            </article>
+
+            <article class="bg-light-surface dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant/15 dark:border-dark-outline-variant rounded-lg p-gutter-lg shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-state-change flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-mono text-label-sm text-light-primary dark:text-dark-primary tabular-nums">NOV 2026 • ICT</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">Getting Started with Web &amp; ICT Fundamentals</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  Key lessons from bridging university networking and database coursework with real full-stack web projects.
+                </p>
+              </div>
+              <a href="blogs/getting-started-with-web-and-ict-fundamentals.html" class="font-label text-label-lg text-light-primary dark:text-dark-primary hover:underline inline-flex items-center gap-gutter-xs">
+                <span>Read Field Note</span>
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Client Inquiry Section -->
+      <section id="contact" class="bg-light-surface dark:bg-dark-background text-light-on-surface dark:text-dark-on-background max-w-6xl mx-auto px-gutter-xl py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <span class="font-mono text-label-sm text-light-primary dark:text-dark-primary uppercase">Work With Me</span>
+            <h2 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">
+              Let&#39;s build your next web app, 3D dashboard, or ICT prototype.
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              Available for full-stack development, Three.js visualizations, simulation pipelines, and engineering internships. Response within 24–48 hours.
+            </p>
+
+            <div class="bg-light-surface-container-low dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+              <span class="font-mono text-label-sm text-light-primary dark:text-dark-primary uppercase">Direct Email</span>
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <a href="mailto:hirushadewminabandara@gmail.com" id="direct-email" class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface hover:text-light-primary break-all">hirushadewminabandara@gmail.com</a>
+                <button id="copy-email-btn" type="button" aria-label="Copy email address" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-10 h-10 shrink-0 bg-light-secondary text-light-on-secondary rounded-md hover:bg-light-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">content_copy</span>
                 </button>
               </div>
-              <div id="articlePrimaryAction"></div>
+              <span id="copy-status" class="font-mono text-label-sm text-light-primary dark:text-dark-primary" hidden>Copied to clipboard.</span>
             </div>
           </div>
-          <div class="article-hero-media" id="articleHeroMedia"></div>
-        </article>
-      </div>
 
-      <div class="article-body-layout">
-        <div class="article-prose-column">
-          <div class="article-prose" id="articleProse"></div>
-          <div class="article-bottom-nav">
-            <button type="button" class="secondary-btn" id="articleBottomBackBtn">&larr; Back to Feed</button>
+          <div class="lg:col-span-7 bg-light-surface-container-low dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface rounded-lg p-gutter-xl shadow-sm">
+            <form id="inquiry-form" class="flex flex-col gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <label class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Project Scope</label>
+                <div class="flex flex-wrap gap-gutter-sm" id="scope-chips">
+                  <button type="button" data-scope="Full-Stack Web App" aria-pressed="true" class="scope-chip px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm transition-all duration-state-change">Full-Stack Web App</button>
+                  <button type="button" data-scope="3D WebGL Dashboard" aria-pressed="false" class="scope-chip px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant/25 dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-lg hover:border-light-primary transition-all duration-state-change">3D WebGL Dashboard</button>
+                  <button type="button" data-scope="Simulation &amp; Research" aria-pressed="false" class="scope-chip px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant/25 dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-lg hover:border-light-primary transition-all duration-state-change">Simulation &amp; Research</button>
+                  <button type="button" data-scope="KiCad / ICT Prototype" aria-pressed="false" class="scope-chip px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant/25 dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-lg hover:border-light-primary transition-all duration-state-change">KiCad / ICT Prototype</button>
+                  <button type="button" data-scope="Internship" aria-pressed="false" class="scope-chip px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant/25 dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-lg hover:border-light-primary transition-all duration-state-change">Internship</button>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="client-name" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Your Name</label>
+                  <input id="client-name" type="text" required placeholder="Alex Perera" class="rounded-md border border-light-outline-variant/30 dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary">
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="client-email" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Your Email</label>
+                  <input id="client-email" type="email" required placeholder="alex@company.com" class="rounded-md border border-light-outline-variant/30 dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary">
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="project-details" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Project or Role Details</label>
+                <textarea id="project-details" rows="4" required placeholder="Share your timeline, goals, or stack requirements..." class="rounded-md border border-light-outline-variant/30 dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary"></textarea>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+                <button type="submit" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-light-primary text-light-on-primary rounded-md shadow-sm hover:bg-light-primary-container hover:-translate-y-0.5 transition-all duration-state-change">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">send</span>
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">Send Project Brief</span>
+                </button>
+                <span id="form-feedback" class="font-mono text-label-sm text-light-primary dark:text-dark-primary" hidden>Brief prepared — opening your email client!</span>
+              </div>
+            </form>
           </div>
+
         </div>
+      </section>
 
-        <aside class="article-aside" aria-label="Highlights and popular items">
-          <div class="article-promo-card" id="articlePromoCard" role="button" tabindex="0" aria-label="Work With Hirusha — Jump to Contact">
-            <div class="article-promo-top">
-              <div class="article-promo-title">Work With<br />Hirusha</div>
-              <p class="article-promo-desc">Custom web apps, interactive 3D dashboards, and ICT prototypes.</p>
-            </div>
-            <div class="article-promo-footer">
-              <strong>HDB.</strong> <span>Portfolio &amp; Services</span>
-            </div>
-          </div>
-
-          <h2 class="article-popular-heading">Popular</h2>
-          <div class="article-popular-list" id="articlePopularList"></div>
-        </aside>
-      </div>
-
-      <footer class="site-footer">
-        <p>&copy; <span class="year-copy"></span> Hirusha Dewmina Bandara &bull; <a href="https://hirushadewminabandara.live/">hirushadewminabandara.live</a></p>
-      </footer>
     </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-light-outline-variant/20 dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface">
+      <div class="max-w-6xl mx-auto px-gutter-xl py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <span class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+          © 2026 Hirusha Dewmina Bandara • KDU ICT &amp; Systems Builder
+        </span>
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="https://github.com/hirushadewminabandara" target="_blank" rel="noopener" class="font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface hover:text-light-primary">GitHub</a>
+          <a href="https://www.linkedin.com/in/hirusha-dewmina-bandara" target="_blank" rel="noopener" class="font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface hover:text-light-primary">LinkedIn</a>
+          <a href="https://www.instagram.com/hirushadewminabandara/" target="_blank" rel="noopener" class="font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface hover:text-light-primary">Instagram</a>
+          <a href="ai-agent/" class="font-mono text-label-sm text-light-on-surface dark:text-dark-on-surface hover:text-light-primary">AI Agent View</a>
+          <span class="font-mono text-label-sm text-light-primary dark:text-dark-primary font-bold">DNS: HUMAN_EDITION</span>
+        </div>
+      </div>
+    </footer>
+
   </div>
 
-  <!-- Login / Sign Up Modal -->
-  <div class="modal-backdrop" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
-    <div class="modal-content auth-modal-content">
-      <div class="modal-top-row">
-        <span class="modal-eyebrow">HDB Account</span>
-        <button type="button" class="modal-close" id="authModalClose" aria-label="Close authentication modal">&times;</button>
-      </div>
-      <h2 id="authModalTitle" class="modal-title">Sign in to HDB</h2>
-      <p class="card-muted" id="authModalSubtitle">Access saved items, notes, and collaborator resources.</p>
+  <script>
+    (function () {
+      var html = document.documentElement;
+      var toggle = document.getElementById('theme-toggle');
+      var icon = document.getElementById('theme-icon');
+      try {
+        if (localStorage.getItem('hdb-theme') === 'dark') {
+          html.classList.add('dark');
+          if (icon) icon.textContent = 'light_mode';
+        }
+      } catch (e) {}
+      if (toggle) {
+        toggle.addEventListener('click', function () {
+          var isDark = html.classList.toggle('dark');
+          if (icon) icon.textContent = isDark ? 'light_mode' : 'dark_mode';
+          try { localStorage.setItem('hdb-theme', isDark ? 'dark' : 'light'); } catch (e) {}
+        });
+      }
 
-      <div class="auth-tabs" role="tablist" aria-label="Authentication mode">
-        <button type="button" class="auth-tab active" data-auth-mode="login" role="tab" aria-selected="true">Log in</button>
-        <button type="button" class="auth-tab" data-auth-mode="signup" role="tab" aria-selected="false">Sign up</button>
-      </div>
+      // Hero Live System Preview Tabs
+      var heroTabs = document.querySelectorAll('.hero-tab');
+      var heroPanels = document.querySelectorAll('.hero-panel');
+      heroTabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var target = tab.getAttribute('data-hero-tab');
+          heroTabs.forEach(function (t) {
+            var active = t === tab;
+            t.setAttribute('aria-selected', active ? 'true' : 'false');
+            t.className = active
+              ? 'hero-tab px-gutter-sm py-gutter-xs rounded font-mono text-label-sm bg-light-primary-container text-light-on-primary transition-colors duration-state-change'
+              : 'hero-tab px-gutter-sm py-gutter-xs rounded font-mono text-label-sm bg-dark-surface-container-high text-dark-on-surface-variant hover:text-light-on-secondary transition-colors duration-state-change';
+          });
+          heroPanels.forEach(function (panel) {
+            if (panel.id === 'hero-panel-' + target) {
+              panel.removeAttribute('hidden');
+            } else {
+              panel.setAttribute('hidden', 'true');
+            }
+          });
+        });
+      });
 
-      <div class="auth-oauth-stack">
-        <button type="button" class="secondary-btn auth-provider-btn" data-provider="GitHub">
-          <span>Continue with GitHub</span>
-        </button>
-        <button type="button" class="secondary-btn auth-provider-btn" data-provider="Google">
-          <span>Continue with Google</span>
-        </button>
-      </div>
+      // Interactive SAGIN 5-Layer Explorer
+      var saginData = {
+        L1: {
+          title: 'L1 // VLEO SATELLITES',
+          metric: 'Pass Window: 6–8 min',
+          desc: 'Provides wide-area burst backhaul across isolated Indo-Pacific islands when submarine fiber or terrestrial towers go offline.'
+        },
+        L2: {
+          title: 'L2 // HAPS RELAYS',
+          metric: 'Coverage: 200 km Radius',
+          desc: 'Stratospheric solar platforms maintain persistent regional backbone links above storm-affected zones.'
+        },
+        L3: {
+          title: 'L3 // RE-TASKED UAVs',
+          metric: 'Altitude: 120m – 1.5 km',
+          desc: 'Autonomous drones dynamically reposition over dead zones to bridge disconnected ground clusters with HAPS.'
+        },
+        L4: {
+          title: 'L4 // 868 MHz GROUND MESH',
+          metric: '72 Nodes • IEEE 802.15.4g',
+          desc: 'Low-power sub-GHz mesh radios form self-healing local emergency networks across shelters and responder teams.'
+        },
+        L5: {
+          title: 'L5 // DTN + ACLRP ROUTER',
+          metric: 'Zero-Drop Custody Transfer',
+          desc: 'Delay-Tolerant Networking bundles packets during link blackouts while ACLRP selects optimal cross-layer paths.'
+        }
+      };
 
-      <div class="auth-divider"><span>or</span></div>
+      var saginLayers = document.querySelectorAll('.sagin-layer');
+      var saginTitle = document.getElementById('sagin-layer-title');
+      var saginMetric = document.getElementById('sagin-layer-metric');
+      var saginDesc = document.getElementById('sagin-layer-desc');
+      saginLayers.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var key = btn.getAttribute('data-layer');
+          saginLayers.forEach(function (b) {
+            var active = b === btn;
+            b.setAttribute('aria-pressed', active ? 'true' : 'false');
+            b.className = active
+              ? 'sagin-layer w-full text-left px-gutter-md py-gutter-sm rounded-md bg-light-primary-container text-light-on-primary font-mono text-label-sm flex items-center justify-between transition-all duration-state-change'
+              : 'sagin-layer w-full text-left px-gutter-md py-gutter-sm rounded-md bg-dark-surface-container text-light-on-secondary font-mono text-label-sm flex items-center justify-between hover:bg-dark-surface-container-high transition-all duration-state-change';
+          });
+          if (saginData[key] && saginTitle && saginMetric && saginDesc) {
+            saginTitle.textContent = saginData[key].title;
+            saginMetric.textContent = saginData[key].metric;
+            saginDesc.textContent = saginData[key].desc;
+          }
+        });
+      });
 
-      <form id="authForm">
-        <div class="form-group" id="authNameGroup" hidden>
-          <label for="authName">Full Name</label>
-          <input type="text" id="authName" class="form-input" placeholder="Hirusha Dewmina" />
-        </div>
-        <div class="form-group">
-          <label for="authEmail">Email address</label>
-          <input type="email" id="authEmail" class="form-input" placeholder="you@example.com" required />
-        </div>
-        <div class="form-group">
-          <label for="authPassword">Password</label>
-          <input type="password" id="authPassword" class="form-input" placeholder="••••••••" required minlength="6" />
-        </div>
-        <button type="submit" class="primary-btn auth-submit-btn" id="authSubmitBtn">Log in</button>
-        <p class="auth-status-msg" id="authStatusMsg" role="status" aria-live="polite" hidden></p>
-      </form>
-    </div>
-  </div>
+      var projectCatalog = {
+        uav: {
+          badge: 'ACTIVE PROJECT // 3D & SIMULATION',
+          stack: 'MATLAB \u2022 Node.js \u2022 Three.js',
+          title: 'Sphere-Envelope UAV Evolver v5',
+          desc: 'End-to-end evolutionary design system synthesizing Fixed-Wing and Helium-Buoyant Airship UAV geometries with a live WebGL dashboard for aerodynamic evaluation.',
+          m1: 'MATLAB \u2192 Three.js',
+          m2: 'Live WebGL Mesh',
+          m3: 'v5.0 Production',
+          scope: '3D WebGL Dashboard',
+          url: 'projects/sphere-envelope-uav-evolver.html',
+          heroTab: 'uav'
+        },
+        sagin: {
+          badge: 'ACTIVE PROJECT // RESEARCH & ICT',
+          stack: 'NS-3.41 \u2022 DTN \u2022 ACLRP',
+          title: 'Indo-Pacific Resilient Comms',
+          desc: '72-node, 5-layer SAGIN disaster-resilience network spanning VLEO satellites, HAPS, UAVs, and 868 MHz ground mesh reproducible on a single laptop.',
+          m1: '72 Nodes / 5 Layers',
+          m2: '868 MHz 802.15.4g',
+          m3: 'WSL2 Reproducible',
+          scope: 'Simulation & Research',
+          url: 'projects/indo-pacific-resilient-comms.html',
+          heroTab: 'sagin'
+        },
+        kdu: {
+          badge: 'ACTIVE PROJECT // FULL-STACK WEB',
+          stack: 'Node.js \u2022 SQL \u2022 Responsive UI',
+          title: 'KDU Study Finder',
+          desc: 'First-year final project helping KDU undergraduates locate quiet study spaces, lecture resources, and campus facilities fast.',
+          m1: 'Campus Room Index',
+          m2: 'Fast Search & Filter',
+          m3: 'Web App Live',
+          scope: 'Full-Stack Web App',
+          url: 'projects/kdu-study-finder.html',
+          heroTab: 'dns'
+        },
+        kicad: {
+          badge: 'ACTIVE PROJECT // HARDWARE & PCB',
+          stack: 'KiCad \u2022 PCB \u2022 Embedded ICT',
+          title: 'KiCad Hardware Design',
+          desc: 'Custom schematic capture and multi-layer PCB layout workflows built for field-ready embedded ICT prototypes and sensor nodes.',
+          m1: 'Schematic \u2192 Gerber',
+          m2: 'Multi-Layer FR4',
+          m3: 'Field Prototype',
+          scope: 'KiCad / ICT Prototype',
+          url: 'projects/kicad-hardware-design.html',
+          heroTab: 'sagin'
+        },
+        bulbasaur: {
+          badge: 'ACTIVE PROJECT // ARCHITECTURE',
+          stack: 'Research Proposal \u2022 Systems',
+          title: 'Project Bulbasaur',
+          desc: 'Seed research proposal and experimental concept exploring structured problem-solving and early-stage system architecture.',
+          m1: 'System Blueprint',
+          m2: 'Modular Design',
+          m3: 'Proposal Phase',
+          scope: 'Simulation & Research',
+          url: 'projects/project-bulbasaur.html',
+          heroTab: 'dns'
+        },
+        ideas: {
+          badge: 'ACTIVE PROJECT // IDEAS LAB',
+          stack: 'WebGL \u2022 Offline-First \u2022 Markdown',
+          title: 'Molecular Bonding & Offline Notes',
+          desc: 'Two active experiments: an interactive atomic energy simulation and a keyboard-driven offline-first markdown notebook for university lectures.',
+          m1: 'Atomic Energy Sim',
+          m2: 'Local-First Notes',
+          m3: '2 Active Prototypes',
+          scope: 'Full-Stack Web App',
+          url: 'projects/#ideas',
+          heroTab: 'uav'
+        }
+      };
 
-  <script src="js/main.js"></script>
+      var stageBadge = document.getElementById('stage-badge');
+      var stageStack = document.getElementById('stage-stack');
+      var stageTitle = document.getElementById('stage-title');
+      var stageDesc = document.getElementById('stage-desc');
+      var stageM1 = document.getElementById('stage-metric-1');
+      var stageM2 = document.getElementById('stage-metric-2');
+      var stageM3 = document.getElementById('stage-metric-3');
+      var stageInquireBtn = document.getElementById('stage-inquire-btn');
+      var stageDetailLink = document.getElementById('stage-detail-link');
+      var cards = document.querySelectorAll('.project-card');
+      var scopeButtons = document.querySelectorAll('.scope-chip');
+      var activeScope = 'Full-Stack Web App';
+
+      function setActiveScope(targetScope) {
+        activeScope = targetScope;
+        scopeButtons.forEach(function (b) {
+          var active = b.getAttribute('data-scope') === targetScope;
+          b.setAttribute('aria-pressed', active ? 'true' : 'false');
+          b.className = active
+            ? 'scope-chip px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm transition-all duration-state-change'
+            : 'scope-chip px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant/25 dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-lg hover:border-light-primary transition-all duration-state-change';
+        });
+      }
+
+      function selectProject(id) {
+        var data = projectCatalog[id];
+        if (!data) return;
+        if (stageBadge) stageBadge.textContent = data.badge;
+        if (stageStack) stageStack.textContent = data.stack;
+        if (stageTitle) stageTitle.textContent = data.title;
+        if (stageDesc) stageDesc.textContent = data.desc;
+        if (stageM1) stageM1.textContent = data.m1;
+        if (stageM2) stageM2.textContent = data.m2;
+        if (stageM3) stageM3.textContent = data.m3;
+        if (stageInquireBtn) stageInquireBtn.setAttribute('data-target-scope', data.scope);
+        if (stageDetailLink && data.url) stageDetailLink.setAttribute('href', data.url);
+
+        cards.forEach(function (card) {
+          var isSelected = card.getAttribute('data-project-id') === id;
+          var baseBg = card.getAttribute('data-project-id') === 'ideas'
+            ? 'bg-light-surface-container dark:bg-dark-surface-container-high'
+            : 'bg-light-surface-container-lowest dark:bg-dark-surface-container';
+          card.className = isSelected
+            ? 'project-card cursor-pointer h-full ' + baseBg + ' border border-light-primary ring-2 ring-light-primary rounded-lg p-gutter-lg shadow-md hover:-translate-y-1 transition-all duration-state-change flex flex-col justify-between gap-gutter-md'
+            : 'project-card cursor-pointer h-full ' + baseBg + ' border border-light-outline-variant/15 dark:border-dark-outline-variant rounded-lg p-gutter-lg shadow-sm hover:shadow-md hover:-translate-y-1 hover:border-light-primary transition-all duration-state-change flex flex-col justify-between gap-gutter-md';
+        });
+      }
+
+      cards.forEach(function (card) {
+        card.addEventListener('click', function () {
+          var id = card.getAttribute('data-project-id');
+          if (id) selectProject(id);
+        });
+      });
+
+      if (stageInquireBtn) {
+        stageInquireBtn.addEventListener('click', function () {
+          var targetScope = stageInquireBtn.getAttribute('data-target-scope');
+          if (targetScope) setActiveScope(targetScope);
+          var detailsBox = document.getElementById('project-details');
+          if (detailsBox && stageTitle) {
+            detailsBox.value = 'Interested in collaborating on or learning more about: ' + stageTitle.textContent + '. ';
+          }
+          var contactEl = document.getElementById('contact');
+          if (contactEl && contactEl.scrollIntoView) {
+            contactEl.scrollIntoView({ behavior: 'smooth' });
+          }
+        });
+      }
+
+      var filterButtons = document.querySelectorAll('.filter-chip');
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var filter = btn.getAttribute('data-filter');
+          filterButtons.forEach(function (b) {
+            var active = b === btn;
+            b.setAttribute('aria-pressed', active ? 'true' : 'false');
+            b.className = active
+              ? 'filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs bg-light-primary text-light-on-primary rounded-full shadow-sm transition-all duration-state-change'
+              : 'filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs bg-light-surface dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface rounded-full border border-light-outline-variant/25 dark:border-dark-outline-variant hover:border-light-primary transition-all duration-state-change';
+          });
+          var firstVisibleId = null;
+          cards.forEach(function (card) {
+            var cats = card.getAttribute('data-category') || '';
+            if (filter === 'all' || cats.indexOf(filter) !== -1) {
+              card.removeAttribute('hidden');
+              if (!firstVisibleId) firstVisibleId = card.getAttribute('data-project-id');
+            } else {
+              card.setAttribute('hidden', 'true');
+            }
+          });
+          if (firstVisibleId) selectProject(firstVisibleId);
+        });
+      });
+
+      scopeButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          setActiveScope(btn.getAttribute('data-scope'));
+        });
+      });
+
+      var copyBtn = document.getElementById('copy-email-btn');
+      var copyStatus = document.getElementById('copy-status');
+      if (copyBtn && copyStatus) {
+        copyBtn.addEventListener('click', function () {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText('hirushadewminabandara@gmail.com').catch(function () {});
+          }
+          copyStatus.removeAttribute('hidden');
+        });
+      }
+
+      var form = document.getElementById('inquiry-form');
+      var feedback = document.getElementById('form-feedback');
+      if (form && feedback) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var name = (document.getElementById('client-name')?.value || '').trim();
+          var email = (document.getElementById('client-email')?.value || '').trim();
+          var details = (document.getElementById('project-details')?.value || '').trim();
+          var subject = encodeURIComponent('[' + activeScope + '] Inquiry from ' + name);
+          var body = encodeURIComponent('Hi Hirusha,\n\nName: ' + name + '\nReply Email: ' + email + '\nScope: ' + activeScope + '\n\n' + details + '\n');
+          feedback.removeAttribute('hidden');
+          window.location.href = 'mailto:hirushadewminabandara@gmail.com?subject=' + subject + '&body=' + body;
+        });
+      }
+    })();
+  </script>
 </body>
 </html>
